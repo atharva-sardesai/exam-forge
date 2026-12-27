@@ -57,7 +57,8 @@ async function seed() {
       .single()
     if (examError) throw examError
 
-    await supabase.from('questions').delete().eq('exam_id', exam.id).is('created_by', null)
+    const { error: deleteQuestionsError } = await supabase.from('questions').delete().eq('exam_id', exam.id).is('created_by', null)
+    if (deleteQuestionsError) throw deleteQuestionsError
     const questions = bank.questions.map((q) => ({
       exam_id: exam.id,
       question_text: q.question,
@@ -69,10 +70,11 @@ async function seed() {
       created_by: null,
     }))
     const { error: questionError } = await supabase.from('questions').insert(questions)
-    if (questionError && !questionError.message.includes('duplicate')) throw questionError
+    if (questionError) throw questionError
   }
 
-  await supabase.from('reference_notes').delete().is('created_by', null).in('title', notes.map((note) => note.title))
+  const { error: deleteNotesError } = await supabase.from('reference_notes').delete().is('created_by', null).in('title', notes.map((note) => note.title))
+  if (deleteNotesError) throw deleteNotesError
   const { error: notesError } = await supabase.from('reference_notes').insert(notes.map((note) => ({ ...note, created_by: null, file_size: note.content.length })))
   if (notesError) throw notesError
 }

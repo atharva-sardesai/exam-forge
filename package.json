@@ -7,10 +7,14 @@
     "prebuild": "node scripts/validateBuildEnv.js",
     "dev": "vite",
     "build": "vite build",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "playwright test",
+    "doctor": "node scripts/doctor.js",
     "lint": "oxlint",
     "preview": "vite preview",
     "db:migrate": "node scripts/migrate.js",
-    "db:seed": "node supabase/seed.js"
+    "db:seed": "node supabase/seed.js",
+    "db:repair-answers": "node scripts/repairSeedAnswers.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.108.2",
@@ -19,11 +23,12 @@
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^6.30.4",
+    "react-router-dom": "^7.18.8",
     "remark-gfm": "^4.0.1",
     "tailwindcss": "^4.3.1"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.1",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^6.0.2",

@@ -19,23 +19,25 @@ import {
   Trash2,
   X,
 } from 'lucide-react'
-import { useEffect, useReducer, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useReducer, useRef, useState } from 'react'
 import {
-  BrowserRouter,
+  createBrowserRouter,
   Link,
   Navigate,
-  Route,
-  Routes,
+  Outlet,
+  RouterProvider,
   useBlocker,
   useNavigate,
   useParams,
   useSearchParams,
 } from 'react-router-dom'
-import ReactMarkdown from 'react-markdown'
-import remarkGfm from 'remark-gfm'
 import ProtectedRoute from './components/ProtectedRoute'
 import { AuthProvider, useAuth } from './contexts/AuthContext'
 import { isSupabaseConfigured, supabase } from './lib/supabaseClient'
+import { createExamSession, remainingSeconds } from './lib/examSession'
+import { extractPdfText } from './lib/pdfText'
+
+const MarkdownContent = lazy(() => import('./components/MarkdownContent'))
 
 const ui = {
   page: 'min-h-screen bg-[#0f1117] text-slate-100',
@@ -60,8 +62,8 @@ function Button({ children, variant = 'primary', className = '', icon: Icon, ...
   )
 }
 
-function Card({ children, className = '' }) {
-  return <div className={`rounded-lg border border-white/10 bg-[#1a1d27] shadow-xl shadow-black/10 ${className}`}>{children}</div>
+function Card({ children, className = '', ...props }) {
+  return <div className={`rounded-lg border border-white/10 bg-[#1a1d27] shadow-xl shadow-black/10 ${className}`} {...props}>{children}</div>
 }
 
 function Badge({ children, tone = 'blue' }) {
@@ -96,6 +98,8 @@ function normalizeQuestion(raw, index) {
     if (!(field in raw)) throw new Error(`Question ${number} is missing the '${field}' field`)
   })
   if (!Array.isArray(raw.options) || raw.options.length < 2 || raw.options.length > 6) throw new Error(`Question ${number} must have 2 to 6 options`)
+  if (typeof raw.question !== 'string' || !raw.question.trim()) throw new Error(`Question ${number} needs non-empty question text`)
+  if (raw.options.some((option) => typeof option !== 'string' || !option.trim())) throw new Error(`Question ${number} has an empty option`)
   if (!Array.isArray(raw.correct) || raw.correct.length === 0) throw new Error(`Question ${number} is missing the 'correct' field`)
   raw.correct.forEach((correct) => {
     if (!Number.isInteger(correct) || correct < 0 || correct >= raw.options.length) throw new Error(`Question ${number} has a correct answer index outside its options`)
@@ -108,39 +112,6 @@ function normalizeQuestion(raw, index) {
     domain: String(raw.domain || 'General').trim() || 'General',
     difficulty: ['easy', 'medium', 'hard'].includes(String(raw.difficulty).toLowerCase()) ? String(raw.difficulty).toLowerCase() : 'medium',
   }
-}
-
-function decodePdfString(value) {
-  return value
-    .replace(/\\([nrtbf()\\])/g, (_, char) => ({ n: '\n', r: '\r', t: '\t', b: '\b', f: '\f', '(': '(', ')': ')', '\\': '\\' })[char] || char)
-    .replace(/\\([0-7]{1,3})/g, (_, octal) => String.fromCharCode(parseInt(octal, 8)))
-}
-
-function extractPdfText(buffer) {
-  const raw = new TextDecoder('latin1').decode(buffer)
-  const blocks = raw.match(/BT[\s\S]*?ET/g) || []
-  return blocks
-    .flatMap((block) => block.match(/\((?:\\.|[^\\()])*\)/g) || [])
-    .map((token) => decodePdfString(token.slice(1, -1)))
-    .join('\n')
-    .split('')
-    .map((char) => {
-      const code = char.charCodeAt(0)
-      return code < 32 && char !== '\n' && char !== '\r' && char !== '\t' ? ' ' : char
-    })
-    .join('')
-    .replace(/[ \t]{2,}/g, ' ')
-    .replace(/\n{3,}/g, '\n\n')
-    .trim()
-}
-
-function shuffle(items) {
-  const copy = [...items]
-  for (let i = copy.length - 1; i > 0; i -= 1) {
-    const j = Math.floor(Math.random() * (i + 1))
-    ;[copy[i], copy[j]] = [copy[j], copy[i]]
-  }
-  return copy
 }
 
 function Header() {
@@ -203,7 +174,6 @@ async function fetchExams() {
 
 function Dashboard() {
   const { user } = useAuth()
-  const { loading, error, data } = useAsyncData(fetchExams, [])
   const [tick, setTick] = useState(0)
   const navigate = useNavigate()
 
@@ -216,8 +186,8 @@ function Dashboard() {
     return () => supabase.removeChannel(channel)
   }, [])
 
-  const refresh = useAsyncData(fetchExams, [tick])
-  const exams = (refresh.data || data)?.exams || []
+  const { loading, error, data } = useAsyncData(fetchExams, [tick])
+  const exams = data?.exams || []
   const attempts = exams.flatMap((exam) => exam.exam_stats || [])
   const totalQuestions = exams.reduce((sum, exam) => sum + (exam.questions?.[0]?.count || 0), 0)
   const overallAvg = attempts.length ? attempts.reduce((sum, stat) => sum + Number(stat.avg_score || 0), 0) / attempts.length : 0
@@ -243,8 +213,8 @@ function Dashboard() {
           <h2 className="text-xl font-bold text-white">Shared Exams</h2>
           <Button icon={Plus} onClick={() => navigate('/exams/new')}>Create New Exam</Button>
         </div>
-        {(loading || refresh.loading) && !exams.length ? <LoadingCards /> : null}
-        {error || refresh.error ? <ErrorBox message={error || refresh.error} /> : null}
+        {loading && !exams.length ? <LoadingCards /> : null}
+        {error ? <ErrorBox message={error} /> : null}
         <section className="mt-4 grid gap-4 lg:grid-cols-2">
           {exams.map((exam) => {
             const stats = exam.exam_stats?.[0]
@@ -300,7 +270,7 @@ function ErrorBox({ message }) {
       </div>
     )
   }
-  return <div className="mt-4 rounded-lg border border-red-500/30 bg-red-500/10 p-4 text-sm text-red-200">{message}</div>
+  return <div className="mt-4 whitespace-pre-line rounded-lg border border-red-500/30 bg-red-500/10 p-4 text-sm text-red-200">{message}</div>
 }
 
 function isMissingSchemaError(message = '') {
@@ -469,13 +439,14 @@ function ExamDetailPage() {
     return exam
   }, [examId])
   const [config, setConfig] = useState(null)
+  const [sessionError, setSessionError] = useState('')
 
   useEffect(() => {
     if (data && !config) setConfig({ ...(data.exam_config || {}), shuffle: true, showExplanations: 'end', allowFlagging: true })
   }, [data, config])
 
-  if (loading || !config) return <Shell><main className="p-6">Loading exam...</main></Shell>
   if (error) return <Shell><main className="p-6"><ErrorBox message={error} /></main></Shell>
+  if (loading || !config) return <Shell><main className="p-6">Loading exam...</main></Shell>
   const max = Math.max(1, data.questions.length)
 
   return (
@@ -493,10 +464,22 @@ function ExamDetailPage() {
             <Field label="Time limit minutes" type="number" value={config.timeLimit} onChange={(value) => setConfig({ ...config, timeLimit: Number(value) })} />
             <Field label="Passing score %" type="number" value={config.passingScore} onChange={(value) => setConfig({ ...config, passingScore: Number(value) })} />
           </div>
-          <Button className="mt-6 w-full" icon={ShieldAlert} onClick={() => {
-            const sessionId = uid()
-            sessionStorage.setItem(`exam_session_${sessionId}`, JSON.stringify({ exam: data, config: { ...config, totalQuestions: Math.min(config.totalQuestions, max) } }))
-            navigate(`/exam-session/${sessionId}`)
+          {data.questions.length === 0 ? <p className="mt-5 text-amber-200">Add questions before starting this exam.</p> : null}
+          {sessionError ? <ErrorBox message={sessionError} /> : null}
+          <Button className="mt-6 w-full" icon={ShieldAlert} disabled={data.questions.length === 0} onClick={() => {
+            try {
+              const sessionId = uid()
+              const sessionConfig = {
+                ...config,
+                totalQuestions: Math.max(1, Math.min(Number(config.totalQuestions) || 1, data.questions.length)),
+                timeLimit: Math.max(1, Number(config.timeLimit) || 1),
+                passingScore: Math.max(0, Math.min(100, Number(config.passingScore) || 0)),
+              }
+              sessionStorage.setItem(`exam_session_${sessionId}`, JSON.stringify(createExamSession(data, sessionConfig)))
+              navigate(`/exam-session/${sessionId}`)
+            } catch {
+              setSessionError('Could not save this exam in your browser. Check available storage and try again.')
+            }
           }}>Begin Exam</Button>
         </Card>
       </main>
@@ -512,7 +495,7 @@ function ManagerPage() {
   const [error, setError] = useState('')
   const fileInputRef = useRef(null)
   const [refresh, setRefresh] = useState(0)
-  const { data, loading } = useAsyncData(async () => {
+  const { data, loading, error: loadError } = useAsyncData(async () => {
     const { data: exam, error: examError } = await supabase.from('exams').select('*').eq('id', examId).single()
     if (examError) throw examError
     const { data: questions, error: questionError } = await supabase.from('questions').select('*, creator:profiles!questions_created_by_fkey(display_name)').eq('exam_id', examId).order('created_at')
@@ -550,13 +533,26 @@ function ManagerPage() {
   }
 
   if (loading) return <Shell><main className="p-6">Loading questions...</main></Shell>
+  if (loadError) return <Shell><main className="p-6"><ErrorBox message={loadError} /></main></Shell>
   return (
     <Shell>
       <main className="mx-auto grid max-w-7xl gap-5 px-4 py-6 lg:grid-cols-[420px_1fr] md:px-6">
         <Card className="p-5">
           <h2 className="text-xl font-bold text-white">{data.exam.name}</h2>
           <p className="mt-1 text-sm text-slate-400">Anyone can add questions. You can edit or delete only questions you created.</p>
-          <input ref={fileInputRef} type="file" accept=".json,.txt,application/json,text/plain" className="hidden" onChange={async (event) => { const file = event.target.files?.[0]; if (file) setJsonText(await file.text()); event.target.value = '' }} />
+          <input ref={fileInputRef} type="file" accept=".json,.txt,application/json,text/plain" className="hidden" onChange={async (event) => {
+            const file = event.target.files?.[0]
+            try {
+              if (file) {
+                setJsonText(await file.text())
+                setPreview([])
+                setError('')
+              }
+            } catch {
+              setError('Could not read that file. Please try another JSON file.')
+            }
+            event.target.value = ''
+          }} />
           <textarea className={`${ui.input} mt-4 font-mono text-sm`} rows={10} value={jsonText} onChange={(event) => setJsonText(event.target.value)} placeholder='[{"question":"...","options":["A","B"],"correct":[0],"explanation":"..."}]' />
           <div className="mt-3 flex flex-wrap gap-2">
             <Button variant="secondary" icon={FileJson} onClick={() => fileInputRef.current?.click()}>Select JSON File</Button>
@@ -577,11 +573,11 @@ function ManagerPage() {
   )
 }
 
-const examInitial = { currentIndex: 0, answers: {}, flagged: new Set(), timeRemaining: 0, violations: { tabSwitches: 0, fullscreenExits: 0 }, status: 'active', startedAt: new Date().toISOString() }
+const examInitial = { currentIndex: 0, answers: {}, flagged: new Set(), timeRemaining: 0, violations: { tabSwitches: 0, fullscreenExits: 0 }, status: 'active' }
 function examReducer(state, action) {
   switch (action.type) {
-    case 'START': return { ...examInitial, questions: action.questions, config: action.config, exam: action.exam, timeRemaining: action.config.timeLimit * 60, startedAt: new Date().toISOString() }
-    case 'TICK': return { ...state, timeRemaining: Math.max(0, state.timeRemaining - 1) }
+    case 'START': return { ...examInitial, ...action.session, flagged: new Set(action.session.flagged || []), timeRemaining: remainingSeconds(action.session.endsAt), status: 'active' }
+    case 'SYNC_TIME': return { ...state, timeRemaining: remainingSeconds(state.endsAt) }
     case 'GO': return { ...state, currentIndex: Math.max(0, Math.min(action.index, state.questions.length - 1)) }
     case 'ANSWER': {
       const existing = state.answers[action.questionId] || []
@@ -595,7 +591,8 @@ function examReducer(state, action) {
       return { ...state, flagged }
     }
     case 'VIOLATION': return { ...state, violations: { ...state.violations, [action.kind]: state.violations[action.kind] + 1 } }
-    case 'SUBMIT': return { ...state, status: 'submitted', completedAt: new Date().toISOString() }
+    case 'SUBMIT': return { ...state, status: 'submitting' }
+    case 'SUBMIT_ERROR': return { ...state, status: 'active' }
     default: return state
   }
 }
@@ -606,28 +603,35 @@ function LiveExamPage() {
   const navigate = useNavigate()
   const [exam, dispatch] = useReducer(examReducer, examInitial)
   const [showSubmit, setShowSubmit] = useState(false)
-  const blocker = useBlocker(({ currentLocation, nextLocation }) => exam.status === 'active' && currentLocation.pathname !== nextLocation.pathname)
+  const [submitError, setSubmitError] = useState('')
+  const [saveError, setSaveError] = useState('')
+  const submitInFlight = useRef(false)
+  const autoSubmitted = useRef(false)
+  const allowNavigation = useRef(false)
+  const blocker = useBlocker(({ currentLocation, nextLocation }) => !allowNavigation.current && exam.questions?.length && exam.status !== 'submitted' && currentLocation.pathname !== nextLocation.pathname)
 
   useEffect(() => {
     if (blocker.state === 'blocked') {
-      if (window.confirm('Leaving will submit your exam. Continue?')) blocker.proceed()
+      if (window.confirm('Your exam progress is saved in this browser. Leave the exam?')) blocker.proceed()
       else blocker.reset()
     }
   }, [blocker])
 
   useEffect(() => {
-    const stored = JSON.parse(sessionStorage.getItem(`exam_session_${sessionId}`) || 'null')
-    if (!stored) {
+    let stored = null
+    try { stored = JSON.parse(sessionStorage.getItem(`exam_session_${sessionId}`) || 'null') } catch { /* invalid session */ }
+    if (!stored?.questions?.length || !stored?.endsAt || !stored?.exam?.id) {
+      allowNavigation.current = true
       navigate('/')
       return
     }
-    const questions = shuffle(stored.exam.questions).slice(0, stored.config.totalQuestions)
-    dispatch({ type: 'START', exam: stored.exam, config: stored.config, questions })
+    dispatch({ type: 'START', session: stored })
     try { document.documentElement.requestFullscreen?.().catch(() => {}) } catch { /* ignore */ }
   }, [sessionId, navigate])
 
   useEffect(() => {
-    const timer = setInterval(() => dispatch({ type: 'TICK' }), 1000)
+    if (!exam.questions?.length) return undefined
+    const timer = setInterval(() => dispatch({ type: 'SYNC_TIME' }), 1000)
     const visibility = () => { if (document.hidden) dispatch({ type: 'VIOLATION', kind: 'tabSwitches' }) }
     const fullscreen = () => { if (!document.fullscreenElement) dispatch({ type: 'VIOLATION', kind: 'fullscreenExits' }) }
     const context = (event) => event.preventDefault()
@@ -648,14 +652,41 @@ function LiveExamPage() {
       document.removeEventListener('contextmenu', context)
       document.removeEventListener('keydown', keydown)
     }
-  }, [exam.currentIndex])
+  }, [exam.currentIndex, exam.questions?.length])
 
   useEffect(() => {
-    if (exam.timeRemaining === 0 && exam.questions?.length && exam.status === 'active') submit()
+    if (!exam.questions?.length || exam.status === 'submitted') return
+    try {
+      sessionStorage.setItem(`exam_session_${sessionId}`, JSON.stringify({
+        exam: exam.exam,
+        config: exam.config,
+        questions: exam.questions,
+        startedAt: exam.startedAt,
+        endsAt: exam.endsAt,
+        currentIndex: exam.currentIndex,
+        answers: exam.answers,
+        flagged: [...exam.flagged],
+        violations: exam.violations,
+      }))
+      if (saveError) setSaveError('')
+    } catch {
+      setSaveError('Progress could not be saved in this browser. Keep this tab open until you submit.')
+    }
   // oxlint-disable-next-line react-hooks/exhaustive-deps
-  }, [exam.timeRemaining])
+  }, [exam, sessionId])
+
+  useEffect(() => {
+    if (exam.timeRemaining === 0 && exam.questions?.length && exam.status === 'active' && !autoSubmitted.current) {
+      autoSubmitted.current = true
+      submit()
+    }
+  // oxlint-disable-next-line react-hooks/exhaustive-deps
+  }, [exam.timeRemaining, exam.questions?.length, exam.status])
 
   const submit = async () => {
+    if (submitInFlight.current || !exam.questions?.length) return
+    submitInFlight.current = true
+    setSubmitError('')
     dispatch({ type: 'SUBMIT' })
     const completedAt = new Date().toISOString()
     const rows = exam.questions.map((question) => ({ question, selected: exam.answers[question.id] || [], correct: sameAnswers(exam.answers[question.id] || [], question.correct || []) }))
@@ -669,26 +700,34 @@ function LiveExamPage() {
       acc[name].percentage = (acc[name].correct / acc[name].total) * 100
       return acc
     }, {}))
-    const { data, error } = await supabase.from('exam_attempts').insert({
-      user_id: user.id,
-      exam_id: exam.exam.id,
-      config_snapshot: exam.config,
-      score,
-      passed: score >= exam.config.passingScore,
-      total_questions: rows.length,
-      correct_count: correctCount,
-      time_taken_seconds: Math.max(0, Math.round((new Date(completedAt) - new Date(exam.startedAt)) / 1000)),
-      violations: exam.violations,
-      domain_breakdown: group('domain'),
-      difficulty_breakdown: group('difficulty'),
-      answers: exam.answers,
-      flagged_questions: [...exam.flagged],
-      question_snapshot: exam.questions,
-      started_at: exam.startedAt,
-      completed_at: completedAt,
-    }).select('id').single()
-    if (error) alert(error.message)
-    else navigate(`/results/${data.id}`, { replace: true })
+    try {
+      const { data, error } = await supabase.from('exam_attempts').insert({
+        user_id: user.id,
+        exam_id: exam.exam.id,
+        config_snapshot: exam.config,
+        score,
+        passed: score >= exam.config.passingScore,
+        total_questions: rows.length,
+        correct_count: correctCount,
+        time_taken_seconds: Math.max(0, Math.round((new Date(completedAt) - new Date(exam.startedAt)) / 1000)),
+        violations: exam.violations,
+        domain_breakdown: group('domain'),
+        difficulty_breakdown: group('difficulty'),
+        answers: exam.answers,
+        flagged_questions: [...exam.flagged],
+        question_snapshot: exam.questions,
+        started_at: exam.startedAt,
+        completed_at: completedAt,
+      }).select('id').single()
+      if (error) throw error
+      allowNavigation.current = true
+      sessionStorage.removeItem(`exam_session_${sessionId}`)
+      navigate(`/results/${data.id}`, { replace: true })
+    } catch (error) {
+      setSubmitError(error.message || 'Could not submit the exam. Please retry.')
+      dispatch({ type: 'SUBMIT_ERROR' })
+      submitInFlight.current = false
+    }
   }
 
   if (!exam.questions?.length) return <div className="grid min-h-screen place-items-center bg-[#0f1117] text-slate-100">Preparing exam...</div>
@@ -697,7 +736,7 @@ function LiveExamPage() {
   const multi = (current.correct || []).length > 1
   return (
     <div className="h-screen overflow-hidden bg-[#0f1117] text-slate-100 select-none">
-      {showSubmit ? <div className="fixed inset-0 z-50 grid place-items-center bg-black/70 p-4"><Card className="max-w-md p-6"><h2 className="text-xl font-bold">Submit Exam?</h2><p className="mt-2 text-slate-400">Answered {Object.keys(exam.answers).length} of {exam.questions.length}. Flagged {exam.flagged.size}.</p><div className="mt-5 flex gap-2"><Button variant="secondary" onClick={() => setShowSubmit(false)}>Go Back</Button><Button variant="danger" onClick={submit}>Confirm Submit</Button></div></Card></div> : null}
+      {showSubmit ? <div className="fixed inset-0 z-50 grid place-items-center bg-black/70 p-4"><Card className="max-w-md p-6"><h2 className="text-xl font-bold">Submit Exam?</h2><p className="mt-2 text-slate-400">Answered {Object.keys(exam.answers).length} of {exam.questions.length}. Flagged {exam.flagged.size}.</p>{submitError ? <ErrorBox message={submitError} /> : null}<div className="mt-5 flex gap-2"><Button variant="secondary" disabled={exam.status === 'submitting'} onClick={() => setShowSubmit(false)}>Go Back</Button><Button variant="danger" disabled={exam.status === 'submitting'} onClick={submit}>{exam.status === 'submitting' ? 'Submitting...' : 'Confirm Submit'}</Button></div></Card></div> : null}
       <div className="flex h-full">
         <aside className="hidden w-[280px] flex-col bg-[#1a1d27] p-4 md:flex">
           <h1 className="font-bold">{exam.exam.name}</h1>
@@ -710,12 +749,12 @@ function LiveExamPage() {
           <Button className="mt-4" variant="warning" icon={ListFilter} onClick={() => setShowSubmit(true)}>Review & Submit</Button>
         </aside>
         <main className="flex min-w-0 flex-1 flex-col">
-          <div className="flex items-center justify-between border-b border-white/10 bg-[#1a1d27] p-3"><Badge tone="amber"><AlertTriangle className="h-3 w-3" /> {exam.violations.tabSwitches + exam.violations.fullscreenExits} integrity violations</Badge><Button variant="danger" onClick={() => setShowSubmit(true)}>Submit Exam</Button></div>
+          <div className="flex items-center justify-between border-b border-white/10 bg-[#1a1d27] p-3"><div><Badge tone="amber"><AlertTriangle className="h-3 w-3" /> {exam.violations.tabSwitches + exam.violations.fullscreenExits} integrity violations</Badge>{saveError ? <p className="mt-1 text-xs text-red-300">{saveError}</p> : null}</div><Button variant="danger" onClick={() => setShowSubmit(true)}>Submit Exam</Button></div>
           <section className="overflow-auto p-4 md:p-8">
             <div className="mx-auto max-w-4xl">
               <div className="flex gap-2"><Badge>Question {exam.currentIndex + 1}</Badge><Badge tone="slate">{current.domain}</Badge><Badge tone="amber">{current.difficulty}</Badge>{multi ? <Badge tone="amber">Select all that apply</Badge> : null}</div>
               <h2 className="mt-5 text-xl font-semibold leading-8">{current.question_text}</h2>
-              <div className="mt-6 space-y-3">{current.options.map((option, index) => <button key={option} type="button" onClick={() => dispatch({ type: 'ANSWER', questionId: current.id, optionIndex: index, multi })} className={`w-full rounded-lg border p-4 text-left ${selected.includes(index) ? 'border-[#4f8ef7] bg-[#4f8ef7]/15' : 'border-white/10 bg-[#1a1d27]'}`}>{String.fromCharCode(65 + index)}. {option}</button>)}</div>
+              <div className="mt-6 space-y-3">{current.options.map((option, index) => <button key={option} type="button" aria-pressed={selected.includes(index)} onClick={() => dispatch({ type: 'ANSWER', questionId: current.id, optionIndex: index, multi })} className={`w-full rounded-lg border p-4 text-left ${selected.includes(index) ? 'border-[#4f8ef7] bg-[#4f8ef7]/15' : 'border-white/10 bg-[#1a1d27]'}`}>{String.fromCharCode(65 + index)}. {option}</button>)}</div>
               <div className="mt-8 flex flex-wrap justify-between gap-3"><Button variant="secondary" onClick={() => dispatch({ type: 'GO', index: exam.currentIndex - 1 })}>Previous</Button><Button variant={exam.flagged.has(current.id) ? 'warning' : 'secondary'} icon={Flag} onClick={() => dispatch({ type: 'FLAG', questionId: current.id })}>Flag</Button><Button onClick={() => dispatch({ type: 'GO', index: exam.currentIndex + 1 })}>Next</Button></div>
             </div>
           </section>
@@ -772,45 +811,6 @@ function isMarkdownNote(note) {
   return note?.note_type === 'markdown' || /\.md$|\.markdown$/i.test(note?.title || '')
 }
 
-function MarkdownContent({ content }) {
-  return (
-    <div className="max-w-[820px] text-slate-200">
-      <ReactMarkdown
-        remarkPlugins={[remarkGfm]}
-        components={{
-          h1: ({ children }) => <h1 className="mb-4 mt-1 text-3xl font-black text-[#60a5fa]">{children}</h1>,
-          h2: ({ children }) => <h2 className="mb-3 mt-7 border-b border-white/10 pb-2 text-2xl font-extrabold text-blue-200">{children}</h2>,
-          h3: ({ children }) => <h3 className="mb-2 mt-5 text-xl font-bold text-blue-100">{children}</h3>,
-          p: ({ children }) => <p className="mb-4 leading-8 text-slate-200">{children}</p>,
-          strong: ({ children }) => <strong className="font-extrabold text-white">{children}</strong>,
-          em: ({ children }) => <em className="text-slate-100">{children}</em>,
-          a: ({ href, children }) => <a className="text-[#60a5fa] underline underline-offset-4 hover:text-blue-200" href={href} target="_blank" rel="noreferrer">{children}</a>,
-          hr: () => <hr className="my-6 border-white/10" />,
-          ul: ({ children }) => <ul className="mb-4 ml-6 list-disc space-y-2 leading-7 text-slate-200">{children}</ul>,
-          ol: ({ children }) => <ol className="mb-4 ml-6 list-decimal space-y-2 leading-7 text-slate-200">{children}</ol>,
-          li: ({ children }) => <li className="pl-1">{children}</li>,
-          code: ({ className, children }) => {
-            const block = className || String(children).includes('\n')
-            if (block) {
-              return <code className="block overflow-x-auto rounded-lg border border-white/10 bg-[#020617] p-4 font-mono text-sm leading-7 text-blue-100">{children}</code>
-            }
-            return <code className="rounded-md border border-white/10 bg-[#020617] px-1.5 py-0.5 font-mono text-sm text-[#93c5fd]">{children}</code>
-          },
-          pre: ({ children }) => <pre className="mb-5 overflow-x-auto rounded-lg bg-transparent">{children}</pre>,
-          table: ({ children }) => <div className="mb-6 overflow-x-auto rounded-lg border border-white/10"><table className="min-w-full border-collapse text-sm">{children}</table></div>,
-          thead: ({ children }) => <thead className="bg-[#1e293b] text-blue-100">{children}</thead>,
-          tbody: ({ children }) => <tbody className="divide-y divide-white/10">{children}</tbody>,
-          tr: ({ children }) => <tr className="odd:bg-white/[0.03] even:bg-[#111827]">{children}</tr>,
-          th: ({ children }) => <th className="border-r border-white/10 px-4 py-3 text-left font-bold last:border-r-0">{children}</th>,
-          td: ({ children }) => <td className="border-r border-white/10 px-4 py-3 align-top text-slate-200 last:border-r-0">{children}</td>,
-        }}
-      >
-        {content}
-      </ReactMarkdown>
-    </div>
-  )
-}
-
 function NotePreview({ note, user, onDelete }) {
   if (!note) {
     return <Card className="p-5 text-slate-300">Select a note to view it, or upload shared notes for everyone.</Card>
@@ -826,7 +826,7 @@ function NotePreview({ note, user, onDelete }) {
       </div>
       <div className="max-h-[70vh] overflow-auto p-5 md:p-7">
         {isMarkdownNote(note)
-          ? <MarkdownContent content={note.content || ''} />
+          ? <Suspense fallback={<p className="text-slate-400">Loading note...</p>}><MarkdownContent content={note.content || ''} /></Suspense>
           : <pre className="max-w-[820px] whitespace-pre-wrap break-words font-mono text-sm leading-7 text-slate-200">{note.content}</pre>}
       </div>
     </Card>
@@ -838,6 +838,9 @@ function NotesPage() {
   const [refresh, setRefresh] = useState(0)
   const [query, setQuery] = useState('')
   const [viewMode, setViewMode] = useState('split')
+  const [uploadError, setUploadError] = useState('')
+  const [uploadWarning, setUploadWarning] = useState('')
+  const [uploading, setUploading] = useState(false)
   const [searchParams] = useSearchParams()
   const navigate = useNavigate()
   const fileRef = useRef(null)
@@ -852,13 +855,31 @@ function NotesPage() {
     return () => supabase.removeChannel(channel)
   }, [])
   const upload = async (files) => {
+    const failures = []
+    const warnings = []
+    let uploaded = 0
+    setUploading(true)
+    setUploadError('')
+    setUploadWarning('')
     for (const file of Array.from(files || [])) {
-      const extension = file.name.split('.').pop()?.toLowerCase()
-      const isPdf = extension === 'pdf'
-      const content = isPdf ? extractPdfText(await file.arrayBuffer()) || 'No readable text extracted. This PDF may be image-based.' : await file.text()
-      await supabase.from('reference_notes').insert({ title: file.name, content, note_type: extension === 'md' || extension === 'markdown' ? 'markdown' : isPdf ? 'pdf' : 'text', created_by: user.id, file_size: file.size })
+      try {
+        const extension = file.name.split('.').pop()?.toLowerCase()
+        if (!['pdf', 'md', 'markdown', 'txt'].includes(extension)) throw new Error('Unsupported file type')
+        if (file.size > 10 * 1024 * 1024) throw new Error('File exceeds the 10 MB limit')
+        const isPdf = extension === 'pdf'
+        const content = isPdf ? await extractPdfText(await file.arrayBuffer()) : await file.text()
+        if (isPdf && content.length < 40) warnings.push(`${file.name}: little readable text was found. Try a text-selectable PDF or Markdown file.`)
+        const { error: insertError } = await supabase.from('reference_notes').insert({ title: file.name, content: content || 'No readable text extracted.', note_type: extension === 'md' || extension === 'markdown' ? 'markdown' : isPdf ? 'pdf' : 'text', created_by: user.id, file_size: file.size })
+        if (insertError) throw insertError
+        uploaded += 1
+      } catch (error) {
+        failures.push(`${file.name}: ${error.message}`)
+      }
     }
-    setRefresh((value) => value + 1)
+    if (uploaded) setRefresh((value) => value + 1)
+    setUploadError(failures.join('\n'))
+    setUploadWarning(warnings.join('\n'))
+    setUploading(false)
   }
   const notes = (data || []).filter((note) => `${note.title} ${note.content}`.toLowerCase().includes(query.toLowerCase()))
   const selectedId = searchParams.get('note')
@@ -884,15 +905,17 @@ function NotesPage() {
             <div className="flex rounded-lg border border-white/10 bg-[#11151f] p-1">
               {['split', 'preview', 'list'].map((mode) => <button key={mode} type="button" onClick={() => setViewMode(mode)} className={`rounded-md px-3 py-1.5 text-sm font-bold capitalize ${viewMode === mode ? 'bg-[#4f8ef7] text-white' : 'text-slate-300'}`}>{mode}</button>)}
             </div>
-            <input ref={fileRef} type="file" multiple accept=".pdf,.md,.txt,.markdown" className="hidden" onChange={(event) => upload(event.target.files)} />
-            <Button onClick={() => fileRef.current?.click()}>+ Upload Notes</Button>
+            <input ref={fileRef} type="file" multiple accept=".pdf,.md,.txt,.markdown" className="hidden" onChange={(event) => { upload(event.target.files); event.target.value = '' }} />
+            <Button disabled={uploading} onClick={() => fileRef.current?.click()}>{uploading ? 'Uploading...' : '+ Upload Notes'}</Button>
           </div>
         </div>
         {loading ? <p className="mt-4">Loading...</p> : null}
         {error ? <ErrorBox message={error} /> : null}
+        {uploadError ? <ErrorBox message={uploadError} /> : null}
+        {uploadWarning ? <p className="mt-4 whitespace-pre-line rounded-lg border border-amber-500/30 bg-amber-500/10 p-4 text-sm text-amber-100">{uploadWarning}</p> : null}
         <section className={`mt-5 grid gap-4 ${viewMode === 'split' ? 'lg:grid-cols-[300px_1fr]' : 'grid-cols-1'}`}>
           {showList ? (
-            <Card className="p-3">
+            <Card className="p-3" onDragOver={(event) => event.preventDefault()} onDrop={(event) => { event.preventDefault(); upload(event.dataTransfer.files) }}>
               <div className="space-y-2">
                 {notes.map((note) => {
                   const active = note.id === selectedNote?.id
@@ -903,7 +926,8 @@ function NotesPage() {
                     </button>
                   )
                 })}
-                {!notes.length ? <div className="p-4 text-center text-sm text-slate-400">No notes match your search.</div> : null}
+                {!notes.length ? <div className="p-4 text-center text-sm text-slate-400">{query ? 'No notes match your search.' : 'Drop PDF, Markdown, or text files here, or use Upload Notes.'}</div> : null}
+                <div className="border-t border-white/10 p-3 text-center text-xs text-slate-400">Drop more files here</div>
               </div>
             </Card>
           ) : null}
@@ -923,34 +947,30 @@ function NotFound() {
   return <Shell><main className="grid min-h-[70vh] place-items-center p-6 text-center"><div><h2 className="text-3xl font-bold">404</h2><p className="mt-2 text-slate-400">That page does not exist.</p><Link className="mt-4 inline-block text-blue-300" to="/">Back to dashboard</Link></div></main></Shell>
 }
 
-function AppRoutes() {
-  return (
-    <Routes>
-      <Route path="/login" element={<AuthLayout mode="login" />} />
-      <Route path="/signup" element={<AuthLayout mode="signup" />} />
-      <Route path="/forgot-password" element={<AuthLayout mode="forgot" />} />
-      <Route path="/" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
-      <Route path="/exams" element={<ProtectedRoute><Dashboard /></ProtectedRoute>} />
-      <Route path="/exams/new" element={<ProtectedRoute><CreateExamPage /></ProtectedRoute>} />
-      <Route path="/exams/:examId" element={<ProtectedRoute><ExamDetailPage /></ProtectedRoute>} />
-      <Route path="/exams/:examId/manage" element={<ProtectedRoute><ManagerPage /></ProtectedRoute>} />
-      <Route path="/exam-session/:sessionId" element={<ProtectedRoute><LiveExamPage /></ProtectedRoute>} />
-      <Route path="/results/:attemptId" element={<ProtectedRoute><ResultsPage /></ProtectedRoute>} />
-      <Route path="/notes" element={<ProtectedRoute><NotesPage /></ProtectedRoute>} />
-      <Route path="/notes/:noteId" element={<ProtectedRoute><NoteDetailPage /></ProtectedRoute>} />
-      <Route path="/history" element={<ProtectedRoute><HistoryPage /></ProtectedRoute>} />
-      <Route path="/profile" element={<ProtectedRoute><ProfilePage /></ProtectedRoute>} />
-      <Route path="*" element={<ProtectedRoute><NotFound /></ProtectedRoute>} />
-    </Routes>
-  )
-}
+const protectedPage = (page) => <ProtectedRoute>{page}</ProtectedRoute>
+
+const router = createBrowserRouter([{
+  path: '/',
+  element: <AuthProvider><Outlet /></AuthProvider>,
+  children: [
+    { path: 'login', element: <AuthLayout mode="login" /> },
+    { path: 'signup', element: <AuthLayout mode="signup" /> },
+    { path: 'forgot-password', element: <AuthLayout mode="forgot" /> },
+    { index: true, element: protectedPage(<Dashboard />) },
+    { path: 'exams', element: protectedPage(<Dashboard />) },
+    { path: 'exams/new', element: protectedPage(<CreateExamPage />) },
+    { path: 'exams/:examId', element: protectedPage(<ExamDetailPage />) },
+    { path: 'exams/:examId/manage', element: protectedPage(<ManagerPage />) },
+    { path: 'exam-session/:sessionId', element: protectedPage(<LiveExamPage />) },
+    { path: 'results/:attemptId', element: protectedPage(<ResultsPage />) },
+    { path: 'notes', element: protectedPage(<NotesPage />) },
+    { path: 'notes/:noteId', element: protectedPage(<NoteDetailPage />) },
+    { path: 'history', element: protectedPage(<HistoryPage />) },
+    { path: 'profile', element: protectedPage(<ProfilePage />) },
+    { path: '*', element: protectedPage(<NotFound />) },
+  ],
+}])
 
 export default function App() {
-  return (
-    <BrowserRouter>
-      <AuthProvider>
-        <AppRoutes />
-      </AuthProvider>
-    </BrowserRouter>
-  )
+  return <RouterProvider router={router} />
 }

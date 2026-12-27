@@ -145,11 +145,13 @@ function makeQuestions(bank) {
   return bank.topics.flatMap(([scenario, answer, wrongA, wrongB, wrongC, explanation], topicIndex) =>
     variants.map((variant, variantIndex) => {
       const domain = bank.domains[(topicIndex + variantIndex) % bank.domains.length]
+      const options = [answer, wrongA, wrongB, wrongC]
+      const answerIndex = (topicIndex + variantIndex) % options.length
       return {
         id: `${bank.id}_q${String(topicIndex * variants.length + variantIndex + 1).padStart(2, '0')}`,
         question: `${variant.prefix} ${scenario} ${variant.suffix}`,
-        options: [answer, wrongA, wrongB, wrongC],
-        correct: [0],
+        options: options.map((_, index) => options[(index - answerIndex + options.length) % options.length]),
+        correct: [answerIndex],
         explanation,
         domain,
         difficulty: variant.difficulty,

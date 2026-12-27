@@ -15,6 +15,10 @@ SUPABASE_SECRET_KEY=sb_secret_your-key
 
 Only the `VITE_` variables are exposed to the browser. Keep the secret key private and use it only for seeding.
 
+Run `npm run doctor` before migration or deployment. It checks the configured URL, DNS, Postgres URI format, and SPA redirect without printing credentials. A successful local build does not prove that Supabase is reachable or that Netlify has its own environment variables set.
+
+For Netlify, set `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` in the site's build environment and redeploy. The local `.env` is intentionally ignored by Git and is not deployed. Copy the project URL and database connection URI directly from Supabase; `DATABASE_URL` must start with `postgresql://`, not `https://`.
+
 ## Supabase Auth URLs
 
 In Supabase Dashboard → Authentication → URL Configuration:
@@ -65,6 +69,9 @@ npm run db:seed
 ```
 
 The seed inserts shared preloaded exams and questions. It is repeatable for the seeded exams.
+The starter banks contain repeated variants of 15 scenarios per exam. They are practice samples, not a calibrated question bank.
+
+To repair answer positions on an existing seeded project without replacing question IDs, first run `npm run db:repair-answers` to inspect the proposed changes. Then run `npm run db:repair-answers -- --apply`. This verifies the system questions against the seed content before updating only their option order and correct index.
 
 ## Run Locally
 
@@ -74,6 +81,18 @@ npm run dev
 ```
 
 Open `http://localhost:5173`.
+
+For automated checks:
+
+```bash
+npm run lint
+npm test
+npm run test:e2e
+npm run build
+npm audit
+```
+
+The browser tests use mocked Supabase responses and require a local `.env` with the Vite URL and publishable key. Run `npx playwright install chromium` once if the browser binary is missing. A live sign-in, migration, seed, and upload smoke test still require a reachable Supabase project.
 
 ## Routes
 
@@ -105,6 +124,8 @@ Private content:
 
 - Exam attempts are visible only to the user who created them.
 - Exam stats are visible only to the owning user.
+
+Scoring and timing are browser-based for personal practice. This app is not a tamper-resistant proctoring system.
 
 ## Build
 
