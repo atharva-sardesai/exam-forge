@@ -38,6 +38,7 @@ import { createExamSession, remainingSeconds } from './lib/examSession'
 import { extractPdfText } from './lib/pdfText'
 
 const MarkdownContent = lazy(() => import('./components/MarkdownContent'))
+const CatMode = lazy(() => import('./cat/CatMode.jsx'))
 
 const ui = {
   page: 'min-h-screen bg-[#0f1117] text-slate-100',
@@ -131,6 +132,7 @@ function Header() {
         </Link>
         <nav className="flex flex-wrap items-center gap-2">
           <Link className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 hover:bg-white/10" to="/exams">Exams</Link>
+          <Link className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 hover:bg-white/10" to="/cat">CAT</Link>
           <Link className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 hover:bg-white/10" to="/notes">Notes</Link>
           <Link className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 hover:bg-white/10" to="/history">History</Link>
           <Link className="rounded-lg px-3 py-2 text-sm font-semibold text-slate-300 hover:bg-white/10" to="/profile">Profile</Link>
@@ -949,6 +951,10 @@ function NotFound() {
 
 const protectedPage = (page) => <ProtectedRoute>{page}</ProtectedRoute>
 
+function CatPage({ screen }) {
+  return <Suspense fallback={<div className="min-h-screen bg-[#0f1117] p-6 text-slate-400">Loading CAT practice...</div>}><CatMode screen={screen} /></Suspense>
+}
+
 const router = createBrowserRouter([{
   path: '/',
   element: <AuthProvider><Outlet /></AuthProvider>,
@@ -958,6 +964,16 @@ const router = createBrowserRouter([{
     { path: 'forgot-password', element: <AuthLayout mode="forgot" /> },
     { index: true, element: protectedPage(<Dashboard />) },
     { path: 'exams', element: protectedPage(<Dashboard />) },
+    { path: 'cat', element: protectedPage(<CatPage screen="library" />) },
+    { path: 'cat/papers/:paperId/instructions', element: protectedPage(<CatPage screen="instructions" />) },
+    { path: 'cat/papers/:paperId/practice', element: protectedPage(<CatPage screen="practice" />) },
+    { path: 'cat/manage', element: protectedPage(<CatPage screen="admin" />) },
+    { path: 'cat/manage/:paperId', element: protectedPage(<CatPage screen="admin-paper" />) },
+    { path: 'cat/attempts/:attemptId', element: protectedPage(<CatPage screen="attempt" />) },
+    { path: 'cat/results/:attemptId', element: protectedPage(<CatPage screen="results" />) },
+    { path: 'cat/results/:attemptId/review', element: protectedPage(<CatPage screen="revisit" />) },
+    { path: 'cat/analytics', element: protectedPage(<CatPage screen="analytics" />) },
+    { path: 'cat/slow-log', element: protectedPage(<CatPage screen="slow-log" />) },
     { path: 'exams/new', element: protectedPage(<CreateExamPage />) },
     { path: 'exams/:examId', element: protectedPage(<ExamDetailPage />) },
     { path: 'exams/:examId/manage', element: protectedPage(<ManagerPage />) },

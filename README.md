@@ -2,6 +2,12 @@
 
 ExamForge is a Vite/React exam simulator backed by Supabase Auth, Postgres, RLS, and Realtime.
 
+CAT Mode includes mocks, drills, a question-bank editor, skipped-question review,
+and analytics. Schema and editor access are described in
+[docs/cat-schema.md](docs/cat-schema.md); the question import format is in
+[docs/cat-import.md](docs/cat-import.md), and results review/analytics are in
+[docs/cat-analytics.md](docs/cat-analytics.md).
+
 ## Setup
 
 1. Create a Supabase project.
@@ -58,6 +64,19 @@ The migration creates:
 
 It also enables RLS and policies so exams/questions/notes are shared, while attempts and stats are private per user.
 
+For CAT Mode on an existing database, apply the additional migrations in order:
+
+```bash
+npm run db:migrate -- 002_cat_schema_rls.sql
+npm run db:migrate -- 003_cat_editor_import.sql
+npm run db:migrate -- 004_cat_analytics_review.sql
+```
+
+The second migration adds an admin-only atomic JSON import function and the
+`cat-images` Storage bucket. An administrator must grant CAT editor access to an
+existing account as described in [docs/cat-schema.md](docs/cat-schema.md).
+The third CAT migration persists skipped-question review timing and answers.
+
 ## Seed Shared Content
 
 After migrations, seed the preloaded exams and reference notes:
@@ -70,6 +89,10 @@ npm run db:seed
 
 The seed inserts shared preloaded exams and questions. It is repeatable for the seeded exams.
 The starter banks contain repeated variants of 15 scenarios per exam. They are practice samples, not a calibrated question bank.
+
+For CAT editor testing, `npm run db:seed-cat-sample` inserts one clearly marked
+original dummy paper (5 VARC, 5 DILR, 5 QA) using the local secret key. It is
+repeatable and leaves an existing paper with the same title unchanged.
 
 To repair answer positions on an existing seeded project without replacing question IDs, first run `npm run db:repair-answers` to inspect the proposed changes. Then run `npm run db:repair-answers -- --apply`. This verifies the system questions against the seed content before updating only their option order and correct index.
 
@@ -87,6 +110,7 @@ For automated checks:
 ```bash
 npm run lint
 npm test
+npm run test:cat-db
 npm run test:e2e
 npm run build
 npm audit
@@ -110,6 +134,11 @@ The browser tests use mocked Supabase responses and require a local `.env` with 
 - `/notes/:noteId`
 - `/history`
 - `/profile`
+- `/cat`
+- `/cat/manage` (CAT bank admins only)
+- `/cat/manage/:paperId` (CAT bank admins only)
+- `/cat/analytics`
+- `/cat/results/:attemptId/review`
 
 ## Security Model
 

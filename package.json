@@ -9,23 +9,32 @@
     "build": "vite build",
     "test": "node --test tests/*.test.js",
     "test:e2e": "playwright test",
+    "test:cat-db": "node scripts/testCatDb.js",
     "doctor": "node scripts/doctor.js",
     "lint": "oxlint",
     "preview": "vite preview",
     "db:migrate": "node scripts/migrate.js",
     "db:seed": "node supabase/seed.js",
+    "db:seed-cat-sample": "node supabase/seedCatSample.js",
     "db:repair-answers": "node scripts/repairSeedAnswers.js"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.108.2",
     "@tailwindcss/vite": "^4.3.1",
+    "decimal.js": "^10.6.0",
+    "katex": "^0.19.4",
     "lucide-react": "^1.21.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-markdown": "^10.1.0",
     "react-router-dom": "^7.18.8",
+    "rehype-katex": "^7.0.1",
     "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0",
     "tailwindcss": "^4.3.1"
+  },
+  "overrides": {
+    "katex": "$katex"
   },
   "devDependencies": {
     "@playwright/test": "^1.66.1",

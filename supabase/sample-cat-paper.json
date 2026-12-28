@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "paper": {
+    "title": "ExamForge CAT Starter (Dummy)",
+    "source": "custom",
+    "section_time_seconds": 2400
+  },
+  "stimuli": [
+    {
+      "ref": "library-rc",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "The Neighborhood Library",
+      "topic": "RC",
+      "body_md": "A neighborhood library began letting readers reserve books online. The reservation system did not replace the reading room; it simply reduced the time people spent searching the shelves. Staff noticed that visitors who arrived with a reserved book often stayed to browse other sections.\n\nAfter three months, the library extended its evening hours. The change was based on a survey showing that many visitors could only come after work. The library kept a small paper catalogue for visitors who preferred it."
+    },
+    {
+      "ref": "market-set",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Market Stall Sales",
+      "topic": "Tables-Charts",
+      "body_md": "A weekend market recorded the following number of baskets sold. Each stall sold only one type of basket.\n\n| Stall | Baskets sold |\n| --- | ---: |\n| A | 12 |\n| B | 15 |\n| C | 9 |\n| D | 18 |\n| E | 6 |"
+    }
+  ],
+  "questions": [
+    {
+      "section": "VARC", "order_in_section": 1, "stimulus_ref": "library-rc", "qtype": "MCQ", "topic": "RC", "difficulty": 1,
+      "stem_md": "What was the immediate purpose of the online reservation system?",
+      "options": ["To close the reading room", "To reduce time spent finding books", "To remove the paper catalogue", "To shorten evening hours"],
+      "correct_option": 1,
+      "solution_md": "The passage says reservations reduced the time spent searching the shelves."
+    },
+    {
+      "section": "VARC", "order_in_section": 2, "stimulus_ref": "library-rc", "qtype": "MCQ", "topic": "RC", "difficulty": 1,
+      "stem_md": "Which service did the library keep for visitors who preferred it?",
+      "options": ["A paper catalogue", "A delivery van", "A second reading room", "A telephone hotline"],
+      "correct_option": 0,
+      "solution_md": "The final sentence says a small paper catalogue remained available."
+    },
+    {
+      "section": "VARC", "order_in_section": 3, "stimulus_ref": "library-rc", "qtype": "MCQ", "topic": "RC", "difficulty": 1,
+      "stem_md": "What led the library to extend its evening hours?",
+      "options": ["A shortage of books", "A staff vote", "A visitor survey", "The reservation software"],
+      "correct_option": 2,
+      "solution_md": "A survey showed that many visitors could only come after work."
+    },
+    {
+      "section": "VARC", "order_in_section": 4, "qtype": "TITA", "topic": "Para-jumble", "difficulty": 1,
+      "stem_md": "Arrange these steps in a sensible order. Enter the four digits without spaces.\n\n1. Then the seed sprouts.\n2. First, a seed is planted.\n3. Next, leaves grow.\n4. Finally, a flower appears.",
+      "correct_tita": "2134",
+      "solution_md": "The sequence is planting, sprouting, leaves, then flowering: 2-1-3-4."
+    },
+    {
+      "section": "VARC", "order_in_section": 5, "qtype": "MCQ", "topic": "Para summary", "difficulty": 1,
+      "stem_md": "Choose the best summary: A town added shaded benches to its walking trail. More residents used the trail at midday, but the town still planned to add drinking-water points.",
+      "options": ["Shade increased midday use, while water access remained a planned improvement.", "The town removed all benches from its trail.", "Residents stopped walking at midday after benches were added.", "Water points were installed before the benches."],
+      "correct_option": 0,
+      "solution_md": "The first option keeps both the observed change and the remaining plan."
+    },
+    {
+      "section": "DILR", "order_in_section": 1, "stimulus_ref": "market-set", "qtype": "MCQ", "topic": "Tables-Charts", "difficulty": 1,
+      "stem_md": "How many baskets did the five stalls sell in total?",
+      "options": ["54", "57", "60", "63"], "correct_option": 2,
+      "solution_md": "Add 12 + 15 + 9 + 18 + 6 = 60."
+    },
+    {
+      "section": "DILR", "order_in_section": 2, "stimulus_ref": "market-set", "qtype": "MCQ", "topic": "Tables-Charts", "difficulty": 1,
+      "stem_md": "How many baskets did stalls B and D sell together?",
+      "options": ["27", "30", "33", "36"], "correct_option": 2,
+      "solution_md": "B sold 15 and D sold 18, giving 33."
+    },
+    {
+      "section": "DILR", "order_in_section": 3, "stimulus_ref": "market-set", "qtype": "MCQ", "topic": "Tables-Charts", "difficulty": 1,
+      "stem_md": "Which stall sold the most baskets?",
+      "options": ["A", "B", "C", "D"], "correct_option": 3,
+      "solution_md": "D sold 18, more than any other stall."
+    },
+    {
+      "section": "DILR", "order_in_section": 4, "stimulus_ref": "market-set", "qtype": "TITA", "topic": "Tables-Charts", "difficulty": 1,
+      "stem_md": "Enter the number of baskets sold by the smallest stall.",
+      "correct_tita": "6",
+      "solution_md": "Stall E sold 6 baskets."
+    },
+    {
+      "section": "DILR", "order_in_section": 5, "stimulus_ref": "market-set", "qtype": "TITA", "topic": "Tables-Charts", "difficulty": 1,
+      "stem_md": "Enter the average number of baskets sold per stall.",
+      "correct_tita": "12",
+      "solution_md": "The total is 60 across five stalls, so the average is 12."
+    },
+    {
+      "section": "QA", "order_in_section": 1, "qtype": "MCQ", "topic": "Percentages", "difficulty": 1,
+      "stem_md": "What is 20% of 250?",
+      "options": ["40", "50", "60", "70"], "correct_option": 1,
+      "solution_md": "$0.20 \\times 250 = 50$."
+    },
+    {
+      "section": "QA", "order_in_section": 2, "qtype": "TITA", "topic": "Ratio-Proportion", "difficulty": 1,
+      "stem_md": "Red and blue beads are in the ratio 2:3. There are 25 beads altogether. How many are blue?",
+      "correct_tita": "15",
+      "solution_md": "Blue beads account for $3/5$ of 25, which is 15."
+    },
+    {
+      "section": "QA", "order_in_section": 3, "qtype": "MCQ", "topic": "Geometry", "difficulty": 1,
+      "stem_md": "A rectangle has sides of 8 cm and 5 cm. What is its area in square centimetres?",
+      "options": ["13", "26", "40", "80"], "correct_option": 2,
+      "solution_md": "Area = length × width = 8 × 5 = 40."
+    },
+    {
+      "section": "QA", "order_in_section": 4, "qtype": "TITA", "topic": "Number System", "difficulty": 1,
+      "stem_md": "What is the remainder when 29 is divided by 6?",
+      "correct_tita": "5",
+      "solution_md": "$29 = 6 \\times 4 + 5$, so the remainder is 5."
+    },
+    {
+      "section": "QA", "order_in_section": 5, "qtype": "MCQ", "topic": "Time-Work", "difficulty": 1,
+      "stem_md": "One machine makes 4 items per hour. How many items do 3 identical machines make in 2 hours?",
+      "options": ["16", "20", "24", "32"], "correct_option": 2,
+      "solution_md": "Three machines make $3 \\times 4 \\times 2 = 24$ items."
+    }
+  ]
+}

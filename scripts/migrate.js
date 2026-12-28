@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { spawn } from 'node:child_process'
 import { lookup } from 'node:dns/promises'
 
@@ -28,14 +28,16 @@ if (databaseUrl.includes('REGION') || databaseUrl.includes('<') || databaseUrl.i
   process.exit(1)
 }
 
-let host = ''
+let connection
 try {
-  host = new URL(databaseUrl).hostname
+  connection = new URL(databaseUrl)
+  if (!['postgres:', 'postgresql:'].includes(connection.protocol)) throw new Error('Invalid protocol')
 } catch {
   console.error('DATABASE_URL is not a valid Postgres URL. It should look like postgresql://user:password@host:port/postgres')
   process.exit(1)
 }
 
+const host = connection.hostname
 if (/^[a-z]+-[a-z]+-\d+\.pooler\.supabase\.com$/.test(host)) {
   console.error(`DATABASE_URL host "${host}" is only a region, not a full Supabase pooler hostname.`)
   console.error('Copy the complete URI from Supabase Project Settings > Database > Connection string. Pooler hosts usually look like aws-0-REGION.pooler.supabase.com, and direct hosts look like db.PROJECT_REF.supabase.co.')
@@ -50,8 +52,27 @@ try {
   process.exit(1)
 }
 
-const child = spawn('psql', [databaseUrl, '-f', 'supabase/migrations/001_schema_rls.sql'], {
+const migrationDirectory = 'supabase/migrations'
+const available = readdirSync(migrationDirectory).filter((name) => /^\d{3}_[a-z0-9_]+\.sql$/.test(name))
+const requested = process.argv[2] || '001_schema_rls.sql'
+const filename = requested.replace(/^supabase\/migrations\//, '')
+if (!available.includes(filename)) {
+  console.error(`Unknown migration "${requested}". Available: ${available.join(', ')}`)
+  process.exit(1)
+}
+
+const child = spawn('psql', ['-X', '-v', 'ON_ERROR_STOP=1', '-1', '-f', `${migrationDirectory}/${filename}`], {
   stdio: ['inherit', 'inherit', 'pipe'],
+  env: {
+    ...process.env,
+    PGHOST: host,
+    PGPORT: connection.port || '5432',
+    PGUSER: decodeURIComponent(connection.username),
+    PGPASSWORD: decodeURIComponent(connection.password),
+    PGDATABASE: decodeURIComponent(connection.pathname.slice(1)),
+    PGSSLMODE: connection.searchParams.get('sslmode') || 'require',
+    PGCONNECT_TIMEOUT: '10',
+  },
 })
 
 let stderr = ''
@@ -59,6 +80,11 @@ child.stderr.on('data', (chunk) => {
   const text = chunk.toString()
   stderr += text
   process.stderr.write(text)
+})
+
+child.on('error', (error) => {
+  console.error(`Could not start psql: ${error.message}`)
+  process.exit(1)
 })
 
 child.on('exit', (code) => {
