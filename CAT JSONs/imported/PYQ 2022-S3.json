@@ -1,0 +1,1060 @@
+{
+  "version": 1,
+  "paper": {
+    "title": "PYQ 2022-S3",
+    "source": "PYQ",
+    "year": 2022,
+    "slot": 3,
+    "section_time_seconds": 2400
+  },
+  "stimuli": [
+    {
+      "ref": "rc-1",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Orientalism and the Indian past",
+      "body_md": "A set of questions accompanies the passage below. Choose the best answer to each question.\n\nInterpretations of the Indian past . . . were inevitably influenced by colonial concerns and interests, and also by prevalent European ideas about history, civilization and the Orient. Orientalist scholars studied the languages and the texts with selected Indian scholars, but made little attempt to understand the worldview of those who were teaching them. The readings, therefore, are something of a disjuncture from the traditional ways of looking at the Indian past. . . .\n\nOrientalism [which we can understand broadly as Western perceptions of the Orient] fuelled the fantasy and the freedom sought by European Romanticism, particularly in its opposition to the more disciplined Neo-Classicism. The cultures of Asia were seen as bringing a new Romantic paradigm. Another Renaissance was anticipated through an acquaintance with the Orient, and this, it was thought, would be different from the earlier Greek Renaissance. It was believed that this Oriental Renaissance would liberate European thought and literature from the increasing focus on discipline and rationality that had followed from the earlier Enlightenment. . . . [The Romantic English poets, Wordsworth and Coleridge,] were apprehensive of the changes introduced by industrialization and turned to nature and to fantasies of the Orient.\n\nHowever, this enthusiasm gradually changed, to conform with the emphasis later in the nineteenth century on the innate superiority of European civilization. Oriental civilizations were now seen as having once been great but currently in decline. The various phases of Orientalism tended to mould European understanding of the Indian past into a particular pattern. . . . There was an attempt to formulate Indian culture as uniform, such formulations being derived from texts that were given priority. The so-called ‘discovery’ of India was largely through selected literature in Sanskrit. This interpretation tended to emphasize non-historical aspects of Indian culture, for example, the idea of an unchanging continuity of society and religion over 3,000 years; and it was believed that the Indian pattern of life was so concerned with metaphysics and the subtleties of religious belief that little attention was given to the more tangible aspects.\n\nGerman Romanticism endorsed this image of India, and it became the mystic land for many Europeans, where even the most ordinary actions were imbued with a complex symbolism. This was the genesis of the idea of the spiritual east, and also, incidentally, the refuge of European intellectuals seeking to distance themselves from the changing patterns of their own societies. A dichotomy in values was maintained, Indian values being described as ‘spiritual’ and European values as ‘materialistic’, with little attempt to juxtapose these values with the reality of Indian society. This theme has been even more firmly endorsed by a section of Indian opinion during the last hundred years.\n\nIt was a consolation to the Indian intelligentsia for its perceived inability to counter the technical superiority of the west, a superiority viewed as having enabled Europe to colonize Asia and other parts of the world. At the height of anti-colonial nationalism it acted as a salve for having been made a colony of Britain."
+    },
+    {
+      "ref": "rc-2",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Social disorganisation and crime",
+      "body_md": "Sociologists working in the Chicago School tradition have focused on how rapid or dramatic social change causes increases in crime. Just as Durkheim, Marx, Toennies, and other European sociologists thought that the rapid changes produced by industrialization and urbanization produced crime and disorder, so too did the Chicago School theorists. The location of the University of Chicago provided an excellent opportunity for Park, Burgess, and McKenzie to study the social ecology of the city. Shaw and McKay found . . . that areas of the city characterized by high levels of social disorganization had higher rates of crime and delinquency.\n\nIn the 1920s and 1930s Chicago, like many American cities, experienced considerable immigration. Rapid population growth is a disorganizing influence, but growth resulting from in-migration of very different people is particularly disruptive. Chicago’s in-migrants were both native-born whites and blacks from rural areas and small towns, and foreign immigrants. The heavy industry of cities like Chicago, Detroit, and Pittsburgh drew those seeking opportunities and new lives. Farmers and villagers from America’s hinterland, like their European cousins of whom Durkheim wrote, moved in large numbers into cities. At the start of the twentieth century, Americans were predominately a rural population, but by the century’s mid-point, most lived in urban areas. The social lives of these migrants, as well as those already living in the cities they moved to, were disrupted by the differences between urban and rural life. According to social disorganization theory, until the social ecology of the ‘‘new place’’ can adapt, this rapid change is a criminogenic influence. But most rural migrants, and even many of the foreign immigrants to the city, looked like and eventually spoke the same language as the natives of the cities into which they moved. These similarities allowed for more rapid social integration for these migrants than was the case for African Americans and most foreign immigrants.\n\nIn these same decades, America experienced what has been called ‘‘the great migration’’: the massive movement of African Americans out of the rural South and into northern (and some southern) cities. The scale of this migration is one of the most dramatic in human history. These migrants, unlike their white counterparts, were not integrated into the cities they now called home. In fact, most American cities at the end of the twentieth century were characterized by high levels of racial residential segregation . . . Failure to integrate these immigrants, coupled with other forces of social disorganization such as crowding, poverty, and illness, caused crime rates to climb in the cities, particularly in the segregated wards and neighbourhoods where the migrants were forced to live.\n\nForeign immigrants during this period did not look as dramatically different from the rest of the population as blacks did, but the migrants from eastern and southern Europe who came to American cities did not speak English, and were frequently Catholic, while the native born were mostly Protestant. The combination of rapid population growth with the diversity of those moving into the cities created what the Chicago School sociologists called social disorganization."
+    },
+    {
+      "ref": "rc-3",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Bios and Technos",
+      "body_md": "Nature has all along yielded her flesh to humans. First, we took nature’s materials as food, fibers, and shelter. Then we learned to extract raw materials from her biosphere to create our own new synthetic materials. Now Bios is yielding us her mind—we are taking her logic.\n\nClockwork logic—the logic of the machines—will only build simple contraptions. Truly complex systems such as a cell, a meadow, an economy, or a brain (natural or artificial) require a rigorous nontechnological logic. We now see that no logic except bio-logic can assemble a thinking device, or even a workable system of any magnitude.\n\nIt is an astounding discovery that one can extract the logic of Bios out of biology and have something useful. Although many philosophers in the past have suspected one could abstract the laws of life and apply them elsewhere, it wasn’t until the complexity of computers and human-made systems became as complicated as living things, that it was possible to prove this. It’s eerie how much of life can be transferred. So far, some of the traits of the living that have successfully been transported to mechanical systems are: self-replication, self-governance, limited self-repair, mild evolution, and partial learning.\n\nWe have reason to believe yet more can be synthesized and made into something new. Yet at the same time that the logic of Bios is being imported into machines, the logic of Technos is being imported into life. The root of bioengineering is the desire to control the organic long enough to improve it. Domesticated plants and animals are examples of technos-logic applied to life. The wild aromatic root of the Queen Anne’s lace weed has been fine-tuned over generations by selective herb gatherers until it has evolved into a sweet carrot of the garden; the udders of wild bovines have been selectively enlarged in an “unnatural” way to satisfy humans rather than calves. Milk cows and carrots, therefore, are human inventions as much as steam engines and gunpowder are. But milk cows and carrots are more indicative of the kind of inventions humans will make in the future: products that are grown rather than manufactured.\n\nGenetic engineering is precisely what cattle breeders do when they select better strains ofHolsteins, only bioengineers employ more precise and powerful control. While carrot and milk cow breeders had to rely on diffuse organic evolution, modern genetic engineers can use directed artificial evolution—purposeful design—which greatly accelerates improvements.\n\nThe overlap of the mechanical and the lifelike increases year by year. Part of this bionic convergence is a matter of words. The meanings of “mechanical” and “life” are both stretching until all complicated things can be perceived as machines, and all self-sustaining machines can be perceived as alive. Yet beyond semantics, two concrete trends are happening: (1)Human-made things are behaving more lifelike, and (2) Life is becoming more engineered. The apparent veil between the organic and the manufactured has crumpled to reveal that the two really are, and have always been, of one being."
+    },
+    {
+      "ref": "rc-4",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Software and the loss of skill",
+      "body_md": "As software improves, the people using it become less likely to sharpen their own know-how. Applications that offer lots of prompts and tips are often to blame; simpler, less solicitous programs push people harder to think, act and learn.\n\nTen years ago, information scientists at Utrecht University in the Netherlands had a group of people carry out complicated analytical and planning tasks using either rudimentary software that provided no assistance or sophisticated software that offered a great deal of aid. The researchers found that the people using the simple software developed better strategies, made fewer mistakes and developed a deeper aptitude for the work. The people using the more advanced software, meanwhile, would often “aimlessly click around” when confronted with a tricky problem. The supposedly helpful software actually short-circuited their thinking and learning.\n\n[According to] philosopher Hubert Dreyfus . . . . our skills get sharper only through practice, when we use them regularly to overcome different sorts of difficult challenges. The goal of modern software, by contrast, is to ease our way through such challenges. Arduous, painstaking work is exactly what programmers are most eager to automate—after all, that is where the immediate efficiency gains tend to lie. In other words, a fundamental tension ripples between the interests of the people doing the automation and the interests of the people doing the work.\n\nNevertheless, automation’s scope continues to widen. With the rise of electronic health records, physicians increasingly rely on software templates to guide them through patient exams. The programs incorporate valuable checklists and alerts, but they also make medicine more routinized and formulaic—and distance doctors from their patients. . . . Harvard Medical School professor Beth Lown, in a 2012 journal article . . . warned that when doctors become“screen- driven,” following a computer’s prompts rather than “the patient’s narrative thread,” their thinking can become constricted. In the worst cases, they may miss important diagnostic signals. . . .\n\nIn a recent paper published in the journal Diagnosis, three medical researchers . . . examined the misdiagnosis of Thomas Eric Duncan, the first person to die of Ebola in the U.S., at Texas Health Presbyterian Hospital Dallas. They argue that the digital templates used by the hospital’s clinicians to record patient information probably helped to induce a kind of tunnel vision. “These highly constrained tools,” the researchers write, “are optimized for data capture but at the expense of sacrificing their utility for appropriate triage and diagnosis, leading users to miss the forest for the trees.” Medical software, they write, is no “replacement for basic history-taking, examination skills, and critical thinking.” . . .\n\nThere is an alternative. In “human-centred automation,” the talents of people take precedence. . . . In this model, software plays an essential but secondary role. It takes over routine functions that a human operator has already mastered, issues alerts when unexpected situations arise, provides fresh information that expands the operator’s perspective and counters the biases that often distort human thinking. The technology becomes the expert's partner, not the expert’s replacement."
+    },
+    {
+      "ref": "dilr-1",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Mortality study",
+      "body_md": "In the following, a year corresponds to 1st of January of that year.\n\nA study to determine the mortality rate for a disease began in 1980. The study chose 1000 males and 1000 females and followed them for forty years or until they died, whichever came first. The 1000 males chosen in 1980 consisted of 250 each of ages 10 to less than 20, 20 to less than 30, 30 to less than 40, and 40 to less than 50. The 1000 females chosen in 1980 also consisted of 250 each of ages 10 to less than 20, 20 to less than 30, 30 to less than 40,and 40 to less than 50.\n\nThe four figures below depict the age profile of those among the 2000 individuals who were still alive in 1990, 2000, 2010, and 2020. The blue bars in each figure represent the number of males in each age group at that point in time, while the pink bars represent the number of females in each age group at that point in time. The numbers next to the bars give the exact numbers being represented by the bars. For example, we know that 230 males among those tracked and who were alive in 1990 were aged between 20 and 30.\n\n[FIGURE NEEDED: four back-to-back bar charts (blue = males, pink = females) of the number alive in each 10-year age group from 20–30 up to 80–90, one chart each for 1990, 2000, 2010 and 2020]\n\nValues printed in the charts:\n\n1990\n\n| Age group | Males | Females |\n|---|---|---|\n| 20–30 | 230 | 240 |\n| 30–40 | 235 | 225 |\n| 40–50 | 210 | 190 |\n| 50–60 | 190 | 220 |\n| 60–70 | 0 | 0 |\n| 70–80 | 0 | 0 |\n| 80–90 | 0 | 0 |\n\n2000\n\n| Age group | Males | Females |\n|---|---|---|\n| 20–30 | 0 | 0 |\n| 30–40 | 180 | 210 |\n| 40–50 | 205 | 175 |\n| 50–60 | 160 | 150 |\n| 60–70 | 100 | 120 |\n| 70–80 | 0 | 0 |\n| 80–90 | 0 | 0 |\n\n2010\n\n| Age group | Males | Females |\n|---|---|---|\n| 20–30 | 0 | 0 |\n| 30–40 | 0 | 0 |\n| 40–50 | 150 | 160 |\n| 50–60 | 165 | 145 |\n| 60–70 | 90 | 100 |\n| 70–80 | 25 | 30 |\n| 80–90 | 0 | 0 |\n\n2020\n\n| Age group | Males | Females |\n|---|---|---|\n| 20–30 | 0 | 0 |\n| 30–40 | 0 | 0 |\n| 40–50 | 0 | 0 |\n| 50–60 | 140 | 100 |\n| 60–70 | 125 | 105 |\n| 70–80 | 50 | 60 |\n| 80–90 | 5 | 18 |"
+    },
+    {
+      "ref": "dilr-2",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Disease cases by neighbourhood",
+      "body_md": "There are only four neighbourhoods in a city - Levmisto, Tyhrmisto, Pesmisto and Kitmisto.During the onset of a pandemic, the number of new cases of a disease in each of these neighbourhoods was recorded over a period of five days. On each day, the number of newcases recorded in any of the neighbourhoods was either 0, 1, 2 or 3.\n\nThe following facts are also known:\n\n1.There was at least one new case in every neighbourhood on Day 1.\n\n2.On each of the five days, there were more new cases in Kitmisto than in Pesmisto.\n\n3.The number of new cases in the city in a day kept increasing during the five-day period. The number of new cases on Day 3 was exactly one more than that on Day 2.\n\n4.The maximum number of new cases in a day in Pesmisto was 2, and this happened only once during the five-day period.\n\n5.Kitmisto is the only place to have 3 new cases on Day 2.\n\n6.The total numbers of new cases in Levmisto, Tyhrmisto, Pesmisto and Kitmisto over the five-day period were 12, 12, 5 and 14 respectively."
+    },
+    {
+      "ref": "dilr-3",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "AI and ML grades",
+      "body_md": "All the first-year students in the computer science (CS) department in a university take both the courses (i) AI and (ii) ML. Students from other departments (non-CS students) can also take one of these two courses, but not both. Students who fail in a course get an F grade;others pass and are awarded A or B or C grades depending on their performance. The following are some additional facts about the number of students who took these two courses this year and the grades they obtained.\n\n1.The numbers of non-CS students who took AI and ML were in the ratio 2 : 5.\n\n2.The number of non-CS students who took either AI or ML was equal to the number of CS students.\n\n3.The numbers of non-CS students who failed in the two courses were the same and their total is equal to the number of CS students who got a C grade in ML.\n\n4. In both the courses, 50% of the students who passed got a B grade. But, while the numbers of students who got A and C grades were the same for AI, they were in the ratio 3 :2 for ML.\n\n5. No CS student failed in AI, while no non-CS student got an A grade in AI.\n\n6.The numbers of CS students who got A, B and C grades respectively in AI were in the ratio 3 : 5 : 2, while in ML the ratio was 4 : 5 : 2.\n\n7.The ratio of the total number of non-CS students failing in one of the two courses to the number of CS students failing in one of the two courses was 3 : 1.\n\n8. 30 students failed in ML."
+    },
+    {
+      "ref": "dilr-4",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Betting tournament",
+      "body_md": "Pulak, Qasim, Ritesh, and Suresh participated in a tournament comprising of eight rounds. In each round, they formed two pairs, with each of them being in exactly one pair. The only restriction in the pairing was that the pairs would change in successive rounds. For example, if Pulak formed a pair with Qasim in the first round, then he would have to form a pair with Ritesh or Suresh in the second round. He would be free to pair with Qasim again in the third round. In each round, each pair decided whether to play the game in that round or not. If they decided not to play, then no money was exchanged between them. If they decided to play, they had to bet either ₹1 or ₹2 in that round. For example, if they chose to bet ₹2, then the player winning the game got ₹2 from the one losing the game.\n\nAt the beginning of the tournament, the players had ₹10 each. The following table shows partial information about the amounts that the players had at the end of each of the eightrounds. It shows every time a player had ₹10 at the end of a round, as well as every time, at the end of a round, a player had either the minimum or the maximum amount that he would have had across the eight rounds. For example, Suresh had ₹10 at the end of Rounds 1, 3 and 8 and not after any of the other rounds. The maximum amount that he had at the end of any round was ₹13 (at the end of Round 5), and the minimum amount he had at the end of any round was ₹8 (at the end of Round 2). At the end of all other rounds, he must have had either ₹9, ₹11, or ₹12.\n\n|  | Pulak | Qasim | Ritesh | Suresh |\n|---|---|---|---|---|\n| Round 1 |  | ₹8 | ₹10 | ₹10 |\n| Round 2 | ₹13 | ₹10 |  | ₹8 |\n| Round 3 |  |  |  | ₹10 |\n| Round 4 |  |  |  |  |\n| Round 5 | ₹10 | ₹10 |  | ₹13 |\n| Round 6 |  |  |  |  |\n| Round 7 |  | ₹12 | ₹4 |  |\n| Round 8 | ₹13 |  |  | ₹10 |\n\nIt was also known that Pulak and Qasim had the same amount of money with them at the end of Round 4."
+    }
+  ],
+  "questions": [
+    {
+      "section": "VARC",
+      "order_in_section": 1,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "It can be inferred from the passage that to gain a more accurate view of a nation’s history and culture, scholars should do all of the following EXCEPT:",
+      "options": [
+        "develop an oppositional framework to grasp cultural differences.",
+        "examine their own beliefs and biases.",
+        "read widely in the country’s literature.",
+        "examine the complex reality of that nation’s society."
+      ],
+      "correct_option": 0,
+      "solution_md": "The passage criticises the 'spiritual East versus material West' dichotomy, so building an oppositional framework is what scholars should not do. A.\n\nTrap: B and D follow from the call to examine biases and the complex reality."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 2,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "It can be inferred from the passage that the author is not likely to support the view that:",
+      "options": [
+        "India’s culture has evolved over the centuries.",
+        "the Orientalist view of Asia fired the imagination of some Western poets.",
+        "India became a colony although it matched the technical knowledge of the West.",
+        "Indian culture acknowledges the material aspects of life."
+      ],
+      "correct_option": 2,
+      "solution_md": "The author treats the spiritual-East idea as a consolation for India's inability to match Western technical superiority, so would not support the view that India matched it technically yet was colonised. C.\n\nTrap: D is supported since the author notes the dichotomy ignored India's tangible side."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 3,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "In the context of the passage, all of the following statements are true EXCEPT:",
+      "options": [
+        "Indian texts influenced Orientalist scholars.",
+        "Orientalist scholarship influenced Indians.",
+        "India’s spiritualism served as a salve for European colonisers.",
+        "Orientalists’ understanding of Indian history was linked to colonial concerns."
+      ],
+      "correct_option": 2,
+      "solution_md": "The spiritual image served as a salve for the Indian intelligentsia, not for European colonisers. C.\n\nTrap: A is true as Orientalists studied texts with Indian scholars."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 4,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Application",
+      "qtype": "MCQ",
+      "stem_md": "Which one of the following styles of research is most similar to the Orientalist scholars’ method of understanding Indian history and culture?",
+      "options": [
+        "Studying artefacts excavated at a palace to understand the lifestyle of those who lived there.",
+        "Reading 18th century accounts by travellers to India to see how they viewed Indian life and culture of the time.",
+        "Reading about the life of early American settlers and later waves of migration to understand the evolution of American culture.",
+        "Analysing Hollywood action movies that depict violence and sex to understand contemporary America."
+      ],
+      "correct_option": 3,
+      "solution_md": "Orientalists formed their view of India from selected texts, a partial source read through their own concerns. Judging contemporary America from violent films is the same kind of selective reading. D.\n\nTrap: B uses travellers' accounts, a source the passage does not criticise."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 5,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Keywords",
+      "qtype": "MCQ",
+      "stem_md": "Which one of the following sets of words/phrases best encapsulates the issues discussed in the passage?",
+      "options": [
+        "Chicago School; Native-born Whites; European immigrants; Poverty",
+        "Chicago School; Social organisation; Migration; Crime",
+        "Durkheim; Marx; Toennies; Shaw",
+        "Rapid population growth; Heavy industry; Segregation; Crime"
+      ],
+      "correct_option": 1,
+      "solution_md": "The passage is about the Chicago School, social disorganisation, migration and crime. B.\n\nTrap: A lists details, and D leaves out the school and the theory."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 6,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Main idea",
+      "qtype": "MCQ",
+      "stem_md": "A fundamental conclusion by the author is that:",
+      "options": [
+        "according to European sociologists, crime in America is mainly in Chicago.",
+        "the best circumstances for crime to flourish are when there are severe racial disparities.",
+        "to prevent crime, it is important to maintain social order through maintaining social segregation.",
+        "rapid population growth and demographic diversity give rise to social disorganization that can feed the growth of crime."
+      ],
+      "correct_option": 3,
+      "solution_md": "The passage concludes that rapid growth and diverse in-migration cause social disorganisation that feeds crime. D.\n\nTrap: B makes racial disparity the best circumstance for crime, which overstates the claim."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 7,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "Which one of the following is not a valid inference from the passage?",
+      "options": [
+        "The failure to integrate in-migrants, along with social problems like poverty, was a significant reason for the rise in crime in American cities.",
+        "According to social disorganisation theory, the social integration of African American migrants into Chicago was slower because they were less organised.",
+        "The differences between urban and rural lifestyles were crucial factors in the disruption experienced by migrants to American cities.",
+        "According to social disorganisation theory, fast-paced social change provides fertile ground for the rapid growth of crime."
+      ],
+      "correct_option": 1,
+      "solution_md": "The passage says African American migrants were not integrated because of segregation, not because they were less organised. B.\n\nTrap: A restates the passage."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 8,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Application",
+      "qtype": "MCQ",
+      "stem_md": "The author notes that, “At the start of the twentieth century, Americans were predominately a rural population, but by the century’s mid-point most lived in urban areas.” Which one of the following statements, if true, does not contradict this statement?",
+      "options": [
+        "Economists have found that throughout the twentieth century, the size of the labour force in America has always been largest in rural areas.",
+        "A population census conducted in 1952 showed that more Americans lived in rural areas than in urban ones.",
+        "The estimation of per capita income in America in the mid-twentieth century primarily required data from rural areas.",
+        "Demographic transition in America in the twentieth century is strongly marked by an out-migration from rural areas."
+      ],
+      "correct_option": 3,
+      "solution_md": "Only D agrees that Americans were moving out of rural areas into cities. A and B say rural populations stayed larger, which contradicts the statement. D.\n\nTrap: C is neutral, but it does not tie to the urban-rural claim as D does."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 9,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Keywords",
+      "qtype": "MCQ",
+      "stem_md": "Which one of the following sets of words/phrases best serves as keywords to thepassage?",
+      "options": [
+        "Complex systems; Carrots; Milk cows; Convergence; Technos-logic",
+        "Nature; Computers; Carrots; Milk cows; Genetic engineering",
+        "Nature; Bios; Technos; Self-repair; Holsteins",
+        "Complex systems; Bio-logic; Bioengineering; Technos-logic; Convergence"
+      ],
+      "correct_option": 3,
+      "solution_md": "The passage is about complex systems, bio-logic, bioengineering, technos-logic and convergence. D.\n\nTrap: A and B list illustrations (carrots, cows) as keywords."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 10,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Phrase meaning",
+      "qtype": "MCQ",
+      "stem_md": "The author claims that, “Part of this bionic convergence is a matter of words”. Which one of the following statements best expresses the point being made by the author?",
+      "options": [
+        "“Bios” and “Technos” are both convergent forms of logic, but they generate meanings about the world that are mutually exclusive.",
+        "“Mechanical” and “life” are words from different logical systems and are, therefore,fundamentally incompatible in meaning.",
+        "A bionic convergence indicates the meeting ground of genetic engineering and artificial intelligence.",
+        "“Mechanical” and “life” were earlier seen as opposite in meaning, but the difference between the two is increasingly blurred."
+      ],
+      "correct_option": 3,
+      "solution_md": "The words 'mechanical' and 'life' are stretching so that the difference between them is blurring. D.\n\nTrap: A says the two logics produce mutually exclusive meanings."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 11,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Phrase meaning",
+      "qtype": "MCQ",
+      "stem_md": "The author claims that, “The apparent veil between the organic and the manufactured has crumpled to reveal that the two really are, and have always been, of one being.”Which one of the following statements best expresses the point being made by the author here?",
+      "options": [
+        "Organic reality has crumpled under the veil of manufacturing, rendering the apparent and the real as the same being.",
+        "The crumpling of the organic veil between apparent and manufactured reality reveals them to have the same being.",
+        "Scientific advances are making it increasingly difficult to distinguish between organic reality and manufactured reality.",
+        "Apparent reality and organic reality are distinguished by the fact that the former is manufactured."
+      ],
+      "correct_option": 2,
+      "solution_md": "The line says the distinction between organic and manufactured has collapsed, which science increasingly shows. C.\n\nTrap: B repeats the metaphor without explaining it."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 12,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "None of the following statements is implied by the arguments of the passage, EXCEPT:",
+      "options": [
+        "historically, philosophers have known that the laws of life can be abstracted and applied elsewhere.",
+        "genetic engineers and bioengineers are the same insofar as they both seek to force evolution in an artificial way.",
+        "the biological realm is as complex as the mechanical one; which is why the logic of Bios is being imported into machines.",
+        "purposeful design represents the pinnacle of scientific expertise in the service of human betterment and civilisational progress."
+      ],
+      "correct_option": 1,
+      "solution_md": "The passage says breeders do what genetic engineers do, only with more precise control, so both force evolution artificially. B.\n\nTrap: A is about philosophers suspecting this in the past, which the passage says they only suspected, not knew."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 13,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "In the Ebola misdiagnosis case, we can infer that doctors probably missed the forest for the trees because:",
+      "options": [
+        "they were led by the data processed by digital templates",
+        "the data collected were not sufficient for appropriate triage.",
+        "the digital templates forced them to acquire tunnel vision.",
+        "they used the wrong type of digital templates for the case."
+      ],
+      "correct_option": 0,
+      "solution_md": "The researchers say the templates are optimised for data capture, so doctors followed what the templates presented and missed the larger picture. A.\n\nTrap: C says the templates forced tunnel vision, but the passage says only that they 'probably helped to induce' it. See the log."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 14,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "In the context of the passage, all of the following can be considered examples of human-centered automation EXCEPT:",
+      "options": [
+        "medical software that provides optional feedback on the doctor’s analysis of the medical situation.",
+        "a smart-home system that changes the temperature as instructed by the resident.",
+        "software that auto-completes text when the user writes an email.",
+        "software that offers interpretations when requested by the human operator."
+      ],
+      "correct_option": 2,
+      "solution_md": "Auto-complete replaces a routine function without asking the human, which is not human-centred in the passage's sense. C.\n\nTrap: B follows the resident's instruction."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 15,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "From the passage, we can infer that the author is apprehensive about the use of sophisticated automation for all of the following reasons EXCEPT that:",
+      "options": [
+        "it stunts the development of its users.",
+        "it could mislead people.",
+        "computers could replace humans.",
+        "it stops users from exercising their minds."
+      ],
+      "correct_option": 2,
+      "solution_md": "The author worries that software dulls skills and misleads; the passage never says computers could replace humans, and advocates automation as the expert's partner. C.\n\nTrap: A restates the deskilling concern."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 16,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "It can be inferred that in the Utrecht University experiment, one group of people was“aimlessly clicking around” because:",
+      "options": [
+        "they did not have the skill-set to address complicated tasks.",
+        "they were hoping that the software would help carry out the tasks.",
+        "the other group was carrying out the tasks more efficiently.",
+        "they wanted to avoid making mistakes."
+      ],
+      "correct_option": 1,
+      "solution_md": "With the more advanced software, people clicked around expecting the software to do the work. B.\n\nTrap: A says they lacked the skill, but the study found the simple-software group developed more aptitude."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 17,
+      "topic": "Para summary",
+      "subtopic": "Essence",
+      "qtype": "MCQ",
+      "stem_md": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage. Tamsin Blanchard, curator of Fashion Open Studio, an initiative by a campaign group showcasing the work of ethical designers says, “We're all drawn to an exquisite piece of embroidery, a colourful textile or even a style of dressing that might have originated from another heritage. [But] this magpie mentality, where all of culture and history is up for grabs as 'inspiration', has accelerated since the proliferation of social media...Where once a fashion student might research the history and traditions of a particular item of clothing with care and respect, we now have a world where images are lifted from image libraries without a care for their cultural significance. It's easier than ever to steal a motif or a craft technique and transfer it on to a piece of clothing that is either mass produced or appears on a runway without credit or compensation to their original communities.\"",
+      "options": [
+        "Copying an embroidery design or pattern of textile from native communities who own them is tantamount to stealing, and they need to be compensated.",
+        "Media has encouraged mass production; images are copied effortlessly without care or concern for the interests of ethnic communities.",
+        "Taking fashion ideas from any cultural group without their consent is a form of appropriation without giving due credit, compensation, and respect.",
+        "Cultural collaboration is the need of the hour. Beautiful design ideas of indigenous people need to be showcased and shared worldwide."
+      ],
+      "correct_option": 2,
+      "solution_md": "The curator says fashion borrows from other cultures without consent, credit or compensation. C.\n\nTrap: A covers only copying from native communities."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 18,
+      "topic": "Para-jumble",
+      "subtopic": "Logical flow",
+      "qtype": "TITA",
+      "stem_md": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n\n1. If I wanted to sit indoors and read, or play Sonic the Hedgehog on a red-hot SegaMega Drive, I would often be made to feel guilty about not going outside to “enjoy it while it lasts”.\n\n2. My mum, quite reasonably, wanted me and my sister out of the house, in the sun.\n\n3. Tales of my mum’s idyllic-sounding childhood in the Sussex countryside, where trees were climbed by 8 am and streams navigated by lunchtime, were passed down to us like folklore.\n\n4. To an introverted kid, that felt like a threat - and the feeling has stayed with me.",
+      "correct_tita": "2314",
+      "solution_md": "2 states what mum wanted, 3 gives her childhood tales, 1 describes the guilt, and 4 says that felt like a threat. Order: 2314."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 19,
+      "topic": "Sentence placement / Fill-in",
+      "subtopic": "Placement",
+      "qtype": "MCQ",
+      "stem_md": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit. Sentence: When people socially learn from each other, they often learn without understanding why what they’re copying—the beliefs and behaviours and technologies and know-how—works. Paragraph: ___(1)___. The dual-inheritance theory ….says....that inheritance is itself an evolutionary system. It has variation. What makes us a new kind of animal, and so different and successful as a species, is we rely heavily on social learning, to the point where socially acquired information is effectively a second line of inheritance, the first being our genes…. ___(2)___. People tend to home in on who seems to be the smartest or most successful person around, as well as what everybody seems to be doing—the majority of people have something worth learning. ___(3)___. When you repeat this process over time, you can get, around the world, cultural packages—beliefs or behaviours or technology or other solutions—that are adapted to the local conditions. People have different psychologies, effectively. ___(4)___.",
+      "options": [
+        "Option 1",
+        "Option 2",
+        "Option 3",
+        "Option 4"
+      ],
+      "correct_option": 1,
+      "solution_md": "The sentence on copying without understanding why it works follows the claim that socially acquired information is a second inheritance and leads into who people copy. Blank 2. B.\n\nTrap: blank 4 comes after the conclusion about psychologies."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 20,
+      "topic": "Para summary",
+      "subtopic": "Essence",
+      "qtype": "MCQ",
+      "stem_md": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage. To defend the sequence of alphabetisation may seem bizarre, so obvious is its application that it is hard to imagine a reference, catalogue or listing without it. But alphabetical order was not an immediate consequence of the alphabet itself. In the Middle Ages, deference for ecclesiastical tradition left scholars reluctant to categorise things according to the alphabet — to do so would be a rejection of the divine order. The rediscovery of the ancient Greek and Roman classics necessitated more efficient ways of ordering, searching and referencing texts. Government bureaucracy in the 16th and 17th centuries quickened the advance of alphabetical order, bringing with it pigeonholes, notebooks and card indexes.",
+      "options": [
+        "Unlike the alphabet, once the efficacy of the alphabetic sequence became apparent to scholars and administrators, its use became widespread.",
+        "The alphabetic order took several centuries to gain common currency because of religious beliefs and a lack of appreciation of its efficacy in the ordering of things.",
+        "The ban on the use by scholars of any form of categorisation - but the divinely ordained one - delayed the adoption of the alphabetic sequence by several centuries.",
+        "While adoption of the written alphabet was easily accomplished, it took scholars several centuries to accept the alphabetic sequence as a useful tool in their work."
+      ],
+      "correct_option": 1,
+      "solution_md": "The alphabetic sequence took a long time to spread, held back by religious tradition and later helped by efficiency needs. B.\n\nTrap: C says the ban on any other categorisation delayed it, which overstates."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 21,
+      "topic": "Para-jumble",
+      "subtopic": "Logical flow",
+      "qtype": "TITA",
+      "stem_md": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n\n1. The more we are able to accept that our achievements are largely out of our control, the easier it becomes to understand that our failures, and those of others, are too.\n\n2. But the raft of recent books about the limits of merit is an important correction to the arrogance of contemporary entitlement and an opportunity to reassert the importance of luck, or grace, in our thinking.\n\n3. Meritocracy as an organising principle is an inevitable function of a free society, as we are designed to see our achievements as worthy of reward.\n\n4. And that in turn should increase our humility and the respect with which we treat our fellow citizens, helping ultimately to build a more compassionate society.",
+      "correct_tita": "3214",
+      "solution_md": "3 states meritocracy as a principle, 2 says recent books correct its arrogance, 1 says accepting luck helps us understand failure and 4 concludes about humility. Order: 3214."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 22,
+      "topic": "Para-jumble",
+      "subtopic": "Logical flow",
+      "qtype": "TITA",
+      "stem_md": "The four sentences (labelled 1, 2, 3 and 4) below, when properly sequenced, would yield a coherent paragraph. Decide on the proper sequencing of the order of the sentences and key in the sequence of the four numbers as your answer:\n\n1. Various industrial sectors including retail, transit systems, enterprises, educational institutions, event organizing, finance, travel etc. have now started leveraging these beacons solutions to track and communicate with their customers.\n\n2. A beacon fixed on to a shop wall enables the retailer to assess the proximity of the customer, and come up with a much targeted or personalized communication like offers, discounts and combos on products in each shelf.\n\n3. Smartphones or other mobile devices can capture the beacon signals, and distance can be estimated by measuring received signal strength.\n\n4. Beacons are tiny and inexpensive, micro-location-based technology devices that can send radio frequency signals and notify nearby Bluetooth devices of their presence and transmit information.",
+      "correct_tita": "4312",
+      "solution_md": "4 defines beacons, 3 says phones capture signals, 2 gives the retail example and 1 says many sectors use them. Order: 4312."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 23,
+      "topic": "Sentence placement / Fill-in",
+      "subtopic": "Placement",
+      "qtype": "MCQ",
+      "stem_md": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide in which blank (option 1, 2, 3, or 4) the following sentence would best fit. Sentence: This has meant a lot of uncertainty around what a wide-scale return to office might look like in practice. Paragraph: Bringing workers back to their desks has been a rocky road for employers and employees alike. The evolution of the pandemic has meant that best-laid plans have often not materialised. ___(1)___ The flow of workers back into offices has been more of a trickle than a steady stream. ___(2)___ Yet while plenty of companies are still working through their new policies, some employees across the globe are now back at their desks, whether on a full-time or hybrid basis. ___(3)___ That means we’re beginning to get some clarity on what return-to-office means - what’s working, as well as what has yet to be settled. ___(4)___",
+      "options": [
+        "Option 1",
+        "Option 2",
+        "Option 3",
+        "Option 4"
+      ],
+      "correct_option": 1,
+      "solution_md": "The sentence about uncertainty follows plans not materialising and the trickle of workers back to offices. Blank 2. B.\n\nTrap: blank 1 comes before the evidence for uncertainty."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 24,
+      "topic": "Para summary",
+      "subtopic": "Essence",
+      "qtype": "MCQ",
+      "stem_md": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage. “It does seem to me that the job of comedy is to offend, or have the potential to offend, and it cannot be drained of that potential,” Rowan Atkinson said of cancel culture.“Every joke has a victim. That’s the definition of a joke. Someone or something or an idea is made to look ridiculous.” The Netflix star continued, “I think you’ve got to be very, very careful about saying what you’re allowed to make jokes about. You’ve always got to kick up? Really?” He added, “There are lots of extremely smug and self-satisfied people in what would be deemed lower down in society, who also deserve to be pulled up. In a proper free society, you should be allowed to make jokes about absolutely anything.”",
+      "options": [
+        "All jokes target someone and one should be able to joke about anyone in the society, which is inconsistent with cancel culture.",
+        "Every joke needs a victim and one needs to include people from lower down the society and not just the upper class.",
+        "Victims of jokes must not only be politicians and royalty, but also arrogant people from lower classes should be mentioned by comedians.",
+        "Cancel culture does not understand the role and duty of comedians, which is to deride and mock everyone."
+      ],
+      "correct_option": 0,
+      "solution_md": "Atkinson says every joke has a victim and one should be free to joke about anyone, which cancel culture resists. A.\n\nTrap: B and C limit it to the lower classes."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 1,
+      "stimulus_ref": "dilr-1",
+      "topic": "Tables-Charts",
+      "subtopic": "Mortality study",
+      "qtype": "MCQ",
+      "stem_md": "In 2000, what was the ratio of the number of dead males to dead females among those being tracked?",
+      "options": [
+        "71 : 69",
+        "41 : 43",
+        "129 : 131",
+        "109 : 107"
+      ],
+      "correct_option": 0,
+      "solution_md": "In 2000 alive males = 180 + 205 + 160 + 100 = 645, so 355 dead of 1000. Alive females = 210 + 175 + 150 + 120 = 655, so 345 dead. Ratio 355 : 345 = 71 : 69."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 2,
+      "stimulus_ref": "dilr-1",
+      "topic": "Tables-Charts",
+      "subtopic": "Mortality study",
+      "qtype": "MCQ",
+      "stem_md": "How many people who were being tracked and who were between 30 and 40 years of age in 1980 survived until 2010?",
+      "options": [
+        "110",
+        "90",
+        "190",
+        "310"
+      ],
+      "correct_option": 2,
+      "solution_md": "Those aged 30–40 in 1980 are 60–70 in 2010: 90 males + 100 females = 190. C."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 3,
+      "stimulus_ref": "dilr-1",
+      "topic": "Tables-Charts",
+      "subtopic": "Mortality study",
+      "qtype": "MCQ",
+      "stem_md": "How many individuals who were being tracked and who were less than 30 years of age in 1980 survived until 2020?",
+      "options": [
+        "240",
+        "580",
+        "470",
+        "230"
+      ],
+      "correct_option": 2,
+      "solution_md": "Those under 30 in 1980 are 50–60 and 60–70 in 2020: males 140 + 125 and females 100 + 105 give 470. C."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 4,
+      "stimulus_ref": "dilr-1",
+      "topic": "Tables-Charts",
+      "subtopic": "Mortality study",
+      "qtype": "TITA",
+      "stem_md": "How many of the males who were being tracked and who were between 20 and 30 years of age in 1980 died in the period 2000 to 2010?",
+      "correct_tita": "40",
+      "solution_md": "Males aged 20–30 in 1980 numbered 205 in 2000 (40–50) and 165 in 2010 (50–60), so 40 died."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 5,
+      "stimulus_ref": "dilr-1",
+      "topic": "Tables-Charts",
+      "subtopic": "Mortality study",
+      "qtype": "TITA",
+      "stem_md": "How many of the females who were being tracked and who were between 20 and 30 years of age in 1980 died between the ages of 50 and 60?",
+      "correct_tita": "30",
+      "solution_md": "Females aged 20–30 in 1980 were 175 in 2000 (40–50) and 145 in 2010 (50–60), so 30 died while moving into the 50–60 group. The key reads 'died between ages 50 and 60' this way; see the log."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 6,
+      "stimulus_ref": "dilr-2",
+      "topic": "Arrangements",
+      "subtopic": "Disease cases",
+      "qtype": "MCQ",
+      "stem_md": "What BEST can be concluded about the total number of new cases in the city on Day2?",
+      "options": [
+        "Either 7 or 8",
+        "Exactly 7",
+        "Either 6 or 7",
+        "Exactly 8"
+      ],
+      "correct_option": 3,
+      "solution_md": "Pesmisto's total of 5 with a single 2 and at least 1 on Day 1 forces it to 1, 1, 0, 1, 2. Kitmisto beats Pesmisto daily, totals 14, and is the only place with 3 on Day 2. Day totals must rise strictly with Day 3 = Day 2 + 1, which forces Levmisto and Tyhrmisto to 1, 2, 3, 3, 3 each and Kitmisto to 2, 3, 3, 3, 3. Day 2: 2 + 2 + 1 + 3 = 8. D."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 7,
+      "stimulus_ref": "dilr-2",
+      "topic": "Arrangements",
+      "subtopic": "Disease cases",
+      "qtype": "MCQ",
+      "stem_md": "What BEST can be concluded about the number of new cases in Levmisto on Day 3?",
+      "options": [
+        "Either 2 or 3",
+        "Exactly 2",
+        "Exactly 3",
+        "Either 0 or 1"
+      ],
+      "correct_option": 2,
+      "solution_md": "In the unique solution Levmisto has 1, 2, 3, 3, 3, so 3 on Day 3. C."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 8,
+      "stimulus_ref": "dilr-2",
+      "topic": "Arrangements",
+      "subtopic": "Disease cases",
+      "qtype": "MCQ",
+      "stem_md": "On which day(s) did Pesmisto not have any new case?",
+      "options": [
+        "Only Day 3",
+        "Only Day 2",
+        "Both Day 2 and Day 3",
+        "Both Day 2 and Day 4"
+      ],
+      "correct_option": 0,
+      "solution_md": "Pesmisto is 1, 1, 0, 1, 2, so it has no case only on Day 3. A."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 9,
+      "stimulus_ref": "dilr-2",
+      "topic": "Arrangements",
+      "subtopic": "Disease cases",
+      "qtype": "MCQ",
+      "stem_md": "Which of the two statements below is/are necessarily false? Statement A: There were 2 new cases in Tyhrmisto on Day 3. Statement B: There were no new cases in Pesmisto on Day 2.",
+      "options": [
+        "Statement A only",
+        "Neither Statement A nor Statement B",
+        "Statement B only",
+        "Both Statement A and Statement B"
+      ],
+      "correct_option": 3,
+      "solution_md": "Tyhrmisto has 3 (not 2) on Day 3, and Pesmisto has 1 case on Day 2, so both statements are false. D."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 10,
+      "stimulus_ref": "dilr-2",
+      "topic": "Arrangements",
+      "subtopic": "Disease cases",
+      "qtype": "MCQ",
+      "stem_md": "On how many days did Levmisto and Tyhrmisto have the same number of new cases?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct_option": 3,
+      "solution_md": "Levmisto and Tyhrmisto are both 1, 2, 3, 3, 3, so they match on all 5 days. D."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 11,
+      "stimulus_ref": "dilr-3",
+      "topic": "Distribution-Matching",
+      "subtopic": "Grades",
+      "qtype": "MCQ",
+      "stem_md": "How many students took AI?",
+      "options": [
+        "60",
+        "210",
+        "90",
+        "270"
+      ],
+      "correct_option": 3,
+      "solution_md": "Non-CS AI : ML = 2 : 5 and their total equals the CS count c, so c = 7k, with 2k on AI and 5k on ML. Non-CS failures f each, CS ML failures = 2f/3, so ML failures f + 2f/3 = 30 gives f = 18. CS ML C-grade = 36, so the ML ratio unit is 18 and 198 CS students passed ML, 210 in all (k = 30). AI students = 210 + 60 = 270."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 12,
+      "stimulus_ref": "dilr-3",
+      "topic": "Distribution-Matching",
+      "subtopic": "Grades",
+      "qtype": "TITA",
+      "stem_md": "How many CS students failed in ML?",
+      "correct_tita": "12",
+      "solution_md": "CS students failing in ML = 2f/3 = 12."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 13,
+      "stimulus_ref": "dilr-3",
+      "topic": "Distribution-Matching",
+      "subtopic": "Grades",
+      "qtype": "TITA",
+      "stem_md": "How many non-CS students got A grade in ML?",
+      "correct_tita": "27",
+      "solution_md": "ML passes: CS 198 and non-CS 150 − 18 = 132, total 330. Half got B (165) and A : C = 3 : 2 gives A 99, C 66. CS A = 72, so non-CS A in ML = 27."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 14,
+      "stimulus_ref": "dilr-3",
+      "topic": "Distribution-Matching",
+      "subtopic": "Grades",
+      "qtype": "MCQ",
+      "stem_md": "How many students got A grade in AI?",
+      "options": [
+        "99",
+        "42",
+        "84",
+        "63"
+      ],
+      "correct_option": 3,
+      "solution_md": "In AI everyone passed among CS (210) plus 42 non-CS: 252 passed, B = 126. A = C = 63, and no non-CS student got A in AI, so 63 got A. D."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 15,
+      "stimulus_ref": "dilr-3",
+      "topic": "Distribution-Matching",
+      "subtopic": "Grades",
+      "qtype": "MCQ",
+      "stem_md": "How many non-CS students got B grade in ML?",
+      "options": [
+        "165",
+        "75",
+        "25",
+        "90"
+      ],
+      "correct_option": 1,
+      "solution_md": "ML B grades are 165 in all and CS B = 90, so non-CS B = 75. B."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 16,
+      "stimulus_ref": "dilr-4",
+      "topic": "Scheduling",
+      "subtopic": "Betting tournament",
+      "qtype": "MCQ",
+      "stem_md": "What BEST can be said about the amount of money that Ritesh had with him at the end of Round 8?",
+      "options": [
+        "₹4 or ₹5",
+        "Exactly ₹5",
+        "₹5 or ₹6",
+        "Exactly ₹6"
+      ],
+      "correct_option": 3,
+      "solution_md": "Searching all pairings and bets that fit the table gives one sequence: Ritesh's money after rounds 1 to 8 is 10, 9, 8, 6, 7, 5, 4, 6. So he ends with ₹6. D."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 17,
+      "stimulus_ref": "dilr-4",
+      "topic": "Scheduling",
+      "subtopic": "Betting tournament",
+      "qtype": "MCQ",
+      "stem_md": "What BEST can be said about the amount of money that Pulak had with him at the end of Round 6?",
+      "options": [
+        "Exactly ₹12",
+        "Exactly ₹11",
+        "₹12 or ₹13",
+        "₹11 or ₹12"
+      ],
+      "correct_option": 0,
+      "solution_md": "In that sequence Pulak's money after rounds 1 to 8 is 12, 13, 11, 11, 10, 12, 12, 13. So ₹12 after Round 6. A."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 18,
+      "stimulus_ref": "dilr-4",
+      "topic": "Scheduling",
+      "subtopic": "Betting tournament",
+      "qtype": "TITA",
+      "stem_md": "How much money (in ₹) did Ritesh have at the end of Round 4?",
+      "correct_tita": "6",
+      "solution_md": "Ritesh has ₹6 after Round 4 (10, 9, 8, 6)."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 19,
+      "stimulus_ref": "dilr-4",
+      "topic": "Scheduling",
+      "subtopic": "Betting tournament",
+      "qtype": "TITA",
+      "stem_md": "How many games were played with a bet of ₹2?",
+      "correct_tita": "6",
+      "solution_md": "The bets by round are 2 + 0, 1 + 2, 2 + 1, 0 + 2, 1 + 1, 2 + 1, 0 + 1, 1 + 2. Games with a bet of ₹2: 6."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 20,
+      "stimulus_ref": "dilr-4",
+      "topic": "Scheduling",
+      "subtopic": "Betting tournament",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following pairings was made in Round 5?",
+      "options": [
+        "Qasim and Suresh",
+        "Pulak and Ritesh",
+        "Pulak and Qasim",
+        "Pulak and Suresh"
+      ],
+      "correct_option": 3,
+      "solution_md": "The pairings by round are PQ-RS, PR-QS, PS-QR, PQ-RS, PS-QR, PR-QS, PS-QR, PQ-RS, with no repeat in a row. Round 5 pairs Pulak with Suresh. D."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 1,
+      "topic": "Maxima-Minima",
+      "subtopic": "Range of expression",
+      "qtype": "MCQ",
+      "stem_md": "If $c = \\frac{16x}{y} + \\frac{49y}{x}$ for some non-zero real numbers $x$ and $y$, then $c$ cannot take the value",
+      "options": [
+        "60",
+        "$-50$",
+        "$-70$",
+        "$-60$"
+      ],
+      "correct_option": 1,
+      "solution_md": "c = 16x/y + 49y/x has |c| ≥ 2√(16 × 49) = 56, so c cannot be −50. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 2,
+      "topic": "Linear-Quadratic Equations",
+      "subtopic": "Discriminants",
+      "qtype": "MCQ",
+      "stem_md": "Suppose $k$ is any integer such that the equation $2x^2 + kx + 5 = 0$ has no real roots and the equation $x^2 + (k - 5)x + 1 = 0$ has two distinct real roots for $x$. Then, the number of possible values of $k$ is",
+      "options": [
+        "9",
+        "7",
+        "8",
+        "13"
+      ],
+      "correct_option": 0,
+      "solution_md": "No real roots of 2x² + kx + 5 needs k² < 40, so −6 ≤ k ≤ 6. Two distinct roots of x² + (k − 5)x + 1 needs (k − 5)² > 4, so k < 3 or k > 7. Integers −6 to 2: 9. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 3,
+      "topic": "Logs-Surds-Indices",
+      "subtopic": "Exponent equations",
+      "qtype": "TITA",
+      "stem_md": "If $\\left(\\sqrt{\\frac{7}{5}}\\right)^{3x - y} = \\frac{875}{2401}$ and $\\left(\\frac{4a}{b}\\right)^{6x - y} = \\left(\\frac{2a}{b}\\right)^{y - 6x}$, for all non-zero real values of $a$ and $b$, then the value of $x + y$ is",
+      "correct_tita": "14",
+      "solution_md": "875/2401 = (5/7)³, so (7/5)^((3x−y)/2) = (7/5)^−3 and 3x − y = −6. The second holds for all a, b only if 6x − y = 0. So x = 2, y = 12 and x + y = 14."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 4,
+      "topic": "Number System",
+      "subtopic": "Distinct numbers",
+      "qtype": "MCQ",
+      "stem_md": "Consider six distinct natural numbers such that the average of the two smallest numbers is 14, and the average of the two largest numbers is 28. Then, the maximum possible value of the average of these six numbers is",
+      "options": [
+        "23",
+        "24",
+        "23.5",
+        "22.5"
+      ],
+      "correct_option": 3,
+      "solution_md": "Smallest two sum to 28 and largest two to 56. To maximise the mean, the middle two should be as large as possible: largest two 27 and 29, middle 25 and 26. Total 28 + 56 + 51 = 135, mean 22.5. D."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 5,
+      "topic": "Geometry",
+      "subtopic": "Medians",
+      "qtype": "TITA",
+      "stem_md": "Suppose the medians BD and CE of a triangle ABC intersect at a point O. If area of triangle ABC is 108 sq. cm., then, the area of the triangle EOD, in sq. cm., is",
+      "correct_tita": "9",
+      "solution_md": "O is the centroid and triangle BOC is a third of 108 = 36. ED is parallel to BC at half its length, so EOD is a quarter of BOC: 9."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 6,
+      "topic": "Linear-Quadratic Equations",
+      "subtopic": "Surd roots",
+      "qtype": "MCQ",
+      "stem_md": "If $(3 + 2\\sqrt{2})$ is a root of the equation $ax^2 + bx + c = 0$ and $(4 + 2\\sqrt{3})$ is a root of the equation $ay^2 + my + n = 0$ where $a$, $b$, $c$, $m$ and $n$ are integers, then the value of $\\left(\\frac{b}{m} + \\frac{c - 2b}{n}\\right)$ is",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "4 (3 + 2 ​ ) 2 ax + 2 bx + c = 0 (4 + 2 ​ ) 3 ay + 2 my + n = 0 ( ​ + m b ​ ) n c−2b\f22/46"
+      ],
+      "correct_option": 3,
+      "solution_md": "3 + 2√2 gives x² − 6x + 1, so b/a = −6 and c/a = 1. 4 + 2√3 gives y² − 8y + 4, so m/a = −8 and n/a = 4. b/m + (c − 2b)/n = 6/8 + 13/4 = 4. D."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 7,
+      "topic": "Time-Work",
+      "subtopic": "Man-hours",
+      "qtype": "MCQ",
+      "stem_md": "A group of N people worked on a project. They finished 35% of the project by working 7 hours a day for 10 days. Thereafter, 10 people left the group and the remaining people finished the rest of the project in 14 days by working 10 hours a day. Then the value of N is",
+      "options": [
+        "150",
+        "23",
+        "36",
+        "140"
+      ],
+      "correct_option": 3,
+      "solution_md": "35% needed 7 × 10 × N = 70N man-hours, so the full job is 200N and the rest 130N. 130N = (N − 10) × 10 × 14 gives N = 140. D."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 8,
+      "topic": "Mixtures-Alligation",
+      "subtopic": "Transfers",
+      "qtype": "MCQ",
+      "stem_md": "A glass contains 500 cc of milk and a cup contains 500 cc of water. From the glass, 150 cc of milk is transferred to the cup and mixed thoroughly. Next, 150 cc of this mixture is transferred from the cup to the glass. Now, the amount of water in the glass and the amount of milk in the cup are in the ratio",
+      "options": [
+        "1 : 1",
+        "10 : 13",
+        "3 : 10",
+        "10 : 3"
+      ],
+      "correct_option": 0,
+      "solution_md": "After moving 150 cc of milk to the cup and 150 cc of mixture back, the water left in the glass equals 150 × 500/650 and the milk in the cup equals the same, so the ratio is 1 : 1. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 9,
+      "topic": "SI-CI",
+      "subtopic": "Simple interest",
+      "qtype": "MCQ",
+      "stem_md": "Nitu has an initial capital of ₹20,000. Out of this, she invests ₹8,000 at 5.5% in bank A, ₹5,000 at 5.6% in bank B and the remaining amount at x% in bank C, each rate being simple interest per annum. Her combined annual interest income from these investments is equal to 5% of the initial capital. If she had invested her entire initial capital in bank C alone, then her annual interest income, in rupees, would have been",
+      "options": [
+        "700",
+        "800",
+        "900",
+        "1000"
+      ],
+      "correct_option": 1,
+      "solution_md": "Interest = 8000 × 5.5% + 5000 × 5.6% + 7000 × x% = 1000, so 7000x% = 280 and x = 4. All 20000 at 4% gives 800. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 10,
+      "topic": "Time-Speed-Distance",
+      "subtopic": "Meeting",
+      "qtype": "MCQ",
+      "stem_md": "Two cars travel from different locations at constant speeds. To meet each other after starting at the same time, they take 1.5 hours if they travel towards each other, but 10.5 hours if they travel in the same direction. If the speed of the slower car is 60 km/hr, then the distance traveled, in km, by the slower car when it meets the other car while traveling towards each other, is",
+      "options": [
+        "100",
+        "90",
+        "120",
+        "150"
+      ],
+      "correct_option": 1,
+      "solution_md": "Let the faster speed be v: (v + 60) × 1.5 = (v − 60) × 10.5 gives v = 80. The slower car travels 60 × 1.5 = 90 km. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 11,
+      "topic": "P&C",
+      "subtopic": "Rearranging digits",
+      "qtype": "MCQ",
+      "stem_md": "The arithmetic mean of all the distinct numbers that can be obtained by rearranging the digits in 1421, including itself, is",
+      "options": [
+        "2222",
+        "2442",
+        "2592",
+        "3333"
+      ],
+      "correct_option": 0,
+      "solution_md": "The 12 distinct numbers from 1421 average to the digit mean 2 in each place: 2222. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 12,
+      "topic": "Geometry",
+      "subtopic": "Quadrilateral sides",
+      "qtype": "MCQ",
+      "stem_md": "The lengths of all four sides of a quadrilateral are integer valued. If three of its sides are of length 1 cm, 2 cm and 4 cm, then the total number of possible lengths of the fourth side is",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "5"
+      ],
+      "correct_option": 3,
+      "solution_md": "The fourth side x satisfies 4 − 2 − 1 < x < 1 + 2 + 4, so 1 < x < 7 and x = 2 to 6: 5 values. D."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 13,
+      "topic": "Progressions",
+      "subtopic": "AP terms",
+      "qtype": "TITA",
+      "stem_md": "The average of all 3-digit terms in the arithmetic progression 38, 55, 72, ..., is",
+      "correct_tita": "548",
+      "solution_md": "Three-digit terms: first 106 (n = 5), last 990 (n = 57). Average = (106 + 990)/2 = 548."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 14,
+      "topic": "Averages",
+      "subtopic": "Section sizes",
+      "qtype": "TITA",
+      "stem_md": "In an examination, the average marks of students in sections A and B are 32 and 60, respectively. The number of students in section A is 10 less than that in section B. If the average marks of all the students across both the sections combined is an integer, then the difference between the maximum and minimum possible number of students in section A is",
+      "correct_tita": "63",
+      "solution_md": "With a = b − 10, the combined average is 46 + 140/(2b − 10), so 2b − 10 must divide 140. The total N = 14, 20, 28, 70 or 140, giving a = 2, 5, 9, 30, 65. Difference 63."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 15,
+      "topic": "Functions-Graphs",
+      "subtopic": "Piecewise function",
+      "qtype": "MCQ",
+      "stem_md": "Let $r$ be a real number and $f(x) = \\begin{cases} 2x - r & \\text{if } x \\ge r \\\\ r & \\text{if } x < r \\end{cases}$. Then, the equation $f(x) = f(f(x))$ holds for all real values of $x$ where",
+      "options": [
+        "$x > r$",
+        "$x \\le r$",
+        "$x \\ne r$",
+        "$x \\ge r$"
+      ],
+      "correct_option": 1,
+      "solution_md": "For x ≥ r, f(f(x)) = 4x − 3r equals f(x) = 2x − r only at x = r. For x < r, f(x) = r and f(r) = r, so equality holds. Hence it holds for x ≤ r. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 16,
+      "topic": "Mensuration",
+      "subtopic": "Overlapping circles",
+      "qtype": "MCQ",
+      "stem_md": "In a triangle ABC, AB = AC = 8 cm. A circle drawn with BC as diameter passes through A. Another circle drawn with center at A passes through Band C. Then the area, in sq. cm, of the overlapping region between the two circles is",
+      "options": [
+        "$16\\pi$",
+        "$16(\\pi - 1)$",
+        "$32(\\pi - 1)$",
+        "$32\\pi$"
+      ],
+      "correct_option": 2,
+      "solution_md": "BC = 8√2, so the circle on BC has radius 4√2 and the other circle (centre A, radius 8) passes through B and C. The overlap is the semicircle on BC (16π) plus the circle-A segment beyond BC (16π − 32): 32(π − 1). C."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 17,
+      "topic": "Number System",
+      "subtopic": "Remainders",
+      "qtype": "TITA",
+      "stem_md": "A school has less than 5000 students and if the students are divided equally into teams of either 9 or 10 or 12 or 25 each, exactly 4 are always left out. However, if they are divided into teams of 11 each, no one is left out. The maximum number of teams of 12 each that can be formed out of the students in the school is",
+      "correct_tita": "150",
+      "solution_md": "N ≡ 4 mod 900 (lcm of 9, 10, 12, 25) and N is divisible by 11: 900k + 4 with k = 2 gives 1804. Teams of 12: 1804/12 = 150."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 18,
+      "topic": "Maxima-Minima",
+      "subtopic": "Minimum value",
+      "qtype": "MCQ",
+      "stem_md": "The minimum possible value of $\\frac{x^2 - 6x + 10}{3 - x}$, for $x < 3$, is",
+      "options": [
+        "$-\\frac{1}{2}$",
+        "2",
+        "$\\frac{1}{2}$",
+        "-2"
+      ],
+      "correct_option": 1,
+      "solution_md": "With t = 3 − x > 0 the expression is (t² + 1)/t = t + 1/t ≥ 2. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 19,
+      "topic": "Number System",
+      "subtopic": "Cheques",
+      "qtype": "TITA",
+      "stem_md": "A donation box can receive only cheques of ₹100, ₹250, and ₹500. On one good day, the donation box was found to contain exactly 100 cheques amounting to a total sum of ₹15250. Then, the maximum possible number of cheques of ₹500 that the donation box may have contained, is",
+      "correct_tita": "12",
+      "solution_md": "a + b + c = 100 and 100a + 250b + 500c = 15250 give 3b + 8c = 105. Largest c is 12 (b = 3, a = 85)."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 20,
+      "topic": "Time-Speed-Distance",
+      "subtopic": "Escalator",
+      "qtype": "TITA",
+      "stem_md": "Moody takes 30 seconds to finish riding an escalator if he walks on it at his normal speed in the same direction. He takes 20 seconds to finish riding the escalator if he walks at twice his normal speed in the same direction. If Moody decides to stand still on the escalator, then the time, in seconds, needed to finish riding the escalator is",
+      "correct_tita": "60",
+      "solution_md": "With distance D, walking speed w and escalator e: w + e = D/30 and 2w + e = D/20, so w = e = D/60. Standing still needs 60 seconds."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 21,
+      "topic": "Geometry",
+      "subtopic": "Ships",
+      "qtype": "MCQ",
+      "stem_md": "Two ships are approaching a port along straight routes at constant speeds. Initially, the two ships and the port formed an equilateral triangle with sides of length 24 km. When the slower ship travelled 8 km, the triangle formed by the new positions of the two ships and the port became right-angled. When the faster ship reaches the port, the distance, in km, between the other ship and the port will be",
+      "options": [
+        "4",
+        "12",
+        "8",
+        "6 ​ 2 1"
+      ],
+      "correct_option": 1,
+      "solution_md": "The slower ship travelled 8 km, so it is 16 km from the port. For a right angle in the triangle with the 60° angle at the port, the right angle is at the faster ship, which is 8 km from the port, so it travelled 16 km. The speeds are in ratio 1 : 2. When the faster ship has gone the full 24 km, the slower has gone 12 km, so it is 12 km from the port. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 22,
+      "topic": "Time-Work",
+      "subtopic": "Rotation",
+      "qtype": "TITA",
+      "stem_md": "Bob can finish a job in 40 days, if he works alone. Alex is twice as fast as Bob and thrice as fast as Cole in the same job. Suppose Alex and Bob work together on the first day, Bob and Cole work together on the second day, Cole and Alex work together on the third day, and then, they continue the work by repeating this three - day roster, with Alex and Bob working together on the fourth day, and so on. Then, the total number of days Alex would have worked when the job gets finished, is",
+      "correct_tita": "11",
+      "solution_md": "Alex alone takes 20 days, Bob 40, Cole 60: rates 6/120, 3/120, 2/120. In 3 days (AB, BC, CA) they do 22/120. After 5 cycles (15 days) 110/120 is done, day 16 (AB) adds 9/120 and day 17 (BC) finishes. Alex worked 2 days per cycle plus day 16: 11."
+    }
+  ]
+}

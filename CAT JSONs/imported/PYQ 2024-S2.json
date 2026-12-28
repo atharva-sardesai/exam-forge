@@ -1,0 +1,1083 @@
+{
+  "version": 1,
+  "paper": {
+    "title": "PYQ 2024-S2",
+    "source": "PYQ",
+    "year": 2024,
+    "slot": 2,
+    "section_time_seconds": 2400
+  },
+  "stimuli": [
+    {
+      "ref": "rc-1",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Unintended consequences of technology",
+      "body_md": "The history of any major technological or industrial advance is inevitably shadowed by a less predictable history of unintended consequences and secondary effects — what economists sometimes call “externalities.” Sometimes those consequences are innocuous ones, or even beneficial. Gutenberg invents the printing press, and literacy rates rise, which causes a significant part of the reading public to require spectacles for the first time, which creates a surge of investment in lens-making across Europe, which leads to the invention of the telescope and the microscope.\n\nOftentimes the secondary effects seem to belong to an entirely different sphere of society. When Willis Carrier hit upon the idea of air-conditioning, the technology was primarily intended for industrial use: ensuring cool, dry air for factories that required low-humidity environments. But…it touched off one of the largest migrations in the history of the United States, enabling the rise of metropolitan areas like Phoenix and Las Vegas that barely existed when Carrier first started tinkering with the idea in the early 1900s.\n\nSometimes the unintended consequence comes about when consumers use an invention in a surprising way. Edison famously thought his phonograph, which he sometimes called “the talking machine,” would primarily be used to take dictation….But then later innovators… discovered a much larger audience willing to pay for musical recordings made on descendants of Edison’s original invention. In other cases, the original innovation comes into the world disguised as a plaything…the way the animatronic dolls of the mid-1700s inspired Jacquard to invent the first “programmable” loom and Charles Babbage to invent the first machine that fit the modern definition of a computer, setting the stage for the revolution in programmable technology that would transform the 21st century in countless ways.\n\nWe live under the gathering storm of modern history’s most momentous unintended consequence….carbon-based climate change. Imagine the vast sweep of inventors whose ideas started the Industrial Revolution, all the entrepreneurs and scientists and hobbyists who had a hand in bringing it about. Line up a thousand of them and ask them all what they had been hoping to do with their work. Not one would say that their intent had been to deposit enough carbon in the atmosphere to create a greenhouse effect that trapped heat at the surface of the planet. And yet here we are.\n\nEthyl (leaded fuel) and Freon belonged to the same general class of secondary effect: innovations whose unintended consequences stem from some kind of waste by-product that they emit. But the potential health threats of Ethyl (unleaded fuel) were visible in the 1920s, unlike, say, the long-term effects of atmospheric carbon build up in the early days of the Industrial Revolution….\n\nIndeed, it is reasonable to see CFCs (chlorofluorocarbons) as a forerunner of the kind of threat we will most likely face in the coming decades, as it becomes increasingly possible for individuals or small groups to create new scientific advances — through chemistry or biotechnology or materials science — setting off unintended consequences that reverberate on a global scale."
+    },
+    {
+      "ref": "rc-2",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Open peer review",
+      "body_md": "The job of a peer reviewer is thankless. Collectively, academics spend around 70 million hours every year evaluating each other’s manuscripts on the behalf of scholarly journals — and they usually receive no monetary compensation and little if any recognition for their effort. Some do it as a way to keep abreast with developments in their field; some simply see it as a duty to the discipline. Either way, academic publishing would likely crumble without them.\n\nIn recent years, some scientists have begun posting their reviews online, mainly to claim credit for their work. Sites like Publons allow researchers to either share entire referee reports or simply list the journals for whom they’ve carried out a review…. The rise of Publons suggests that academics are increasingly placing value on the work of peer review and asking others, such as grant funders, to do the same. While that’s vital in the publish-or-perish culture of academia, there’s also immense value in the data underlying peer review. Sharing peer review data could help journals stamp out fraud, inefficiency, and systemic bias in academic publishing.….\n\nPeer review data could also help root out bias. Last year, a study based on peer review data for nearly 24,000 submissions to the biomedical journal eLife found that women and non- Westerners were vastly underrepresented among peer reviewers. Only around one in every five reviewers was female, and less than two percent of reviewers were based in developing countries…. Openly publishing peer review data could perhaps also help journals address another problem in academic publishing: fraudulent peer reviews. For instance, a minority of authors have been known to use phony email addresses to pose as an outside expert and review their own manuscripts.…\n\nOpponents of open peer review commonly argue that confidentiality is vital to the integrity of the review process; referees may be less critical of manuscripts if their reports are published, especially if they are revealing their identities by signing them. Some also hold concerns that open reviewing may deter referees from agreeing to judge manuscripts in the first place, or that they’ll take longer to do so out of fear of scrutiny….\n\nEven when the content of reviews and the identity of reviewers can’t be shared publicly, perhaps journals could share the data with outside researchers for study. Or they could release other figures that wouldn’t compromise the anonymity of reviews but that might answer important questions about how long the reviewing process takes, how many researchers editors have to reach out to on average to find one who will carry out the work, and the geographic distribution of peer reviewers.\n\nOf course, opening up data underlying the reviewing process will not fix peer review entirely, and there may be instances in which there are valid reasons to keep the content of peer reviews hidden and the identity of the referees confidential. But the norm should shift from opacity in all cases to opacity only when necessary."
+    },
+    {
+      "ref": "rc-3",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "The allure of spices",
+      "body_md": "[S]pices were a global commodity centuries before European voyages. There was a complex chain of relations, yet consumers had little knowledge of producers and vice versa. Desire for spices helped fuel European colonial empires to create political, military and commercial networks under a single power.\n\nHistorians know a fair amount about the supply of spices in Europe during the medieval period - the origins, methods of transportation, the prices - but less about demand. Why go to such extraordinary efforts to procure expensive products from exotic lands? Still, demand was great enough to inspire the voyages of Christopher Columbus and Vasco Da Gama, launching the first fateful wave of European colonialism. . . .\n\nSo, why were spices so highly prized in Europe in the centuries from about 1000 to 1500? One widely disseminated explanation for medieval demand for spices was that they covered the taste of spoiled meat. . . . Medieval purchasers consumed meat much fresher than what the average city-dweller in the developed world of today has at hand. However, refrigeration was not available, and some hot spices have been shown to serve as an anti-bacterial agent. Salting, smoking or drying meat were other means of preservation. Most spices used in cooking began as medical ingredients, and throughout the Middle Ages spices were used as both medicines and condiments. Above all, medieval recipes involve the combination of medical and culinary lore in order to balance food's humeral properties and prevent disease. Most spices were hot and dry and so appropriate in sauces to counteract the moist and wet properties supposedly possessed by most meat and fish. . . .\n\nWhere spices came from was known in a vague sense centuries before the voyages of Columbus. Just how vague may be judged by looking at medieval world maps . . . To the medieval European imagination, the East was exotic and alluring. Medieval maps often placed India close to the so-called Earthly Paradise, the Garden of Eden described in the Bible.\n\nGeographical knowledge has a lot to do with the perceptions of spices’ relative scarcity and the reasons for their high prices. An example of the varying notions of scarcity is the conflicting information about how pepper is harvested. As far back as the 7th century Europeans thought that pepper in India grew on trees \"guarded\" by serpents that would bite and poison anyone who attempted to gather the fruit. The only way to harvest pepper was to burn the trees, which would drive the snakes underground. Of course, this bit of lore would explain the shriveled black peppercorns, but not white, pink or other colors.\n\nSpices never had the enduring allure or power of gold and silver or the commercial potential of new products such as tobacco, indigo or sugar. But the taste for spices did continue for a while beyond the Middle Ages. As late as the 17th century, the English and the Dutch were struggling for control of the Spice Islands: Dutch New Amsterdam, or New York, was exchanged by the British for one of the Moluccan Islands where nutmeg was grown."
+    },
+    {
+      "ref": "rc-4",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Human-carnivore conflicts",
+      "body_md": "(. . .) There are three other common drivers for carnivore-human attacks, some of which are more preventable than others. Natural aggression-based conflicts - such as those involving females protecting their young or animals protecting a food source - can often be avoided as long as people stay away from those animals and their food.\n\nCarnivores that recognise humans as a means to get food, are a different story. As they become more reliant on human food they might find at campsites or in rubbish bins, they become less avoidant of humans. Losing that instinctive fear response puts them into more situations where they could get into an altercation with a human, which often results in that bear being put down by humans. “A fed bear is a dead bear,” says Servheen, referring to a common saying among biologists and conservationists. Predatory or predation-related attacks are quite rare, only accounting for 17% of attacks in North America since 1955. They occur when a carnivore views a human as prey and hunts it like it would any other animal it uses for food. (. . .)\n\nThen there are animal attacks provoked by people taking pictures with them or feeding them in natural settings such as national parks which often end with animals being euthanised out of precaution. “Eventually, that animal becomes habituated to people, and [then] bad things happen to the animal. And the folks who initially wanted to make that connection don’t necessarily realise that,” says Christine Wilkinson, a postdoctoral researcher at UC Berkeley, California, who’s been studying coyote-human conflicts.\n\nAfter conducting countless postmortems on all types of carnivore-human attacks spanning 75 years, Penteriani’s team believes 50% could have been avoided if humans reacted differently. A 2017 study co-authored by Penteriani found that engaging in risky behaviour around large carnivores increases the likelihood of an attack.\n\nTwo of the most common risky behaviours are parents leaving their children to play outside unattended and walking an unleashed dog, according to the study. Wilkinson says 66% of coyote attacks involve a dog. “[People] end up in a situation where their dog is being chased, or their dog chases a coyote, or maybe they’re walking their dog near a den that’s marked, and the coyote wants to escort them away,” says Wilkinson.\n\nExperts believe climate change also plays a part in the escalation of human-carnivore conflicts, but the correlation still needs to be ironed out. “As finite resources become scarcer, carnivores and people are coming into more frequent contact, which means that more conflict could occur,” says Jen Miller, international programme specialist for the US Fish & Wildlife Service. For example, she says, there was an uptick in lion attacks in western India during a drought when lions and people were relying on the same water sources.\n\n(. . .) The likelihood of human-carnivore conflicts appears to be higher in areas of low-income countries dominated by vast rural landscapes and farmland, according to Penteriani’s research. “There are a lot of working landscapes in the Global South that are really heterogeneous, that are interspersed with carnivore habitats, forests and savannahs, which creates a lot more opportunity for these encounters, just statistically,” says Wilkinson."
+    },
+    {
+      "ref": "dilr-1",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Numbers in a staircase grid",
+      "body_md": "The numbers 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10 are placed in ten slots of the following grid based on the conditions below.\n\n[FIGURE NEEDED: staircase-shaped grid of ten slots: Row 1 has slots in Columns 1 to 4, Row 2 in Columns 2 to 4, Row 3 in Columns 3 and 4, and Row 4 in Column 4 only]\n\n1. Numbers in any row appear in an increasing order from left to right.\n\n2. Numbers in any column appear in a decreasing order from top to bottom.\n\n3. 1 is placed either in the same row or in the same column as 10.\n\n4. Neither 2 nor 3 is placed in the same row or in the same column as 10.\n\n5. Neither 7 nor 8 is placed in the same row or in the same column as 9.\n\n6. 4 and 6 are placed in the same row."
+    },
+    {
+      "ref": "dilr-2",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Walkways and lakes",
+      "body_md": "[FIGURE NEEDED: schematic of walkways (straight lines) on a square grid: top row A, B, C, D; second row H, G, F, E; third row I, J, K, L; bottom row P, O, N, M. Vertical walkways A-H-I-P, B-G-J-O, C-F-K-N and D-E-L-M; horizontal walkways A-B-C-D, H-G-F-E, I-J-K-L and P-O-N-M; two diagonal walkways I-G and K-O. Three shaded lakes (rectangles): CDEF (top right), GFKJ (middle) and KLMN (bottom right)]\n\nSegment lengths worked out from the given distances (m): AB 150, BC 300, CD 300; HG 150, GF 300, FE 300; IJ 150, JK 300, KL 300; PO 150, ON 300, NM 300; AH 400, HI 200, IP 400 (and the same for the other three columns: 400, 200, 400); diagonals IG 250 and KO 500.\n\nThe above is a schematic diagram of walkways (indicated by all the straight-lines) and lakes (3 of them, each in the shape of rectangles - shaded in the diagram) of a gated area. Different points on the walkway are indicated by letters (A through P) with distances being OP = 150 m, ON = MN = 300 m, ML = 400 m, EL = 200 m, DE = 400 m.\n\nThe following additional information about the facilities in the area is known.\n\n1. The only entry/exit point is at C.\n\n2. There are many residences within the gated area; all of them are located on the path AH and ML with four of them being at A, H, M, and L.\n\n3. The post office is located at P and the bank is located at B."
+    },
+    {
+      "ref": "dilr-3",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Daily product ratings",
+      "body_md": "An online e-commerce firm receives daily integer product ratings from 1 through 5 given by buyers. The daily average is the average of the ratings given on that day. The cumulative average is the average of all ratings given on or before that day. The rating system began on Day 1, and the cumulative averages were 3 and\n\n3.1 at the end of Day 1 and Day 2, respectively. The distribution of ratings on Day 2 is given in the figure below.\n\n[FIGURE NEEDED: horizontal bar chart titled 'Distribution of Rating on Day 2', ratings 1 to 5 on the vertical axis, number of buyers on the horizontal axis]\n\nValues printed in the chart:\n\n| Rating | 1 | 2 | 3 | 4 | 5 |\n|---|---|---|---|---|---|\n| Number of buyers | 5 | 10 | 5 | 20 | 10 |\n\nThe following information is known about ratings on Day 3.\n\n1. 100 buyers gave product ratings on Day 3.\n\n2. The modes of the product ratings were 4 and 5.\n\n3. The numbers of buyers giving each product rating are non-zero multiples of 10.\n\n4. The same number of buyers gave product ratings of 1 and 2, and that number is half the number of buyers who gave a rating of 3."
+    },
+    {
+      "ref": "dilr-4",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Six firms in 2019 and 2023",
+      "body_md": "The two plots below give the following information about six firms A, B, C, D, E, and F for 2019 and 2023.\n\nPAT: The firm’s profits after taxes in Rs. crores, ES: The firm’s employee strength, that is the number of employees in the firm, and PRD: The percentage of the firm’s PAT that they spend on Research and Development (R&D).\n\nIn the plots, the horizontal and vertical coordinates of point representing each firm gives their ES and PAT values respectively. The PRD values of each firm are proportional to the areas around the points representing each firm. The areas are comparable between the two plots, i.e., equal areas in the two plots represent the same PRD values for the two years.\n\n[FIGURE NEEDED: two scatter plots (2019 and 2023) of PAT (vertical axis, 2200 to 4400) against ES (horizontal axis, 500 to 1500) for firms A to F; the area of the circle around each point is proportional to PRD]\n\nPositions read from the grid lines (the plots print no values):\n\n| Firm | ES 2019 | PAT 2019 | ES 2023 | PAT 2023 |\n|---|---|---|---|---|\n| A | 800 | 3000 | 1300 | 3900 |\n| B | 1000 | 2800 | 1000 | 3800 |\n| C | 600 | 2400 | 800 | 3000 |\n| D | 600 | 3900 | 800 | 2400 |\n| E | 1200 | 2400 | 1400 | 3500 |\n| F | 800 | 2500 | 1000 | 3200 |\n\nRelative circle areas, measured from the image with Firm D in 2019 = 1 (about):\n\n| Firm | 2019 | 2023 |\n|---|---|---|\n| A | 4.3 | 3.1 |\n| B | 9.2 | 7.4 |\n| C | 9.2 | 3.7 |\n| D | 1.0 | 3.7 |\n| E | 17.3 | 9.2 |\n| F | 4.3 | 3.7 |"
+    },
+    {
+      "ref": "dilr-5",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Gymnastics training camp",
+      "body_md": "Eight gymnastics players numbered 1 through 8 underwent a training camp where they were coached by three coaches - Xena, Yuki, and Zara. Each coach trained at least two players. Yuki trained only even numbered players, while Zara trained only odd numbered players. After the camp, the coaches evaluated the players and gave integer ratings to the respective players trained by them on a scale of 1 to 7, with 1 being the lowest rating and 7 the highest.\n\nThe following additional information is known.\n\n1. Xena trained more players than Yuki.\n\n2. Player-1 and Player-4 were trained by the same coach, while the coaches who trained Player-2, Player-3 and Player-5 were all different.\n\n3. Player-5 and Player-7 were trained by the same coach and got the same rating. All other players got a unique rating.\n\n4. The average of the ratings of all the players was 4.\n\n5. Player-2 got the highest rating.\n\n6. The average of the ratings of the players trained by Yuki was twice that of the players trained by Xena and two more than that of the players trained by Zara.\n\n7. Player-4's rating was double of Player-8's and less than Player-5's."
+    }
+  ],
+  "questions": [
+    {
+      "section": "VARC",
+      "order_in_section": 1,
+      "topic": "Sentence placement / Fill-in",
+      "subtopic": "Placement",
+      "qtype": "MCQ",
+      "stem_md": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit. Sentence: Science has officially crowned us superior to our early-rising brethren. Paragraph: My fellow night owls, grab a strong cup of coffee and gather around: I have great news. ___(1)___. For a long time, our kind has been unfairly maligned. Stereotyped as lazy and undisciplined. Told we ought to be morning larks. Advised to go to bed early so we can wake before 5am and run a marathon before breakfast like all high-flyers seem to do. Now, however, we are having the last laugh. ___(2)___. It may be a tad more complicated than that. A study published last week, which you may have already seen while scrolling at 1am, suggests that staying up late could be good for brain power. ___(3)___. Is this study a thinly veiled PR exercise conducted by a caffeine-pill company? Nope, it’s legit. ___(4)___. Research led by academics at Imperial College London studied data on more than 26,000 people and found that “self-declared ‘night owls’ generally tend to have higher cognitive scores”.",
+      "options": [
+        "Option 4",
+        "Option 3",
+        "Option 1",
+        "Option 2"
+      ],
+      "correct_option": 3,
+      "solution_md": "The sentence 'Science has officially crowned us superior' follows 'we are having the last laugh' and is then tempered by 'It may be a tad more complicated than that'. Blank 2. D.\n\nTrap: blank 1 is just after the introduction."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 2,
+      "topic": "Odd sentence out",
+      "subtopic": "Off-topic sentence",
+      "qtype": "TITA",
+      "stem_md": "Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence and key in the number of that sentence as your answer.\n\n1. No known real researcher of human behaviour would say that gender is all nature or all nurture.\n\n2. The evidence for a biological basis for gender certainly doesn’t mean we should be complacent in the face of sexism.\n\n3. Many people are uncomfortable with the idea that gender is not purely a social construct.\n\n4. Despite this empirical truth, researchers who study the biological basis of gender often face political pushback.\n\n5. There’s a political preference for gender to be only a reflection of social factors and so entirely malleable.",
+      "correct_tita": "2",
+      "solution_md": "1, 3, 5 and 4 describe how the biological basis of gender is accepted by researchers but faces political pushback. 2 is a moral rider about sexism. Odd one: 2."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 3,
+      "topic": "Sentence placement / Fill-in",
+      "subtopic": "Placement",
+      "qtype": "MCQ",
+      "stem_md": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit. Sentence: [T]he Europeans did not invent globalization. Paragraph: The first phase of globalization occurred long before the introduction of either steam or electric power…Chinese consumers at all social levels consumed vast quantities of spices, fragrant woods and unusual plants. The peoples of Southeast Asia who lived in forests gave up their traditional livelihoods and completely reoriented their economies to supply Chinese consumers….___(1)___. These exchanges of the year 1000 opened some of the routes through which goods and peoples continued to travel after Columbus traversed the mid- Atlantic. ___(2)___. Yet the world of 1000 differed from that of 1492 in important ways….the travellers who encountered one another in the year 1000 were much closer technologically. ___(3)___. They changed and augmented what was already there since 1000. ___(4)___. If globalization hadn’t yet begun, Europeans wouldn’t have been able to penetrate the markets in so many places as quickly as they did after 1492.",
+      "options": [
+        "Option 1",
+        "Option 4",
+        "Option 2",
+        "Option 3"
+      ],
+      "correct_option": 3,
+      "solution_md": "'The Europeans did not invent globalization' follows the comparison of 1000 and 1492 (blank 2 context) and leads into 'They changed and augmented what was already there'. Blank 3. D.\n\nTrap: blank 4 comes after the argument is complete."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 4,
+      "topic": "Para summary",
+      "subtopic": "Essence",
+      "qtype": "MCQ",
+      "stem_md": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage. Different from individuals, states conduct warfare operations using the DIME model— “diplomacy, information, military, and economics.” Most states do everything they can to inflict pain and confusion on their enemies before deploying the military. In fact, attacks on vectors of information are a well-worn tactic of war and usually are the first target when the charge begins. It’s common for telecom data and communications networks to be routinely monitored by governments, which is why the open data policies of the web are so concerning to many advocates of privacy and human rights. With the worldwide adoption of social media, more governments are getting involved in low-grade information warfare through the use of cyber troops. According to a study by the Oxford Internet Institute in 2020, cyber troops are “government or political party actors tasked with manipulating public opinion online.” The Oxford research group was able to identify 81 countries with active cyber troop operations, utilizing many different strategies to spread false information, including spending millions on online advertising.",
+      "options": [
+        "Following the DIME model, many governments have taken advantage of open data policies of the web to deploy cyber troops who manipulate domestic public opinion, using advertising and other strategies to spread false information.",
+        "Governments primarily use the DIME model to deploy cyber troops who practise lowgrade information warfare, seeking to manipulate public opinion with the objective of inflicting pain and confusion on their enemies.",
+        "Using the DIME model, together with military operations, many governments simultaneously conduct information warfare with the help of cyber troops and routinely monitor telecom data and communications networks.",
+        "As part of conducting information warfare as per the DIME model, many governments routinely monitor telecom data and communications networks, and use cyber troops on social media to manipulate public opinion."
+      ],
+      "correct_option": 3,
+      "solution_md": "The passage says states use the DIME model, monitor communications and use cyber troops on social media to manipulate public opinion. D.\n\nTrap: A calls the opinion 'domestic', which the passage does not say."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 5,
+      "topic": "Para summary",
+      "subtopic": "Essence",
+      "qtype": "MCQ",
+      "stem_md": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage. John Cleese told Fox News Digital that comedians do not have the freedom to be funny in 2022. “There’s always been limitations on what they’re allowed to say,” Cleese said. “I think it’s particularly worrying at the moment because you can only create in an atmosphere of freedom, where you’re not checking everything you say critically before you move on. What you have to be able to do is to build without knowing where you’re going because you’ve never been there before. That’s what creativity is — you have to be allowed to build. And a lot of comedians now are sitting there and when they think of something, they say something like, ‘Can I get away with it? I don’t think so. So and so got into trouble, and he said that, oh, she said that.’ You see what I mean? And that’s the death of creativity.”",
+      "options": [
+        "Comedians must not check what they think and say. They must go where no one has gone before.",
+        "Creativity and critical thinking cannot work together. Comedians must first be creative, and later be critical.",
+        "Comedians are being prevented from saying what they want and that is the death of this art form.",
+        "Freedom and creativity are essential for comedy. Fear about offending people hinders originality."
+      ],
+      "correct_option": 3,
+      "solution_md": "Cleese says comedians cannot create without freedom, and fear of offending kills creativity. D.\n\nTrap: A tells comedians not to check themselves, which Cleese does not say."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 6,
+      "topic": "Sentence placement / Fill-in",
+      "subtopic": "Placement",
+      "qtype": "MCQ",
+      "stem_md": "There is a sentence that is missing in the paragraph below. Look at the paragraph and decide where (option 1, 2, 3, or 4) the following sentence would best fit. Sentence: Yet each day the flock produced eggs with calcareous shells though they apparently had not ingested any calcium from land which was entirely lacking in limestone. Paragraph: Early in this century a young Breton schoolboy who preparing himself for a scientific career began to notice a strange fact about hens in his father's poultry yard. ___(1) ___. As they scratched the soil they constantly seemed to be pecking at specks of mica, a siliceous material dotting the ground. ___(2)___. No one could explain to Louis Kervran why the chickens selected the mica, or why each time a bird was killed for the family cooking pot no trace of the mica could be found in its gizzard. ___(3) ___. It took Kervran many years to establish that the chickens were transmuting one element into another. ___(4)___.",
+      "options": [
+        "Option 1",
+        "Option 3",
+        "Option 2",
+        "Option 4"
+      ],
+      "correct_option": 1,
+      "solution_md": "The sentence about the flock producing eggs with calcareous shells without calcium comes after the question why the chickens picked mica, and before 'It took Kervran many years to establish...'. Blank 3. B.\n\nTrap: blank 4 comes after the discovery has been mentioned."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 7,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "The author lists all of the following examples as “externalities” of major technical advances EXCEPT:",
+      "options": [
+        "build-up of chlorofluorocarbons in the atmosphere",
+        "cooling and de-humidifying of factories through air-conditioning",
+        "application of the Jacquard loom to modern IT programming",
+        "extension of the phonograph to large-scale recording of music"
+      ],
+      "correct_option": 1,
+      "solution_md": "The listed externalities include CFCs, the phonograph's use for music and the Jacquard loom. Cooling and de-humidifying factories was the intended use of air-conditioning. B.\n\nTrap: C is stated as a consequence of the dolls."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 8,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Main idea",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following best conveys the main point of the first paragraph?",
+      "options": [
+        "The secondary effects of most major technological advances in the past, especially if they were unintended, have turned out to be beneficial.",
+        "The full impact of technological advances cannot be estimated in the short run as the ripple effects often extend far beyond the original intent.",
+        "It is important to judge an invention not by its immediate outcomes, but by the holistic impact of its secondary effects.",
+        "The entire impact of a technological advance should be evaluated by the boost its secondary effects gives to generating further technological advances."
+      ],
+      "correct_option": 1,
+      "solution_md": "The first paragraph says consequences can be beneficial or not and extend beyond the original sphere, so the full impact cannot be estimated in the short run. B.\n\nTrap: A says most were beneficial, but the paragraph says 'sometimes'."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 9,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Purpose of an example",
+      "qtype": "MCQ",
+      "stem_md": "Carrier, Babbage, and Edison are mentioned in the passage to illustrate the author’s point that",
+      "options": [
+        "the secondary effect of past inventions mostly resulted in the creation of new inventions.",
+        "these inventors could not have visualised the eventual impact of their inventions on society.",
+        "despite the original intention, the unintended consequences of their inventions were largely beneficial.",
+        "inventions typically end up being used for entirely different purposes than the intended ones."
+      ],
+      "correct_option": 1,
+      "solution_md": "Carrier, Edison and Babbage's inventions each led to unforeseen uses and effects the inventors did not imagine. B.\n\nTrap: C says their consequences were largely beneficial, which the passage does not assess."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 10,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "We can assume that the author would support all of the following views EXCEPT:",
+      "options": [
+        "While technological advances in the past have had innocuous or beneficial outcomes, more recent advances have the potential to be more threatening globally.",
+        "The by-products of leaded fuel, rather than the fuel itself, were responsible for the build-up of carbon-related gases in the atmosphere.",
+        "It has become far easier for people today to bring out innovations with dire worldwide consequences than it was earlier.",
+        "The emissions caused by the large-scale use of leaded fuel ought to have been addressed earlier than they were."
+      ],
+      "correct_option": 0,
+      "solution_md": "The author says recent and future innovations may let individuals or small groups cause global effects, but he does not say that recent advances are more threatening than earlier ones overall, and he notes that earlier ones also caused serious harm. So A overstates his view. A.\n\nTrap: B and D follow from the Ethyl and Freon discussion."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 11,
+      "topic": "Para summary",
+      "subtopic": "Essence",
+      "qtype": "MCQ",
+      "stem_md": "The passage given below is followed by four alternate summaries. Choose the option that best captures the essence of the passage. Recent important scientific findings have emerged from crossing the boundaries of scientific fields. They stem from physicists collaborating with biologists, sociologists and others, to answer questions about our world. But physicists and their potential collaborators often find their cultures out of sync. For one, physicists often discard a lot of information while extracting broad patterns; for other scientists, information is not readily disposed. Further, many non- physicists are uncomfortable with mathematical models. Still, the desire to work on something new and different is real, and there are clear benefits from the collision of views.",
+      "options": [
+        "Despite differences in their research styles, physicists’ research collaborations with scholars from other disciplines have yielded important research findings.",
+        "Large data sets and mathematical models in physics research combined with the research methods of non-physicist collaborators have yielded important scientific findings.",
+        "The desire to diversify their research and answer important questions has led to several collaborations between physicists and other social scientists.",
+        "Physicists have successfully buried their differences on research methods applied in other fields in their desire to find answers to baffling scientific questions."
+      ],
+      "correct_option": 0,
+      "solution_md": "The passage says cross-field collaboration by physicists has yielded important findings despite differences in culture. A.\n\nTrap: D says the physicists buried their differences."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 12,
+      "topic": "Odd sentence out",
+      "subtopic": "Off-topic sentence",
+      "qtype": "TITA",
+      "stem_md": "Five jumbled up sentences (labelled 1, 2, 3, 4 and 5), related to a topic, are given below. Four of them can be put together to form a coherent paragraph. Identify the odd sentence and key in the number of that sentence as your answer.\n\n1. The UK is a world leader in developing cultivated meat and the approval of a cultivated pet food is an important milestone.\n\n2. If we’re to realise the full potential benefits of cultivated meat the government must invest in research and infrastructure.\n\n3. The first UK applications for cultivated meat produced for humans remain under assessment with the Food Standards Agency.\n\n4. The previous UK government had been looking at fast-tracking the approval of cultivated meat for human consumption.\n\n5. It underscores the potential for new innovation to help reduce the negative impacts of intensive animal agriculture.",
+      "correct_tita": "4",
+      "solution_md": "1, 5, 3 and 2 are about the UK's current position, the pet food milestone, pending human-food applications and the need for investment. 4 turns to a past government's plan to fast-track approval, which does not connect to the rest. Odd one: 4."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 13,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "According to the passage, which of the following is the only reason NOT given in favour of making peer review data public?",
+      "options": [
+        "It will deal with peer review fraud such as authors publishing bogus reviews of their work.",
+        "It would highlight the gender and race biases currently existing in the selection of reviewers.",
+        "It could address various inefficiencies and fraudulent practices that continue in academic publishing process.",
+        "It can tackle the problem of selecting appropriately qualified reviewers for academic writing."
+      ],
+      "correct_option": 3,
+      "solution_md": "The passage gives fraud, bias and inefficiency as reasons for sharing peer review data. It does not say that data would help select suitably qualified reviewers. D.\n\nTrap: B is stated: women and non-Westerners are under-represented."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 14,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "All of the following are listed as reasons why academics choose to review other scholars’ work EXCEPT:",
+      "options": [
+        "It helps them keep current with cutting-edge ideas in their academic disciplines.",
+        "Some use this as an opportunity to publicise their own review work.",
+        "It is seen as a form of service to the academic community.",
+        "It is seen as an opportunity to expand their influence in the academic community."
+      ],
+      "correct_option": 3,
+      "solution_md": "The passage says academics review to keep abreast, to claim credit and out of duty. It does not say they do it to expand their influence. D.\n\nTrap: B is the point about posting reviews online to claim credit."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 15,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "Based on the passage we can infer that the author would most probably support",
+      "options": [
+        "more careful screening to ensure the recruitment of content-familiar peer reviewers.",
+        "preserving the anonymity of reviewers to protect them from criticism.",
+        "publicising peer review data rather than the publication of actual reviews.",
+        "greater transparency across the peer review process in academic publishing."
+      ],
+      "correct_option": 3,
+      "solution_md": "The author ends by saying the norm should shift from opacity in all cases to opacity only when necessary. D.\n\nTrap: C is partial because he also favours open reviews."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 16,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "According to the passage, some are opposed to making peer reviews public for all the following reasons EXCEPT that it",
+      "options": [
+        "makes reviewers reluctant to review manuscripts, especially if these are critical of the submitted work.",
+        "leaves the reviewers unexposed to unwarranted and unjustified criticism or comments from others.",
+        "deters reviewers from producing honest, if critical, reviews that are vital to the sound publishing process.",
+        "delays the manuscript evaluation process as reviewers would take longer to write their reviews."
+      ],
+      "correct_option": 1,
+      "solution_md": "Opponents argue that publication makes reviewers less critical and reluctant, and slower. Leaving reviewers unexposed to criticism is the benefit of confidentiality, not a reason against publication. B.\n\nTrap: C is stated as a concern."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 17,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "It can be inferred that all of the following contributed to a decline in the allure of spices, EXCEPT:",
+      "options": [
+        "the development of refrigeration techniques.",
+        "increase in the availability of spices.",
+        "changes in the system of medical treatment.",
+        "changes in European cuisine."
+      ],
+      "correct_option": 1,
+      "solution_md": "Reasons for spices losing allure include refrigeration, changes in cuisine and in medicine. More availability would lower the price but is not named as a contributor. B.\n\nTrap: A: the passage mentions refrigeration was not available earlier."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 18,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Application",
+      "qtype": "MCQ",
+      "stem_md": "In the context of the passage, the people who heard the story of pepper trees being guarded by snakes would be least likely to arrive at the conclusion that",
+      "options": [
+        "this is why pepper is so hot.",
+        "pepper is costly for good reason.",
+        "it is not advisable to go to India to harvest the pepper themselves.",
+        "it is no surprise that the pepper supply is so limited."
+      ],
+      "correct_option": 0,
+      "solution_md": "The lore explains pepper's scarcity and high price and the danger of harvesting it, but not its hotness. A.\n\nTrap: B follows from the supposed danger."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 19,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "In the context of the passage, which one of the following conclusions CANNOT be reached?",
+      "options": [
+        "The spice trade was a driver of colonial expansion.",
+        "India was colonised for its spices and gold.",
+        "Tobacco was more marketable than spices.",
+        "Colonialism was motivated by the demand for spices."
+      ],
+      "correct_option": 1,
+      "solution_md": "The passage supports spices driving colonial expansion, and tobacco having more commercial potential. It does not say India was colonised for spices and gold. B.\n\nTrap: A is stated: the desire for spices fuelled colonial empires."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 20,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "If a trader brought white peppercorns from India to medieval Europe, all of the following are unlikely to happen, EXCEPT:",
+      "options": [
+        "medieval maps would be used as navigational aids.",
+        "Europeans would doubt the story of pepper harvesting.",
+        "the price of spices would decrease.",
+        "pepper would no longer be considered exotic."
+      ],
+      "correct_option": 1,
+      "solution_md": "White peppercorns would contradict the story of burned trees, so Europeans would doubt the story. B.\n\nTrap: D is unlikely, since it would take more than one trader."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 21,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Detail",
+      "qtype": "MCQ",
+      "stem_md": "According to the passage, what is a significant factor that contributes to the habituation of carnivores to human presence?",
+      "options": [
+        "The natural aggression exhibited by carnivores, exacerbated by human interference, particularly when they are safeguarding their offspring or food sources.",
+        "The increased scarcity of resources due to climate change, forcing carnivores to venture outside their natural habitats in search of sustenance.",
+        "The predatory perception of humans as potential prey within the carnivores’ food chain.",
+        "The reduction in carnivores’ instinctive fear response, resulting from their reliance upon human-provided food."
+      ],
+      "correct_option": 3,
+      "solution_md": "The passage says carnivores that rely on human food lose their instinctive fear, putting them in more situations for conflict. D.\n\nTrap: A is natural aggression, not habituation."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 22,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "Given the insights provided by Penteriani’s research and Wilkinson’s statement, which of the following conclusions can be drawn about the relationship between landscape heterogeneity and human-carnivore conflicts?",
+      "options": [
+        "Low-income countries with vast, contiguous wilderness areas are less prone to human-carnivore conflicts because these areas lack the human presence necessary for such encounters.",
+        "Landscape heterogeneity, characterized by a mix of farmland and natural habitats, inherently reduces the chances of human-carnivore conflicts by providing more refuge for wildlife away from human activity.",
+        "Homogeneous landscapes with uniform agricultural practices are more likely to experience high rates of human-carnivore conflicts due to the predictability of resources.",
+        "The diversity and interspersion of working landscapes with carnivore habitats in rural areas increase the statistical probability of encounters between humans and carnivores."
+      ],
+      "correct_option": 3,
+      "solution_md": "Wilkinson says working landscapes interspersed with carnivore habitats create more opportunity for encounters, statistically. D.\n\nTrap: B reverses the conclusion."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 23,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following statements, if false, would be inconsistent with the concerns raised in the passage regarding the drivers of carnivore-human conflicts?",
+      "options": [
+        "Climate change has had negligible effects on the frequency of carnivore-human interactions in affected regions.",
+        "Predatory attacks by carnivores are a common occurrence and have steadily increased over the past few decades.",
+        "Carnivores lose their instinctive fear of humans, when consistently exposed to human food sources",
+        "Human efforts to avoid risky behaviours around large carnivores have proven effective in reducing conflict incidents."
+      ],
+      "correct_option": 0,
+      "solution_md": "Key kept (A, the official CAT key). If A is false, climate change has a real effect on conflicts, which is consistent with the passage. The statement whose falsity would be inconsistent with the passage's concerns is C (carnivores lose fear when fed by humans). My answer would be C, and the PDF's own explanation says it disagrees with the official key. A."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 24,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Application",
+      "qtype": "MCQ",
+      "stem_md": "According to the passage, which of the following scenarios would MOST likely exacerbate the frequency of carnivore-human conflicts?",
+      "options": [
+        "Implementing 'food waste' management strategies to prevent wild animals being attracted to human food sources.",
+        "Addressing the impact of climate change on the availability of resources for wildlife.",
+        "Attempting to photograph wild animals from within secured viewing areas in national parks and protected zones.",
+        "Unleashing dogs by pet owners in areas with known high concentrations of large carnivores."
+      ],
+      "correct_option": 3,
+      "solution_md": "Unleashed dogs near large carnivores are named as a risky behaviour that raises attack risk. D.\n\nTrap: C is not risky, as the photographing is from a secured area."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 1,
+      "stimulus_ref": "dilr-1",
+      "topic": "Arrangements",
+      "subtopic": "Number grid",
+      "qtype": "TITA",
+      "stem_md": "What is the row number which has the least sum of numbers placed in that row?",
+      "correct_tita": "4",
+      "solution_md": "Row 1 holds 4, 6, 9, 10; row 2: (2 or 3), 5, 8; row 3: (3 or 2), 7; row 4: 1. Row 4 has the smallest sum."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 2,
+      "stimulus_ref": "dilr-1",
+      "topic": "Arrangements",
+      "subtopic": "Number grid",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following statements MUST be true? I. 10 is placed in a slot in Row 1. II. 1 is placed in a slot in Row 4.",
+      "options": [
+        "Both I and II",
+        "Neither I nor II",
+        "Only II",
+        "Only I"
+      ],
+      "correct_option": 0,
+      "solution_md": "10 must be in the top row at the right of row 1, and 1 in the bottom slot, so both are true. A."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 3,
+      "stimulus_ref": "dilr-1",
+      "topic": "Arrangements",
+      "subtopic": "Number grid",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following statements MUST be true? I. 2 is placed in a slot in Column 2. II. 3 is placed in a slot in Column 3.",
+      "options": [
+        "Only I",
+        "Both I and II",
+        "Neither I nor II",
+        "Only II"
+      ],
+      "correct_option": 2,
+      "solution_md": "2 and 3 can swap places (slots in column 2 and column 3 of rows 2 and 3), so neither is determined. C."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 4,
+      "stimulus_ref": "dilr-1",
+      "topic": "Arrangements",
+      "subtopic": "Number grid",
+      "qtype": "TITA",
+      "stem_md": "For how many slots in the grid, placement of numbers CANNOT be determined with certainty?",
+      "correct_tita": "2",
+      "solution_md": "Only the slots holding 2 and 3 are undetermined: 2."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 5,
+      "stimulus_ref": "dilr-1",
+      "topic": "Arrangements",
+      "subtopic": "Number grid",
+      "qtype": "TITA",
+      "stem_md": "What is the sum of the numbers placed in Column 4?",
+      "correct_tita": "26",
+      "solution_md": "Column 4 holds 10, 8, 7 and 1: sum 26."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 6,
+      "stimulus_ref": "dilr-2",
+      "topic": "Routes-Networks",
+      "subtopic": "Walkways",
+      "qtype": "MCQ",
+      "stem_md": "One resident whose house is located at L, needs to visit the post office as well as the bank. What is the minimum distance (in m) he has to walk starting from his residence and returning to his residence after visiting both the post office and the bank?",
+      "options": [
+        "2700",
+        "3200",
+        "3000",
+        "3400"
+      ],
+      "correct_option": 1,
+      "solution_md": "From L the shortest closed walk through P and B has length 3200 (L to B via the column and back round through P). B."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 7,
+      "stimulus_ref": "dilr-2",
+      "topic": "Routes-Networks",
+      "subtopic": "Walkways",
+      "qtype": "MCQ",
+      "stem_md": "One person enters the gated area and decides to walk as much as possible before leaving the area without walking along any path more than once and always walking next to one of the lakes. Note that he may cross a point multiple times. How much distance (in m) will he walk within the gated area?",
+      "options": [
+        "2800",
+        "3000",
+        "3800",
+        "3200"
+      ],
+      "correct_option": 2,
+      "solution_md": "The walkways next to a lake are the edges of the three lake rectangles. They form a connected graph with even degrees, so a walk covering all of them uses each once: 1400 + 1000 + 1400 = 3800. C."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 8,
+      "stimulus_ref": "dilr-2",
+      "topic": "Routes-Networks",
+      "subtopic": "Walkways",
+      "qtype": "TITA",
+      "stem_md": "One resident takes a walk within the gated area starting from A and returning to A without going through any point (other than A) more than once. What is the maximum distance (in m) she can walk in this way?",
+      "correct_tita": "5100",
+      "solution_md": "The longest cycle through A with no repeated points has length 5100 m."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 9,
+      "stimulus_ref": "dilr-2",
+      "topic": "Routes-Networks",
+      "subtopic": "Walkways",
+      "qtype": "TITA",
+      "stem_md": "Visitors coming for morning walks are allowed to enter as long as they do not pass by any of the residences and do not cross any point (except C) more than once. What is the maximum distance (in m) that such a visitor can walk within the gated area?",
+      "correct_tita": "3500",
+      "solution_md": "Avoiding A, H, M and L, the longest closed route from C that repeats no point except C is 3500 m."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 10,
+      "stimulus_ref": "dilr-3",
+      "topic": "Tables-Charts",
+      "subtopic": "Rating averages",
+      "qtype": "TITA",
+      "stem_md": "How many buyers gave ratings on Day 1?",
+      "correct_tita": "150",
+      "solution_md": "Day 2 has 50 buyers with total rating 170. Cumulative average 3 after Day 1 and 3.1 after Day 2 gives (3n + 170)/(n + 50) = 3.1, so n = 150."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 11,
+      "stimulus_ref": "dilr-3",
+      "topic": "Tables-Charts",
+      "subtopic": "Rating averages",
+      "qtype": "MCQ",
+      "stem_md": "What is the daily average rating of Day 3?",
+      "options": [
+        "3.6",
+        "3.0",
+        "3.2",
+        "3.5"
+      ],
+      "correct_option": 0,
+      "solution_md": "Day 3 counts: ratings 1 and 2 have x each, rating 3 has 2x, and 4 and 5 tie as modes. 4x + 2m = 100 with m > 2x gives x = 10, m = 30: 10, 10, 20, 30, 30. The sum is 360 and the average 3.6. A."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 12,
+      "stimulus_ref": "dilr-3",
+      "topic": "Tables-Charts",
+      "subtopic": "Rating averages",
+      "qtype": "TITA",
+      "stem_md": "What is the median of all ratings given on Day 3?",
+      "correct_tita": "4",
+      "solution_md": "With counts 10, 10, 20, 30, 30 the cumulative counts are 10, 20, 40, 70, so the median (50th and 51st ratings) is 4."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 13,
+      "stimulus_ref": "dilr-3",
+      "topic": "Tables-Charts",
+      "subtopic": "Rating averages",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following is true about the cumulative average ratings of Day 2 and Day 3?",
+      "options": [
+        "The cumulative average of Day 3 increased by less than 5% from Day 2.",
+        "The cumulative average of Day 3 decreased from Day 2.",
+        "The cumulative average of Day 3 increased by a percentage between 5% and 8% from Day 2.",
+        "The cumulative average of Day 3 increased by more than 8% from Day 2."
+      ],
+      "correct_option": 2,
+      "solution_md": "Cumulative average after Day 2: 620/200 = 3.1. After Day 3: 980/300 = 3.267, an increase of 5.4%. C."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 14,
+      "stimulus_ref": "dilr-4",
+      "topic": "Tables-Charts",
+      "subtopic": "Firm performance",
+      "qtype": "MCQ",
+      "stem_md": "Assume that the annual rate of growth in PAT over the previous year (ARG) remained constant over the years for each of the six firms. Which among the firms A, B, C, and E had the highest ARG?",
+      "options": [
+        "Firm A",
+        "Firm C",
+        "Firm E",
+        "Firm B"
+      ],
+      "correct_option": 2,
+      "solution_md": "Over four years PAT grows by factors A 1.30, B 1.36, C 1.25 and E 1.46. E has the highest annual rate. C."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 15,
+      "stimulus_ref": "dilr-4",
+      "topic": "Tables-Charts",
+      "subtopic": "Firm performance",
+      "qtype": "MCQ",
+      "stem_md": "The ratio of the amount of money spent by Firm C on R&D in 2019 to that in 2023 is closest to",
+      "options": [
+        "9 : 4",
+        "5 : 6",
+        "5 : 9",
+        "9 : 5"
+      ],
+      "correct_option": 3,
+      "solution_md": "R&D spend = PRD × PAT. Firm C's PRD area falls from about 9.2 to 3.7 while PAT rises from 2400 to 3000, so the spend ratio is about 2.5 × 0.8 = 2, closest to 9 : 5. D."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 16,
+      "stimulus_ref": "dilr-4",
+      "topic": "Tables-Charts",
+      "subtopic": "Firm performance",
+      "qtype": "MCQ",
+      "stem_md": "Which among the firms A, C, E, and F had the maximum PAT per employee in 2023?",
+      "options": [
+        "Firm E",
+        "Firm A",
+        "Firm F",
+        "Firm C"
+      ],
+      "correct_option": 3,
+      "solution_md": "PAT per employee in 2023: A 3900/1300 = 3.0, C 3000/800 = 3.75, E 3500/1400 = 2.5, F 3200/1000 = 3.2. C is highest. D."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 17,
+      "stimulus_ref": "dilr-4",
+      "topic": "Tables-Charts",
+      "subtopic": "Firm performance",
+      "qtype": "MCQ",
+      "stem_md": "Which among the firms C, D, E, and F had the least amount of R&D spending per employee in 2023?",
+      "options": [
+        "Firm F",
+        "Firm D",
+        "Firm C",
+        "Firm E"
+      ],
+      "correct_option": 1,
+      "solution_md": "R&D spend per employee in 2023 is PRD × PAT/ES: C about 3.7 × 3.75, D 3.7 × 3.0, E 9.2 × 2.5, F 3.7 × 3.2, so Firm D is lowest. B."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 18,
+      "stimulus_ref": "dilr-5",
+      "topic": "Distribution-Matching",
+      "subtopic": "Gymnastics camp",
+      "qtype": "MCQ",
+      "stem_md": "What best can be concluded about the number of players coached by Zara?",
+      "options": [
+        "Either 2 or 3 or 4",
+        "Exactly 2",
+        "Either 2 or 3",
+        "Either 3"
+      ],
+      "correct_option": 1,
+      "solution_md": "Yuki trained exactly 2 players (if 3, Xena would have 4 and Zara 1). Zara's number is fixed by the other conditions. Solving gives Zara 2 players (5 and 7). B."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 19,
+      "stimulus_ref": "dilr-5",
+      "topic": "Distribution-Matching",
+      "subtopic": "Gymnastics camp",
+      "qtype": "TITA",
+      "stem_md": "What was the rating of Player-7?",
+      "correct_tita": "4",
+      "solution_md": "The ratings 1 to 7 are all used once with one repeat, and the average is 4, so the repeated rating, Player-5 and Player-7's, is 32 − 28 = 4."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 20,
+      "stimulus_ref": "dilr-5",
+      "topic": "Distribution-Matching",
+      "subtopic": "Gymnastics camp",
+      "qtype": "TITA",
+      "stem_md": "What was the rating of Player-6?",
+      "correct_tita": "5",
+      "solution_md": "Player-2 has 7, Player-4 has 2 and Player-8 has 1 (4 is double 8 and below 5's 4). The coach conditions then fix Player-6 at 5."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 21,
+      "stimulus_ref": "dilr-5",
+      "topic": "Distribution-Matching",
+      "subtopic": "Gymnastics camp",
+      "qtype": "TITA",
+      "stem_md": "For how many players the ratings can be determined with certainty?",
+      "correct_tita": "6",
+      "solution_md": "Ratings fixed: Players 2 (7), 4 (2), 5 (4), 6 (5), 7 (4) and 8 (1), so 6 players. Only Players 1 and 3 can be 3 and 6 in either order."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 22,
+      "stimulus_ref": "dilr-5",
+      "topic": "Distribution-Matching",
+      "subtopic": "Gymnastics camp",
+      "qtype": "MCQ",
+      "stem_md": "Who all were the players trained by Xena?",
+      "options": [
+        "Player-1, Player-4, Player-6, Player-8",
+        "Player-1, Player-3, Player-4, Player-8",
+        "Player-1, Player-3, Player-4, Player-6",
+        "Player-1, Player-3, Player-4"
+      ],
+      "correct_option": 1,
+      "solution_md": "Yuki trained players 2 and 6, Zara players 5 and 7, and Xena players 1, 3, 4 and 8. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 1,
+      "topic": "Profit-Loss-Discount",
+      "subtopic": "Profit chain",
+      "qtype": "TITA",
+      "stem_md": "Bina incurs 19% loss when she sells a product at Rs. 4860 to Shyam, who in turn sells this product to Hari. If Bina would have sold this product to Shyam at the purchase price of Hari, she would have obtained 17% profit. Then, the profit, in rupees, made by Shyam is",
+      "correct_tita": "2160",
+      "solution_md": "Bina's cost is 4860/0.81 = 6000. Hari's price is 1.17 × 6000 = 7020. Shyam bought at 4860 and sold at 7020: profit 2160."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 2,
+      "topic": "Mensuration",
+      "subtopic": "Incircle",
+      "qtype": "TITA",
+      "stem_md": "The coordinates of the three vertices of a triangle are: (1, 2), (7, 2), and (1, 10). Then the radius of the incircle of the triangle is",
+      "correct_tita": "2",
+      "solution_md": "The vertices (1, 2), (7, 2) and (1, 10) form a right triangle with legs 6 and 8 and hypotenuse 10, so inradius = (6 + 8 − 10)/2 = 2."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 3,
+      "topic": "P&C",
+      "subtopic": "Fruit stock",
+      "qtype": "TITA",
+      "stem_md": "A fruit seller has a stock of mangoes, bananas and apples with at least one fruit of each type. At the beginning of a day, the number of mangoes make up 40% of his stock. That day, he sells half of the mangoes, 96 bananas and 40% of the apples. At the end of the day, he ends up selling 50% of the fruits. The smallest possible total number of fruits in the stock at the beginning of the day is",
+      "correct_tita": "340",
+      "solution_md": "Let the stock be T with 0.4T mangoes. Fruits sold are half: 0.5T = 0.2T + 96 + 0.4A, so 0.3T = 96 + 0.4A. With integer counts, at least 96 bananas, the smallest T is 340."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 4,
+      "topic": "Logs-Surds-Indices",
+      "subtopic": "Change of base",
+      "qtype": "TITA",
+      "stem_md": "If $a$, $b$ and $c$ are positive real numbers such that $a > 10 \\ge b \\ge c$ and $\\frac{\\log_8(a + b)}{\\log_2 c} + \\frac{\\log_{27}(a - b)}{\\log_3 c} = \\frac{2}{3}$, then the greatest possible integer value of $a$ is",
+      "correct_tita": "14",
+      "solution_md": "log₈(a + b)/log₂ c = (1/3) log_c(a + b), and similarly for the other term. So log_c(a² − b²) = 2, i.e. a² = b² + c² ≤ 2b² ≤ 200. So a ≤ 14, and a = 14 works with b = 10, c = √96. 14."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 5,
+      "topic": "Functions-Graphs",
+      "subtopic": "Functional equation",
+      "qtype": "MCQ",
+      "stem_md": "A function $f$ maps the set of natural numbers to whole numbers, such that $f(xy) = f(x)f(y) + f(x) + f(y)$ for all $x$, $y$ and $f(p) = 1$ for every prime number $p$. Then, the value of $f(160000)$ is",
+      "options": [
+        "4095",
+        "8191",
+        "2047",
+        "1023"
+      ],
+      "correct_option": 0,
+      "solution_md": "g = f + 1 satisfies g(xy) = g(x)g(y) with g(p) = 2. 160000 = 2⁸ × 5⁴ has 12 prime factors, so g = 2¹² = 4096 and f = 4095. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 6,
+      "topic": "Linear-Quadratic Equations",
+      "subtopic": "Roots",
+      "qtype": "MCQ",
+      "stem_md": "The roots $\\alpha$, $\\beta$ of the equation $3x^2 + \\lambda x - 1 = 0$, satisfy $\\frac{1}{\\alpha^2} + \\frac{1}{\\beta^2} = 15$. The value of $(\\alpha^3 + \\beta^3)^2$, is",
+      "options": [
+        "16",
+        "4",
+        "1",
+        "9"
+      ],
+      "correct_option": 1,
+      "solution_md": "1/α² + 1/β² = (λ²/9 + 2/3)/(1/9) = λ² + 6 = 15, so λ² = 9. With s = α + β = −λ/3 (s² = 1) and p = −1/3, α³ + β³ = s³ − 3ps = s(s² + 1) = ±2, so the square is 4. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 7,
+      "topic": "Ratio-Proportion",
+      "subtopic": "Ages",
+      "qtype": "MCQ",
+      "stem_md": "When Rajesh's age was same as the present age of Garima, the ratio of their ages was 3 : 2. When Garima's age becomes the same as the present age of Rajesh, the ratio of the ages of Rajesh and Garima will become",
+      "options": [
+        "3 : 2",
+        "4 : 3",
+        "5 : 4",
+        "2 : 1 α,β 3x + 2 λx − 1 = 0 ​ + α2 1 ​ = β2 1 15 (α + 3 β ) 3 2"
+      ],
+      "correct_option": 2,
+      "solution_md": "When Rajesh was G (Garima's present age), Garima was 2G/3, so G/3 years have passed and Rajesh is now 4G/3. When Garima becomes 4G/3, another G/3 years pass and Rajesh is 5G/3: ratio 5 : 4. C."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 8,
+      "topic": "Geometry",
+      "subtopic": "Circles",
+      "qtype": "MCQ",
+      "stem_md": "Three circles of equal radii touch (but not cross) each other externally. Two other circles, X and Y, are drawn such that both touch (but not cross) each of the three previous circles. If the radius of X is more than that of Y, the ratio of the radii of X and Y is",
+      "options": [
+        "$7 + 4\\sqrt{3} : 1$",
+        "$4 + 2\\sqrt{3} : 1$",
+        "$4 + \\sqrt{3} : 1$",
+        "$2 + \\sqrt{3} : 1$"
+      ],
+      "correct_option": 0,
+      "solution_md": "Three equal circles of radius r have centres on an equilateral triangle of side 2r. The circles touching all three have radii r(2/√3 + 1) and r(2/√3 − 1). Ratio (2 + √3)/(2 − √3) = 7 + 4√3. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 9,
+      "topic": "Geometry",
+      "subtopic": "Trapezium",
+      "qtype": "MCQ",
+      "stem_md": "ABCD is a trapezium in which AB is parallel to CD. The sides AD and BC when extended, intersect at point E. If AB = 2 cm, CD = 1 cm, and perimeter of ABCD is 6 cm, then the perimeter, in cm, of is",
+      "options": [
+        "8",
+        "10",
+        "9",
+        "7"
+      ],
+      "correct_option": 0,
+      "solution_md": "Triangle EDC is similar to EAB with ratio 1 : 2, so EA = 2AD and EB = 2BC. AD + BC = 6 − 2 − 1 = 3, so the perimeter of AEB = 2 + 2 × 3 = 8. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 10,
+      "topic": "Averages",
+      "subtopic": "Bonus",
+      "qtype": "MCQ",
+      "stem_md": "A company has 40 employees whose names are listed in a certain order. In the year 2022, the average bonus of the first 30 employees was Rs. 40000, of the last 30 employees was Rs. 60000, and of the first 10 and last 10 employees together was Rs. 50000. Next year, the average bonus of the first 10 employees increased by 100%, of the last 10 employees increased by 200% and of the remaining employees was unchanged. Then, the average bonus, in rupees, of all the 40 employees together in the year 2023 was",
+      "options": [
+        "95000",
+        "90000",
+        "80000",
+        "85000 7 + 4 ​ : 3 1 4 + 2 ​ : 3 1 4 + ​ : 3 1 2 + ​ : 3 1 △AEB"
+      ],
+      "correct_option": 0,
+      "solution_md": "Let the first 10, middle 20 and last 10 employees have bonus totals a, m and c: a + m = 1.2M, m + c = 1.8M and a + c = 1.0M, so a = 0.2M, m = 1.0M and c = 0.8M. After increases of 100% and 200%: 0.4M + 1.0M + 2.4M = 3.8M, an average of 95000. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 11,
+      "topic": "Time-Work",
+      "subtopic": "Alternating work",
+      "qtype": "TITA",
+      "stem_md": "Amal and Vimal together can complete a task in 150 days, while Vimal and Sunil together can complete the same task in 100 days. Amal starts working on the task and works for 75 days, then Vimal takes over and works for 135 days. Finally, Sunil takes over and completes the remaining task in 45 days. If Amal had started the task alone and worked on all days, Vimal had worked on every second day, and Sunil had worked on every third day, then the number of days required to complete the task would have been",
+      "correct_tita": "139",
+      "solution_md": "The three give Amal 1/300, Vimal 1/300 and Sunil 1/150 per day. With Amal daily, Vimal every second day and Sunil every third day, 6 days give 6/300 + 3/300 + 4/300 = 13/300. The task needs 300/13 × 6 = 138.5, so 139 days."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 12,
+      "topic": "Inequalities-Modulus",
+      "subtopic": "Rational inequality",
+      "qtype": "MCQ",
+      "stem_md": "All the values of $x$ satisfying the inequality $\\frac{1}{x + 5} \\le \\frac{1}{2x - 3}$ are",
+      "options": [
+        "$x < -5$ or $\\frac{3}{2} < x \\le 8$",
+        "$-5 < x < \\frac{3}{2}$ or $x > \\frac{3}{2}$",
+        "$x < -5$ or $x > \\frac{3}{2}$",
+        "$-5 < x < \\frac{3}{2}$ or $\\frac{3}{2} < x \\le 8$"
+      ],
+      "correct_option": 0,
+      "solution_md": "Solving 1/(x + 5) ≤ 1/(2x − 3) gives x < −5 or 3/2 < x ≤ 8. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 13,
+      "topic": "SI-CI",
+      "subtopic": "Mixed interest",
+      "qtype": "MCQ",
+      "stem_md": "Anil invests Rs 22000 for 6 years in a scheme with 4% interest per annum, compounded half-yearly. Separately, Sunil invests a certain amount in the same scheme for 5 years, and then reinvests the entire amount he receives at the end of 5 years, for one year at 10% simple interest. If the amounts received by both at the end of 6 years are equal, then the initial investment, in rupees, made by Sunil is ​ ≤ x + 5 1 ​ 2x − 3 1 x < −5 ​ < 2 3 x ≤ 8 −5 < x < ​ 2 3 x > ​ 2 3 x < −5 x > ​ 2 3 −5 < x < ​ 2 3 ​ < 2 3 x ≤ 8",
+      "options": [
+        "20860",
+        "20640",
+        "20480",
+        "20808"
+      ],
+      "correct_option": 3,
+      "solution_md": "Anil gets 22000 × 1.02¹². Sunil gets P × 1.02¹⁰ × 1.1. So P = 22000 × 1.02²/1.1 = 20808. D."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 14,
+      "topic": "Time-Speed-Distance",
+      "subtopic": "Bus",
+      "qtype": "MCQ",
+      "stem_md": "A bus starts at 9 am and follows a fixed route every day. One day, it traveled at a constant speed of 60 km per hour and reached its destination 3.5 hours later than its scheduled arrival time. Next day, it traveled two-thirds of its route in one-third of its total scheduled travel time, and the remaining part of the route at 40 km per hour to reach just on time. The scheduled arrival time of the bus is",
+      "options": [
+        "7 : 30 pm",
+        "7 : 00 pm",
+        "9 : 00 pm",
+        "10 : 30 pm"
+      ],
+      "correct_option": 0,
+      "solution_md": "Let the scheduled time be S hours and the distance D. Day 1: D = 60(S + 3.5). Day 2: two-thirds of D in S/3 hours means a speed of 2D/S, and the last third at 40 km/h takes D/120 = 2S/3, so D = 80S. Then S = 10.5 hours and the scheduled arrival is 7:30 pm. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 15,
+      "topic": "Number System",
+      "subtopic": "Perfect powers",
+      "qtype": "MCQ",
+      "stem_md": "If $m$ and $n$ are natural numbers such that $n > 1$, and $m^n = 2^{25} \\times 3^{40}$, then $m - n$ equals",
+      "options": [
+        "209932",
+        "209937",
+        "209942",
+        "209947 m n n > 1 m = n 2 × 25 340 m − n\f26/50"
+      ],
+      "correct_option": 3,
+      "solution_md": "gcd(25, 40) = 5, so the largest valid n is 5 and m = 2⁵ × 3⁸ = 209952. m − n = 209947. D."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 16,
+      "topic": "Number System",
+      "subtopic": "Remainders",
+      "qtype": "MCQ",
+      "stem_md": "When $3^{333}$ is divided by 11, the remainder is",
+      "options": [
+        "5",
+        "10",
+        "1",
+        "6"
+      ],
+      "correct_option": 0,
+      "solution_md": "3⁵ = 243 ≡ 1 (mod 11). 333 mod 5 = 3, so 3³³³ ≡ 27 ≡ 5. A."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 17,
+      "topic": "Linear-Quadratic Equations",
+      "subtopic": "Sum of squares",
+      "qtype": "TITA",
+      "stem_md": "If $x$ and $y$ are real numbers such that $4x^2 + 4y^2 - 4xy - 6y + 3 = 0$, then the value of $(4x + 5y)$ is",
+      "correct_tita": "7",
+      "solution_md": "The equation is (2x − y)² + 3(y − 1)² = 0, so y = 1 and x = 1/2. 4x + 5y = 7."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 18,
+      "topic": "Logs-Surds-Indices",
+      "subtopic": "Surd equation",
+      "qtype": "TITA",
+      "stem_md": "If $(x + 6\\sqrt{2})^{\\frac{1}{2}} - (x - 6\\sqrt{2})^{\\frac{1}{2}} = 2\\sqrt{2}$, then $x$ equals",
+      "correct_tita": "11",
+      "solution_md": "Squaring: 2x − 2√(x² − 72) = 8, so x − 4 = √(x² − 72), giving x = 11. 11."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 19,
+      "topic": "P&C",
+      "subtopic": "Paths",
+      "qtype": "TITA",
+      "stem_md": "P, Q, R and S are four towns. One can travel between P and Q along 3 direct paths, between Q and S along 4 direct paths, and between P and R along 4 direct paths. There is no direct path between P and S, while there are few direct paths between Q and R, and between R and S. One can travel from P to S either via Q, or via R, or via Q followed by R, respectively, in exactly 62 possible ways. One can also travel from Q to R either directly, or via P, or via S, in exactly 27 possible ways. Then, the number of direct paths between Q and R is 3333 4x + 2 4y − 2 4xy − 6y + 3 = 0 (4x + 5y) (x + 6 ​ ) − 2 ​ 2 1 (x − 6 ​ ) = 2 ​ 2 1 2 ​ 2",
+      "correct_tita": "7",
+      "solution_md": "P–Q 3 paths, Q–S 4, P–R 4, and let Q–R have a paths and R–S b paths. P to S: 3 × 4 + 4b + 3ab = 62. Q to R: a + 3 × 4 + 4b... a + 4b = 15. Solving gives b = 2 and a = 7. 7."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 20,
+      "topic": "Inequalities-Modulus",
+      "subtopic": "Modulus equations",
+      "qtype": "MCQ",
+      "stem_md": "If $x$ and $y$ satisfy the equations $|x| + x + y = 15$ and $x + |y| - y = 20$, then $(x - y)$ equals",
+      "options": [
+        "20",
+        "15",
+        "5",
+        "10"
+      ],
+      "correct_option": 1,
+      "solution_md": "For x ≥ 0 and y < 0: 2x + y = 15 and x − 2y = 20, giving x = 10 and y = −5. x − y = 15. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 21,
+      "topic": "Mixtures-Alligation",
+      "subtopic": "Acid and water",
+      "qtype": "MCQ",
+      "stem_md": "A vessel contained a certain amount of a solution of acid and water. When 2 litres of water was added to it, the new solution had 50% acid concentration. When 15 litres of acid was further added to this new solution, the final solution had 80% acid concentration. The ratio of water and acid in the original solution was",
+      "options": [
+        "5 : 3",
+        "3 : 5",
+        "5 : 4",
+        "4 : 5"
+      ],
+      "correct_option": 1,
+      "solution_md": "Acid a and water w: a = w + 2 (50% after adding 2 L of water), and (a + 15)/(a + w + 17) = 0.8, giving a = 5, w = 3. Water : acid = 3 : 5. B."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 22,
+      "topic": "Progressions",
+      "subtopic": "Infinite series",
+      "qtype": "MCQ",
+      "stem_md": "The sum of the infinite series $\\frac{1}{5}\\left(\\frac{1}{5} - \\frac{1}{7}\\right) + \\left(\\frac{1}{5}\\right)^2\\left(\\left(\\frac{1}{5}\\right)^2 - \\left(\\frac{1}{7}\\right)^2\\right) + \\left(\\frac{1}{5}\\right)^3\\left(\\left(\\frac{1}{5}\\right)^3 - \\left(\\frac{1}{7}\\right)^3\\right) + \\ldots\\ldots$ is equal to",
+      "options": [
+        "$\\frac{7}{816}$",
+        "$\\frac{5}{408}$",
+        "$\\frac{7}{408}$",
+        "$\\frac{5}{816}$"
+      ],
+      "correct_option": 1,
+      "solution_md": "The sum of (1/25)ⁿ − (1/35)ⁿ over n ≥ 1 is 1/24 − 1/34 = 10/816 = 5/408. B."
+    }
+  ]
+}

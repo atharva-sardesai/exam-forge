@@ -1,0 +1,1605 @@
+{
+  "version": 1,
+  "paper": {
+    "title": "PYQ 2017-S1",
+    "source": "PYQ",
+    "year": 2017,
+    "slot": 1,
+    "section_time_seconds": 3600
+  },
+  "stimuli": [
+    {
+      "ref": "rc-1",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Maps and the direction of north",
+      "body_md": "Understanding where you are in the world is a basic survival skill, which is why we, like most species come hard-wired with specialised brain areas to create cognitive maps of our surroundings. Where humans are unique, though, with the possible exception of honeybees, is that we try to communicate this understanding of the world with others. We have a long history of doing this by drawing maps — the earliest versions yet discovered were scrawled on cave walls 14,000 years ago. Human cultures have been drawing them on stone tablets, papyrus, paper and now computer screens ever since.\n\nGiven such a long history of human map-making, it is perhaps surprising that it is only within the last few hundred years that north has been consistently considered to be at the top. In fact, for much of human history, north almost never appeared at the top, according to Jerry Brotton, a map historian... \"North was rarely put at the top for the simple fact that north is where darkness comes from,\" he says. \"West is also very unlikely to be put at the top because west is where the sun disappears.\"\n\nConfusingly, early Chinese maps seem to buck this trend. But, Brotton, says, even though they did have compasses at the time, that isn't the reason that they placed north at the top. Early Chinese compasses were actually oriented to point south, which was considered to be more desirable than deepest darkest north. But in Chinese maps, the Emperor, who lived in the north of the country was always put at the top of the map, with everyone else, his loyal subjects, looking up towards him. \"In Chinese culture the Emperor looks south because it's where the winds come from, it's a good direction. North is not very good but you are in a position of subjection to the emperor, so you look up to him,\" says Brotton.\n\nGiven that each culture has a very different idea of who, or what, they should look up to it's perhaps not surprising that there is very little consistency in which way early maps pointed. In ancient Egyptian times the top of the world was east, the position of sunrise. Early Islamic maps favoured south at the top because most of the early Muslim cultures were north of Mecca, so they imagined looking up (south) towards it. Christian maps from the same era (called Mappa Mundi) put east at the top, towards the Garden of Eden and with Jerusalem in the centre.\n\nSo when did everyone get together and decide that north was the top? It's tempting to put it down to European explorers like Christopher Columbus and Ferdinand Megellan, who were navigating by the North Star. But Brotton argues that these early explorers didn't think of the world like that at all. \"When Columbus describes the world it is in accordance with east being at the top, he says. \"Columbus says he is going towards paradise, so his mentality is from a medieval mappa mundi.\" We've got to remember, adds Brotton, that at the time, \"no one knows what they are doing and where they are going.\""
+    },
+    {
+      "ref": "rc-2",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "The printing press and the iPhone",
+      "body_md": "I used a smartphone GPS to find my way through the cobblestoned maze of Geneva's Old Town, in search of a handmade machine that changed the world more than any other invention. Near a 13th-century cathedral in this Swiss city on the shores of a lovely lake, I found what I was looking for: a Gutenberg printing press. \"This was the Internet of its day — at least as influential as the iPhone,\" said Gabriel de Montmollin, the director of the Museum of the Reformation, toying with the replica of Johann Gutenberg's great invention.\n\nBefore the invention of the printing press, it used to take four monks up to a year to produce a single book. With the advance in movable type in 15th-century Europe, one press could crank out 3,000 pages a day. Before long, average people could travel to places that used to be unknown to them — with maps! Medical information passed more freely and quickly, diminishing the sway of quacks. The printing press offered the prospect that tyrants would never be able to kill a book or suppress an idea. Gutenberg's brainchild broke the monopoly that clerics had on scripture. And later, stirred by pamphlets from a version of that same press, the American colonies rose up against a king and gave birth to a nation.\n\nSo, a question in the summer of this 10th anniversary of the iPhone: has the device that is perhaps the most revolutionary of all time given us a single magnificent idea? Nearly every advancement of the written word through new technology has also advanced humankind. Sure, you can say the iPhone changed everything. By putting the world's recorded knowledge in the palm of a hand, it revolutionized work, dining, travel and socializing. It made us more narcissistic — here's more of me doing cool stuff! — and it unleashed an army of awful trolls. We no longer have the patience to sit through a baseball game without that reach to the pocket. And one more casualty of Apple selling more than a billion phones in a decade's time: daydreaming has become a lost art.\n\nFor all of that, I'm still waiting to see if the iPhone can do what the printing press did for religion and democracy...the Geneva museum makes a strong case that the printing press opened more minds than anything else...it's hard to imagine the French or American revolutions without those enlightened voices in print...\n\nNot long after Steve Jobs introduced his iPhone, he said the bound book was probably headed for history's attic. Not so fast. After a period of rapid growth in e-books, something closer to the medium for Chaucer's volumes has made a great comeback The hope of the iPhone, and the Internet in general, was that it would free people in closed societies. But the failure of the Arab Spring, and the continued suppression of ideas in North Korea, China and Iran, has not borne that out. The iPhone is still young. It has certainly been \"one of the most important, world-changing and successful products in history,\" as Apple C.E.O. Tim Cook said. But I'm not sure if the world changed for the better with the iPhone — as it did with the printing press — or merely changed."
+    },
+    {
+      "ref": "rc-3",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "The decline of the shopping mall",
+      "body_md": "This year alone, more than 8,600 stores could close, according to industry estimates, many of them the brand-name anchor outlets that real estate developers once stumbled over themselves to court. Already there have been 5,300 retail closings this year... Sears Holdings — which owns Kmart — said in March that there's \"substantial doubt\" it can stay in business altogether, and will close 300 stores this year. So far this year, nine national retail chains have filed for bankruptcy.\n\nLocal jobs are a major casualty of what analysts are calling, with only a hint of hyperbole, the retail apocalypse. Since 2002, department stores have lost 448,000 jobs, a 25% decline, while the number of store closures this year is on pace to surpass the worst depths of the Great Recession. The growth of online retailers, meanwhile, has failed to offset those losses, with the e-commerce sector adding just 178,000 jobs over the past 15 years. Some of those jobs can be found in the massive distribution centers Amazon has opened across the country, often not too far from malls the company helped shutter.\n\nBut those are workplaces, not gathering places. The mall is both. And in the 61 years since the first enclosed one opened in suburban Minneapolis, the shopping mall has been where a huge swath of middle-class America went for far more than shopping. It was the home of first jobs and blind dates, the place for family photos and ear piercings, where goths and grandmothers could somehow walk through the same doors and find something they all liked. Sure, the food was lousy for you and the oceans of parking lots encouraged car-heavy development, something now scorned by contemporary planners. But for better or worse, the mall has been America's public square for the last 60 years.\n\nSo what happens when it disappears?\n\nThink of your mall. Or think of the one you went to as a kid. Think of the perfume clouds in the department stores. The fountains splashing below the skylights. The cinnamon wafting from the food court. As far back as ancient Greece, societies have congregated around a central marketplace. In medieval Europe, they were outside cathedrals. For half of the 20th century and almost 20 years into the new one, much of America has found their agora on the terrazzo between Orange Julius and Sbarro, Waldenbooks and the Gap, Sunglass Hut and Hot Topic.\n\nThat mall was an ecosystem unto itself, a combination of community and commercialism peddling everything you needed and everything you didn't: Magic Eye posters, wind catchers, Air Jordans....\n\nA growing number of Americans, however, don't see the need to go to any Macy's at all. Our digital lives are frictionless and ruthlessly efficient, with retail and romance available at a click. Malls were designed for leisure, abundance, ambling. You parked and planned to spend some time. Today, much of that time has been given over to busier lives and second jobs and apps that let you swipe right instead of haunt the food court. Malls, says Harvard business professor Leonard Schlesinger, \"were built for patterns of social interaction that increasingly don't exist.\""
+    },
+    {
+      "ref": "rc-4",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Speciation: Mayr versus Ehrlich and Raven",
+      "body_md": "Scientists have long recognised the incredible diversity within a species. But they thought it reflected evolutionary changes that unfolded imperceptibly, over millions of years. That divergence between populations within a species was enforced, according to Ernst Mayr, the great evolutionary biologist of the 1940s, when a population was separated from the rest of the species by a mountain range or a desert, preventing breeding across the divide over geologic scales of time. Without the separation, gene flow was relentless. But as the separation persisted, the isolated population grew apart and speciation occurred.\n\nIn the mid-1960s, the biologist Paul Ehrlich — author of The Population Bomb (1968) — and his Stanford University colleague Peter Raven challenged Mayr's ideas about speciation. They had studied checkerspot butterflies living in the Jasper Ridge Biological Preserve in California, and it soon became clear that they were not examining a single population. Through years of capturing, marking and then recapturing the butterflies, they were able to prove that within the population, spread over just 50 acres of suitable checkerspot habitat, there were three groups that rarely interacted despite their very close proximity.\n\nAmong other ideas, Ehrlich and Raven argued in a now classic paper from 1969 that gene flow was not as predictable and ubiquitous as Mayr and his cohort maintained, and thus evolutionary divergence between neighbouring groups in a population was probably common. They also asserted that isolation and gene flow were less important to evolutionary divergence than natural selection (when factors such as mate choice, weather, disease or predation cause better-adapted individuals to survive and pass on their successful genetic traits). For example, Ehrlich and Raven suggested that, without the force of natural selection, an isolated population would remain unchanged and that, in other scenarios, natural selection could be strong enough to overpower gene flow..."
+    },
+    {
+      "ref": "rc-5",
+      "section": "VARC",
+      "kind": "RC_PASSAGE",
+      "title": "Do mega events benefit host cities?",
+      "body_md": "Do sports mega events like the summer Olympic Games benefit the host city economically? It depends, but the prospects are less than rosy. The trick is converting...several billion dollars in operating costs during the 17-day fiesta of the Games into a basis for long-term economic returns. These days, the summer Olympic Games themselves generate total revenue of $4 billion to $5 billion, but the lion's share of this goes to the International Olympics Committee, the National Olympics Committees and the International Sports Federations. Any economic benefit would have to flow from the value of the Games as an advertisement for the city, the new transportation and communications infrastructure that was created for the Games, or the ongoing use of the new facilities.\n\nEvidence suggests that the advertising effect is far from certain. The infrastructure benefit depends on the initial condition of the city and the effectiveness of the planning. The facilities benefit is dubious at best for buildings such as velodromes or natatoriums and problematic for 100,000-seat Olympic stadiums. The latter require a conversion plan for future use, the former are usually doomed to near vacancy. Hosting the summer Games generally requires 30-plus sports venues and dozens of training centers. Today, the Bird's Nest in Beijing sits virtually empty, while the Olympic Stadium in Sydney costs some $30 million a year to operate.\n\nPart of the problem is that Olympics planning takes place in a frenzied and time-pressured atmosphere of intense competition with the other prospective host cities — not optimal conditions for contemplating the future shape of an urban landscape. Another part of the problem is that urban land is generally scarce and growing scarcer. The new facilities often stand for decades or longer. Even if they have future use, are they the best use of precious urban real estate?\n\nFurther, cities must consider the human cost. Residential areas often are razed and citizens relocated (without adequate preparation or compensation). Life is made more hectic and congested. There are, after all, other productive uses that can be made of vanishing fiscal resources."
+    },
+    {
+      "ref": "dilr-1",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Healthy Bites orders",
+      "body_md": "Healthy Bites is a fastfood joint serving three items, burgers, fries and ice cream. It has two employees Anish and Bani who prepare the items ordered by the clients. Preparation time is 10 minutes for a burger and 2 minutes for an order of Ice cream. An employee can prepare only one of these items at a time. The fries are prepared in an automatic fryer which can prepare up to 3 portions of fries at a time, and takes 5 minutes irrespective of the number of portions. The fryer does not need an employee to constantly attend to it, and we can ignore the time taken by an employee to start and stop the fryer; thus, an employee can be engaged in preparing other items while the frying is on. However fries cannot be prepared in anticipation of future orders.\n\nHealthy Bites wishes to serve the orders as early as possible. The individual items in any order are served as and when ready; however, the order is considered to be completely served only when all the items of that order are served.\n\nThe table below gives the orders of three clients and the times at which they placed their orders:\n\n| Client no. | Time | Order |\n|---|---|---|\n| 1 | 10:00 | 1 burger, 3 portions of fries, 1 order of ice cream |\n| 2 | 10:05 | 2 portions of fries. 1 order of ice cream |\n| 3 | 10:07 | 1 burger. 1 portion of fries |"
+    },
+    {
+      "ref": "dilr-2",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Early learning of rural kids",
+      "body_md": "A study to look at the early learning of rural kids was carried out in a number of villages spanning three states, chosen from the North East (NE), the West (W) and the South (S). 50 four-year old kids each were sampled from each of the 150 villages from NE, 250 villages from W and 200 villages from S. It was found that of the 30000 surveyed kids 55% studied in primary schools run by government (G), 37% in private schools (P) while the remaining 8% did not go to school (O).\n\nThe kids surveyed were further divided into two groups based on whether their mothers dropped out of school before completing primary education or not. The table below gives the number of kids in different types of schools for mothers who dropped out of school before completing primary education:\n\n|  | G | P | O | Total |\n|---|---|---|---|---|\n| NE | 4200 | 500 | 300 | 5000 |\n| W | 4200 | 1900 | 1200 | 7300 |\n| S | 5100 | 300 | 300 | 5700 |\n| TOTAL | 13500 | 2700 | 1800 | 18000 |\n\nIt is also known that:\n\n1. In S, 60% of the surveyed kids were in G. Moreover, In S, all surveyed kids whose mothers had completed primary education were in school.\n\n2. In NE, among the O kids, 50% had mothers who had dropped out before completing primary education.\n\n3. The number of kids in G in NE was the same as the number of kids in G in W."
+    },
+    {
+      "ref": "dilr-3",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "AIE and BIE entrance tests",
+      "body_md": "Applicants for the doctoral programmes of Ambi Institute of Engineering (AIE) and Bambi Institute of Engineering (BIE) have to appear for a Common Entrance Test (CET). The test has three sections: Physics (P), Chemistry (C), and Maths (M). Among those appearing for CET, those at or above the 80th percentile in at least two sections, and at or above the 90th percentile overall, are selected for Advanced Entrance Test (AET) conducted by AIE. AET is used by AIE for final selection.\n\nFor the 200 candidates who are at or above the 90th percentile overall based on CET, the following are known about their performance in CET:\n\n1. No one is below the 80th percentile in all 3 sections.\n\n2. 150 are at or above the 80th percentile in exactly two sections.\n\n3. The number of candidates at or above the 80th percentile only in P is the same as the number of candidates at or above the 80th percentile only in C. The same is the number of candidates at or above the 80th percentile only in M.\n\n4. Number of candidates below 80th percentile in P: Number of candidates below 80th percentile in C: Number of candidates below 80th percentile in M = 4:2:1.\n\nBIE uses a different process for selection. If any candidate is appearing in the AET by AIE, BIE considers their AET score for final selection provided the candidate is at or above the 80th percentile in P. Any other candidate at or above the 80th percentile in P in CET, but who is not eligible for the AET, is required to appear in a separate test to be conducted by BIE for being considered for final selection. Altogether, there are 400 candidates this year who are at or above the 80th percentile in P."
+    },
+    {
+      "ref": "dilr-4",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Simple Happiness Index",
+      "body_md": "Simple Happiness index (SHI) of a country is computed on the basis of three parameters: social support (S), freedom to life choices (F) and corruption perception (C). Each of these three parameters is measured on a scale of 0 to 8 (integers only). A country is then categorised based on the total score obtained by summing the scores of all the three parameters, as shown in the following table:\n\n| Total Score | 0-4 | 5-8 | 9-13 | 14-19 | 20-24 |\n|---|---|---|---|---|---|\n| Category | Very Unhappy | Unhappy | Neutral | Happy | Very Happy |\n\nFollowing diagram depicts the frequency distribution of the scores in S, F and C of 10 countries - Amda, Benga, Calla, Delma, Eppa, Varsa, Wanna, Xanda, Yanga and Zooma:\n\n[FIGURE NEEDED: grouped bar chart of the frequency distribution (number of countries, 0 to 5) of scores 1 to 7 on S, F and C]\n\nValues printed on the bars (number of countries at each score):\n\n| Score | 1 | 2 | 3 | 4 | 5 | 6 | 7 |\n|---|---|---|---|---|---|---|---|\n| S (countries) | 0 | 0 | 3 | 3 | 2 | 1 | 1 |\n| F (countries) | 2 | 1 | 2 | 1 | 3 | 0 | 1 |\n| C (countries) | 1 | 3 | 4 | 1 | 0 | 1 | 0 |\n\nFurther, the following are known.\n\n1. Amda and Calla jointly have the lowest total score, 7, with identical scores in all the three parameters.\n\n2. Zooma has a total score of 17.\n\n3. All the 3 countries, which are categorised as happy, have the highest score in exactly one parameter."
+    },
+    {
+      "ref": "dilr-5",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Teams and credit points",
+      "body_md": "There are 21 employees working in a division, out of whom 10 are special-skilled employees (SE) and the remaining are regular-skilled employees (RE). During the next five months, the division has to complete five projects every month. Out of the 25 projects, 5 projects are \"challenging\", while the remaining ones are \"standard\". Each of the challenging projects has to be completed in different months. Every month, five teams — T1, T2, T3, T4 and T5, work on one project each. T1, T2, T3, T4 and T5 are allotted the challenging project in the first, second, third, fourth and fifth month, respectively. The team assigned the challenging project has one more employee than the rest.\n\nIn the first month, T1 has one more SE than T2, T2 has one more SE than T3, T3 has one more SE than T4, and T4 has one more SE than T5. Between two successive months, the composition of the teams changes as follows:\n\na. The team allotted the challenging project, gets two SE from the team which was allotted the challenging project in the previous month. In exchange, one RE is shifted from the former team to the latter team.\n\nb. After the above exchange, if T1 has any SE and T5 has any RE, then one SE is shifted from T1 to T5, and one RE is shifted from T5 to T1. Also, if T2 has any SE and T4 has any RE, then one SE is shifted from T2 to T4, and one RE is shifted from T4 to T2.\n\nEach standard project has a total of 100 credit points, while each challenging project has 200 credit points. The credit points are equally shared between the employees included in that team."
+    },
+    {
+      "ref": "dilr-6",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Platforms and reach",
+      "body_md": "In a square layout of size 5m × 5m 25 equal-sized square platforms of different heights are built. The heights (in metre) of individual platforms are as shown below:\n\n|  |  |  |  |  |\n|---|---|---|---|---|\n| 6 | 1 | 2 | 4 | 3 |\n| 9 | 5 | 3 | 2 | 8 |\n| 7 | 8 | 4 | 6 | 5 |\n| 3 | 9 | 5 | 1 | 2 |\n| 1 | 7 | 6 | 3 | 9 |\n\nIndividuals (all of same height) are seated on these platforms. We say an individual A can reach individual B, if all the three following conditions are met;\n\n(i) A and B are in the same row or column\n\n(ii) A is at a lower height than B\n\n(iii) If there is/are any individual(s) between A and B, such individual(s) must be at a height lower than that of A.\n\nThus in the table given above, consider the Individual seated at height 8 on 3rd row and 2nd column. He can be reached by four individuals. He can be reached by the individual on his left at height 7, by the two individuals on his right at heights of 4 and 6 and by the individual above at height 5.\n\nRows in the layout are numbered from top to bottom and columns are numbered from left to right."
+    },
+    {
+      "ref": "dilr-7",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Airline network",
+      "body_md": "A new airlines company is planning to start operations in a country. The company has identified ten different cities which they plan to connect through their network to start with. The flight duration between any pair of cities will be less than one hour. To start operations, the company has to decide on a daily schedule.\n\nThe underlying principle that they are working on is the following:\n\nAny person staying in any of these 10 cities should be able to make a trip to any other city in the morning and should be able to return by the evening of the same day."
+    },
+    {
+      "ref": "dilr-8",
+      "section": "DILR",
+      "kind": "DILR_SET",
+      "title": "Cars from Akala to Bakala",
+      "body_md": "Four cars need to travel from Akala (A) to Bakala (B). Two routes are available, one via Mamur (M) and the other via Nanur (N). The roads from A to M, and from N to B, are both short and narrow. In each case, one car takes 6 minutes to cover the distance, and each additional car increases the travel time per car by 3 minutes because of congestion. (For example, if only two cars drive from A to M, each car takes 9 minutes.) On the road from A to N, one car takes 20 minutes, and each additional car increases the travel time per car by 1 minute. On the road from M to B, one car takes 20 minutes, and each additional car increases the travel time per car by 0.9 minute.\n\nThe police department orders each car to take a particular route in such a manner that it is not possible for any car to reduce its travel time by not following the order, while the other cars are following the order."
+    }
+  ],
+  "questions": [
+    {
+      "section": "VARC",
+      "order_in_section": 1,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Primary purpose",
+      "qtype": "MCQ",
+      "stem_md": "Which one of the following best describes what the passage is trying to do?",
+      "options": [
+        "It questions an explanation about how maps are designed.",
+        "It corrects the misconception about the way maps are designed.",
+        "It critiques a methodology used to create maps.",
+        "It explores some myths about maps."
+      ],
+      "correct_option": 1,
+      "solution_md": "The passage lists reasons people assume for north-up maps (compass, explorers) and shows from history that north was rarely on top, so it corrects a misconception about map design.\n\nTrap: D (\"myths\") sounds close, but the passage debunks one specific belief about orientation, not myths about maps in general."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 2,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "Early maps did NOT put north at the top for all the following reasons EXCEPT",
+      "options": [
+        "North was the source of darkness.",
+        "South was favoured by some emperors.",
+        "East and south were more important for religious reasons for some civilisations.",
+        "East was considered by some civilisations to be a more positive direction."
+      ],
+      "correct_option": 1,
+      "solution_md": "Darkness (A), religious east/south (C) and east as a positive direction (D) are all given as reasons north was kept off the top. South being favoured by emperors only explains why Chinese emperors faced south, not why north was avoided, so B is the exception.\n\nTrap: C reads like the odd one, but the Islamic (south) and Christian (east) maps are cited as religious choices."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 3,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Detail",
+      "qtype": "MCQ",
+      "stem_md": "According to the passage, early Chinese maps placed north at the top because",
+      "options": [
+        "the Chinese invented the compass and were aware of magnetic north.",
+        "they wanted to show respect to the emperor.",
+        "the Chinese emperor appreciated the winds from the south.",
+        "north was considered the most desirable direction."
+      ],
+      "correct_option": 1,
+      "solution_md": "Chinese maps put the northern-dwelling Emperor at the top with his subjects looking up to him, which is a mark of respect.\n\nTrap: C is true (he liked the south wind) but that is why the Emperor looks south, not why north is on top."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 4,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "It can be inferred from the passage that European explorers like Columbus and Megellan",
+      "options": [
+        "set the precedent for north-up maps",
+        "navigated by the compass",
+        "used an eastward orientation for religious reasons",
+        "navigated with the help of early maps"
+      ],
+      "correct_option": 2,
+      "solution_md": "Columbus described the world with east at the top, following the medieval mappa mundi, which was orientated towards paradise, so religion shaped his orientation.\n\nTrap: A is the common belief the author rejects."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 5,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "Which one of the following about the northern orientation of modern maps is asserted in the passage?",
+      "options": [
+        "The biggest contributory factor was the understanding of magnetic north.",
+        "The biggest contributory factor was the role of European explorers.",
+        "The biggest contributory factor was the influence of Christian maps.",
+        "The biggest contributory factor is not stated in the passage."
+      ],
+      "correct_option": 3,
+      "solution_md": "The author rules out the compass, the explorers and Christian maps as the cause of north-up maps but never names the real cause, so the biggest factor is not stated.\n\nTrap: B: the explorers are the tempting culprit but the author denies it."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 6,
+      "stimulus_ref": "rc-1",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "The role of natural phenomena in influencing map-making conventions is seen most clearly in",
+      "options": [
+        "early Egyptian maps",
+        "early Islamic maps",
+        "early Chinese maps",
+        "early Christian maps"
+      ],
+      "correct_option": 0,
+      "solution_md": "Early Egyptian maps put east at the top because it is where the sun rises, which is a natural phenomenon. The Islamic and Christian conventions were religious and the Chinese one was about the Emperor.\n\nTrap: D: Christian east-up is religious (the Garden of Eden), not natural."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 7,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Detail",
+      "qtype": "MCQ",
+      "stem_md": "The printing press has been likened to the Internet for which one of the following reasons?",
+      "options": [
+        "It enabled rapid access to new information and the sharing of new ideas.",
+        "It represented new and revolutionary technology compared to the past.",
+        "It encouraged reading among people by giving them access to thousands of books.",
+        "It gave people access to pamphlets and literature in several languages."
+      ],
+      "correct_option": 0,
+      "solution_md": "The author calls the press \"the Internet of its day\" and goes on to show that it let information and ideas spread quickly and freely.\n\nTrap: B is true of any new technology and gives no reason for this particular comparison."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 8,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "According to the passage, the invention of the printing press did all of the following EXCEPT",
+      "options": [
+        "promoted the spread of enlightened political views across countries.",
+        "gave people direct access to authentic medical information and religious texts.",
+        "shortened the time taken to produce books and pamphlets.",
+        "enabled people to perform various tasks simultaneously."
+      ],
+      "correct_option": 3,
+      "solution_md": "Faster book production (C), freer medical information and scripture (B) and spread of enlightened ideas (A) are all stated. Nothing says the press let people do several tasks at once; that is the phone's effect.\n\nTrap: B sounds like an overstatement but is supported by the passage."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 9,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Detail",
+      "qtype": "MCQ",
+      "stem_md": "Steve Jobs predicted which one of the following with the introduction of the iPhone?",
+      "options": [
+        "People would switch from reading on the Internet to reading on their iPhones.",
+        "People would lose interest in historical and traditional classics.",
+        "Reading printed books would become a thing of the past.",
+        "The production of e-books would eventually fall."
+      ],
+      "correct_option": 2,
+      "solution_md": "Jobs said \"the bound book was probably headed for history's attic\", meaning printed books would become a thing of the past.\n\nTrap: D: e-books actually grew rapidly and then printed books made a comeback, so it is not what Jobs predicted."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 10,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "\"I'm still waiting to see if the iPhone can do what the printing press did for religion and democracy.\" The author uses which one of the following to indicate his uncertainty?",
+      "options": [
+        "The rise of religious groups in many parts of the world.",
+        "The expansion in trolling and narcissism among users of the Internet.",
+        "The continued suppression of free speech in closed societies.",
+        "The decline in reading habits among those who use the device."
+      ],
+      "correct_option": 2,
+      "solution_md": "The author doubts the iPhone can match the press for democracy because of the Arab Spring's failure and continued suppression in North Korea, China and Iran.\n\nTrap: B names real drawbacks (trolls, narcissism) but they do not bear on its effect on religion or democracy."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 11,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "The author attributes the French and American revolutions to the invention of the printing press because",
+      "options": [
+        "maps enabled large numbers of Europeans to travel and settle in the American continent.",
+        "the rapid spread of information exposed people to new ideas on freedom and democracy.",
+        "it encouraged religious freedom among the people by destroying the monopoly of religious leaders on the scriptures.",
+        "it made available revolutionary strategies and opinions to the people."
+      ],
+      "correct_option": 1,
+      "solution_md": "The press spread enlightened voices and ideas on freedom and democracy, which made the revolutions possible.\n\nTrap: D: the passage never mentions \"revolutionary strategies\"."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 12,
+      "stimulus_ref": "rc-2",
+      "topic": "RC",
+      "subtopic": "Main idea",
+      "qtype": "MCQ",
+      "stem_md": "The main conclusion of the passage is that the new technology has",
+      "options": [
+        "some advantages, but these are outweighed by its disadvantages.",
+        "so far not proved as successful as the printing press in opening people's minds.",
+        "been disappointing because it has changed society too rapidly.",
+        "been more wasteful than the printing press because people spend more time daydreaming or surfing."
+      ],
+      "correct_option": 1,
+      "solution_md": "The closing line says the author is unsure whether the iPhone has changed the world for the better, as the press did, or merely changed it. So far it has not matched the press.\n\nTrap: A: the author never weighs the advantages against the disadvantages and concludes the latter win."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 13,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Main idea",
+      "qtype": "MCQ",
+      "stem_md": "The central idea of this passage is that:",
+      "options": [
+        "the closure of malls has affected the economic and social life of middle-class America.",
+        "Is the advantages of malls outweigh their disadvantages.",
+        "malls used to perform a social function that has been lost.",
+        "malls are closing down because people have found alternate ways to shop."
+      ],
+      "correct_option": 2,
+      "solution_md": "The whole passage mourns the mall as America's public square, a social function that is being lost.\n\nTrap: D gives the cause of the closures, which is only background. A reverses the cause and effect."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 14,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Purpose of a phrase",
+      "qtype": "MCQ",
+      "stem_md": "Why does the author say in paragraph 2, 'the massive distribution centers Amazon has opened across the country, often not too far from malls the company helped shutter'?",
+      "options": [
+        "To highlight the irony of the situation.",
+        "To indicate that malls and distribution centres are located in the same area.",
+        "To show that Amazon is helping certain brands go online.",
+        "To indicate that the shopping habits of the American middle class have changed."
+      ],
+      "correct_option": 0,
+      "solution_md": "Amazon's centres are rising near the very malls it helped close, which is an irony.\n\nTrap: B: it states the geography but misses the author's point."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 15,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Phrase meaning",
+      "qtype": "MCQ",
+      "stem_md": "In the first paragraph, the phrase \"real estate developers once stumbled over themselves to court...\" suggests that they",
+      "options": [
+        "took brand-name anchor outlets to court.",
+        "no longer pursue brand-name anchor outlets.",
+        "collaborated with one another to get brand-name anchor outlets.",
+        "were eager to get brand-name anchor outlets to set up shop in their mall."
+      ],
+      "correct_option": 1,
+      "solution_md": "\"Once stumbled over themselves to court\" places the eagerness in the past; with anchors now closing, developers no longer chase them, so the key is B.\n\nTrap: D gives only the past eagerness, not what the phrase implies about the present."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 16,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Detail",
+      "qtype": "MCQ",
+      "stem_md": "The author calls the mall an ecosystem unto itself because",
+      "options": [
+        "people of all ages and from all walks of life went there.",
+        "people could shop as well as eat in one place.",
+        "it was a commercial space as well as a gathering place.",
+        "it sold things that were needed as well as those that were not."
+      ],
+      "correct_option": 2,
+      "solution_md": "\"A combination of community and commercialism\" means the mall was both a commercial and a social space.\n\nTrap: D covers only the commercial half."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 17,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Inference",
+      "qtype": "MCQ",
+      "stem_md": "Why does the author say that the mall has been America's public square?",
+      "options": [
+        "Malls did not bar anybody from entering the space.",
+        "Malls were a great place to shop for a huge section of the middle class.",
+        "Malls were a hangout place where families grew close to each other.",
+        "Malls were a great place for everyone to gather and interact."
+      ],
+      "correct_option": 3,
+      "solution_md": "Calling it the public square refers to goths and grandmothers alike gathering there. It was the place where everyone met and interacted.\n\nTrap: A: nothing in the passage is about not barring anyone."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 18,
+      "stimulus_ref": "rc-3",
+      "topic": "RC",
+      "subtopic": "Purpose of a phrase",
+      "qtype": "MCQ",
+      "stem_md": "The author describes 'Perfume clouds in the department stores' in order to",
+      "options": [
+        "evoke memories by painting a picture of malls.",
+        "describe the smells and sights of malls.",
+        "emphasise that all brands were available under one roof.",
+        "show that malls smelt good because of the various stores and food court."
+      ],
+      "correct_option": 0,
+      "solution_md": "\"Think of your mall...\" followed by perfume, fountains and cinnamon is meant to stir nostalgia.\n\nTrap: B is merely descriptive and misses the emotional purpose."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 19,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Main idea",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following best sums up Ehrlich and Raven's argument in their classic 1969 paper?",
+      "options": [
+        "Ernst Mayr was wrong in identifying physical separation as the cause of species diversity.",
+        "Checkerspot butterflies in the 50-acre Jasper Ridge Preserve formed three groups that rarely interacted with each other.",
+        "While a factor, isolation was not as important to speciation as natural selection.",
+        "Gene flow is less common and more erratic than Mayr and his colleagues claimed."
+      ],
+      "correct_option": 2,
+      "solution_md": "Ehrlich and Raven argued that isolation and gene flow matter less than natural selection in divergence.\n\nTrap: A and D overstate this: they said gene flow was less predictable, not that Mayr was wrong outright."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 20,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "All of the following statements are true according to the passage EXCEPT",
+      "options": [
+        "Gene flow contributes to evolutionary divergence.",
+        "The Population Bomb questioned dominant ideas about species diversity.",
+        "Evolutionary changes unfold imperceptibly over time.",
+        "Checkerspot butterflies are known to exhibit speciation while living in close proximity."
+      ],
+      "correct_option": 1,
+      "solution_md": "A, C and D are all stated or implied. The book title only identifies Ehrlich; the passage never says the book challenged dominant ideas, which was the 1969 paper.\n\nTrap: D is true: three groups rarely mixed within 50 acres."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 21,
+      "stimulus_ref": "rc-4",
+      "topic": "RC",
+      "subtopic": "Purpose",
+      "qtype": "MCQ",
+      "stem_md": "The author discusses Mayr, Ehrlich and Raven to demonstrate that",
+      "options": [
+        "evolution is a sensitive and controversial topic.",
+        "Ehrlich and Raven's ideas about evolutionary divergence are widely accepted by scientists.",
+        "the causes of speciation are debated by scientists.",
+        "checkerspot butterflies offer the best example of Ehrlich and Raven's ideas about speciation."
+      ],
+      "correct_option": 2,
+      "solution_md": "Mayr's view versus Ehrlich and Raven's view shows that scientists debate what causes speciation.\n\nTrap: A: the topic is speciation, not evolution generally, and the point is the debate."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 22,
+      "stimulus_ref": "rc-5",
+      "topic": "RC",
+      "subtopic": "Main idea",
+      "qtype": "MCQ",
+      "stem_md": "The central point in the first paragraph is that the economic benefits of the Olympic Games",
+      "options": [
+        "are shared equally among the three organising committees.",
+        "accrue mostly through revenue from advertisements and ticket sales.",
+        "accrue to host cities, if at all, only in the long term.",
+        "are usually eroded by expenditure incurred by the host city."
+      ],
+      "correct_option": 2,
+      "solution_md": "Most of the revenue goes to the Olympic bodies, and the host's possible gains (advertising, infrastructure, facilities) are uncertain and long-term.\n\nTrap: D is the second paragraph's theme, not the first."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 23,
+      "stimulus_ref": "rc-5",
+      "topic": "RC",
+      "subtopic": "Detail",
+      "qtype": "MCQ",
+      "stem_md": "Sports facilities built for the Olympics are not fully utilised after the Games are over because",
+      "options": [
+        "their scale and the costs of operating them are large.",
+        "their location away from the city centre usually limits easy access.",
+        "the authorities do not adapt them to local conditions.",
+        "they become outdated having being built with little planning and under time pressure."
+      ],
+      "correct_option": 0,
+      "solution_md": "Velodromes and natatoriums are \"doomed to near vacancy\", and huge stadiums are costly to run (Sydney: $30 million a year), which means scale and running costs.\n\nTrap: D: time pressure is mentioned as a problem for planning, not as the reason facilities stay idle."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 24,
+      "stimulus_ref": "rc-5",
+      "topic": "RC",
+      "subtopic": "Except",
+      "qtype": "MCQ",
+      "stem_md": "The author feels that the Games place a burden on the host city for all of the following reasons EXCEPT that",
+      "options": [
+        "they divert scarce urban land from more productive uses.",
+        "they involve the demolition of residential structures to accommodate sports facilities and infrastructure.",
+        "the finances used to fund the Games could be better used for other purposes.",
+        "the influx of visitors during the Games places a huge strain on the urban infrastructure."
+      ],
+      "correct_option": 3,
+      "solution_md": "Land use (A), razing residential areas (B) and fiscal resources (C) are all stated. The influx of visitors straining infrastructure is not mentioned.\n\nTrap: B reads like an assumption but \"Residential areas often are razed\" confirms it."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 25,
+      "topic": "Para summary",
+      "subtopic": "Author's position",
+      "qtype": "MCQ",
+      "stem_md": "The passage given below is followed by four summaries. Choose the option that best captures the author's position.\n\nTo me, a \"classic\" means precisely the opposite of what my predecessors understood: a work is classical by reason of its resistance to contemporaneity and supposed universality, by reason of its capacity to indicate human particularity and difference in that past epoch. The classic is not what tells me about shared humanity — or, more truthfully put, what lets me recognize myself as already present in the past, what nourishes in me the illusion that everything has been like me and has existed only to prepare the way for me. Instead, the classic is what gives access to radically different forms of human consciousness for any given generation of readers, and thereby expands for them the range of possibilities of what it means to be a human being.",
+      "options": [
+        "A classic is able to focus on the contemporary human condition and a unified experience of human consciousness.",
+        "A classical work seeks to resist particularity and temporal difference even as it focuses on a common humanity.",
+        "A classic is a work exploring the new, going beyond the universal, the contemporary, and the notion of a unified human consciousness.",
+        "A classic is a work that provides access to a universal experience of the human race as opposed to radically different forms of human consciousness."
+      ],
+      "correct_option": 2,
+      "solution_md": "The author says a classic reveals radically different human consciousness instead of confirming our shared humanity, which C captures.\n\nTrap: D reverses this by making the classic a universal experience."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 26,
+      "topic": "Para summary",
+      "subtopic": "Author's position",
+      "qtype": "MCQ",
+      "stem_md": "The passage given below is followed by four summaries. Choose the option that best captures the author's position.\n\nA translator of literary works needs a secure hold upon the two languages involved, supported by a good measure of familiarity with the two cultures. For an Indian translating works in an Indian language into English, finding satisfactory equivalents in a generalized western culture of practices and symbols in the original would be less difficult than gaining fluent control of contemporary English. When a westerner works on texts in Indian languages the interpretation of cultural elements will be the major challenge, rather than control over the grammar and essential vocabulary of the language concerned. It is much easier to remedy lapses in language in a text translated into English, than flaws of content. Since it is easier for an Indian to learn the English language than it is for a Briton or American to comprehend Indian culture, translations of Indian texts is better left to Indians.",
+      "options": [
+        "While translating, the Indian and the westerner face the same challenges but they have different skill profiles and the former has the advantage.",
+        "As preserving cultural meanings is the essence of literary translation Indians' knowledge of the local culture outweighs the initial disadvantage of lower fluency in English.",
+        "Indian translators should translate Indian texts into English as their work is less likely to pose cultural problems which are harder to address than the quality of language.",
+        "Westerners might be good at gaining reasonable fluency in new languages, but as understanding the culture reflected in literature is crucial, Indians remain better placed."
+      ],
+      "correct_option": 2,
+      "solution_md": "Language lapses are easier to fix than lapses in cultural content, so Indian texts are better translated by Indians.\n\nTrap: D drops the conclusion about who should translate and sets the two groups against each other."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 27,
+      "topic": "Para summary",
+      "subtopic": "Author's position",
+      "qtype": "MCQ",
+      "stem_md": "The passage given below is followed by four summaries. Choose the option that best captures the author's position.\n\nFor each of the past three years, temperatures have hit peaks not seen since the birth of meteorology, and probably not for more than 110,000 years. The amount of carbon dioxide in the air is at its highest level in 4 million years. This does not cause storms like Harvey — there have always been storms and hurricanes along the Gulf of Mexico — but it makes them wetter and more powerful. As the seas warm, they evaporate more easily and provide energy to storm fronts. As the air above them warms, it holds more water vapour. For every half a degree Celsius in warming, there is about a 3% increase in atmospheric moisture content. Scientists call this the Clausius-Clapeyron equation. This means the skies fill more quickly and have more to dump. The storm surge was greater because sea levels have risen 20 cm as a result of more than 100 years of human-related global warming which has melted glaciers and thermally expanded the volume of seawater.",
+      "options": [
+        "The storm Harvey is one of the regular, annual ones from the Gulf of Mexico; global warming and Harvey are unrelated phenomena.",
+        "Global warming does not breed storms but makes them more destructive; the Clausius-Clapeyron equation, though it predicts potential increase in atmospheric moisture content, cannot predict the scale of damage storms might wreck.",
+        "Global warming melts glaciers, resulting in seawater volume expansion; this enables more water vapour to fill the air above faster. Thus, modern storms contain more destructive energy.",
+        "It is naive to think that rising sea levels and the force of tropical storms are unrelated; Harvey was destructive as global warming has armed it with more moisture content, but this may not be true of all storms."
+      ],
+      "correct_option": 2,
+      "solution_md": "Warming doesn't cause storms but adds moisture and energy to them, making them more destructive. C states the mechanism.\n\nTrap: B adds a claim about the equation's limits that the paragraph never makes."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 28,
+      "topic": "Para-jumble",
+      "subtopic": "Logical flow",
+      "qtype": "TITA",
+      "stem_md": "The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a number. Decide on the proper order for the sentences and key in this sequence of five numbers as your answer.\n\n1. The process of handing down implies not a passive transfer, but some contestation in defining what exactly is to be handed down.\n\n2. Wherever Western scholars have worked on the Indian past, the selection is even more apparent and the inventing of a tradition much more recognizable.\n\n3. Every generation selects what it requires from the past and makes its innovations, some more than others.\n\n4. It is now a truism to say that traditions are not handed down unchanged, but are invented.\n\n5. Just as life has death as its opposite, so is tradition by default the opposite of innovation.",
+      "correct_tita": "54132",
+      "solution_md": "5 introduces tradition versus innovation. 4 says traditions are invented, 1 explains \"handing down\". 3 says every generation selects, and 2 applies this to Western scholars on India. Order: 54132."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 29,
+      "topic": "Para-jumble",
+      "subtopic": "Logical flow",
+      "qtype": "TITA",
+      "stem_md": "The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a number. Decide on the proper order for the sentences and key in this sequence of five numbers as your answer.\n\n1. Scientists have for the first time managed to edit genes in a human embryo to repair a genetic mutation, fuelling hopes that such procedures may one day be available outside laboratory conditions.\n\n2. The cardiac disease causes sudden death in otherwise healthy young athletes and affects about one in 500 people overall.\n\n3. Correcting the mutation in the gene would not only ensure that the child is healthy but also prevents transmission of the mutation to future generations.\n\n4. It is caused by a mutation in a particular gene and a child will suffer from the condition even if it inherits only one copy of the mutated gene.\n\n5. In results announced in Nature this week, scientists fixed a mutation that thickens the heart muscle, a condition called hypertrophic cardiomyopathy.",
+      "correct_tita": "15243",
+      "solution_md": "1 introduces the first gene edit. 5 gives the specific case and 2 (\"the cardiac disease\") follows it. 4 explains its cause and 3 draws the conclusion. Order: 15243."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 30,
+      "topic": "Para-jumble",
+      "subtopic": "Logical flow",
+      "qtype": "TITA",
+      "stem_md": "The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a number. Decide on the proper order for the sentences and key in this sequence of five numbers as your answer.\n\n1. The study suggests that the disease did not spread with such intensity, but that it may have driven human migrations across Europe and Asia.\n\n2. The oldest sample came from an individual who lived in southeast Russia about 5,000 years ago.\n\n3. The ages of the skeletons correspond to a time of mass exodus from today's Russia and Ukraine into western Europe and central Asia, suggesting that a pandemic could have driven these migrations.\n\n4. In the analysis of fragments of DNA from 101 Bronze Age skeletons for sequences from Yersinia pestis, the bacterium that causes the disease, seven tested positive.\n\n5. DNA from Bronze Age human skeletons indicate that the black plague could have emerged as early as 3,000 BCE, long before the epidemic that swept through Europe in the mid-1300s.",
+      "correct_tita": "54123",
+      "solution_md": "5 states the finding. 4 explains the analysis behind it, and 1 (\"the study\") follows. 2 gives the oldest sample, and 3 links the ages to migration. Order: 54123."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 31,
+      "topic": "Para-jumble",
+      "subtopic": "Logical flow",
+      "qtype": "TITA",
+      "stem_md": "The five sentences labelled (1, 2, 3, 4, 5) given in this question, when properly sequenced, form a coherent paragraph. Each sentence is labelled with a number. Decide on the proper order for the sentences and key in this sequence of five numbers as your answer.\n\n1. This visual turn in social media has merely accentuated this announcing instinct of ours, enabling us with easy-to-create, easy-to-share, easy-to-store and easy-to-consume platforms, gadgets and apps.\n\n2. There is absolutely nothing new about us framing the vision of who we are or what we want, visually or otherwise, in our Facebook page, for example.\n\n3. Turning the pages of most family albums, which belong to a period well before the digital dissemination of self-created and self-curated moments and images, would reconfirm the basic instinct of documenting our presence in a particular space, on a significant occasion, with others who matter.\n\n4. We are empowered to book our faces and act as celebrities within the confinement of our respective friend lists, and communicate our activities, companionship and locations with minimal clicks and touches.\n\n5. What is unprecedented is not the desire to put out newsfeeds related to the self, but the ease with which this broadcast operation can now be executed, often provoking (un)anticipated responses from beyond one's immediate location.",
+      "correct_tita": "32145",
+      "solution_md": "3 sets out the family-album habit. 2 says self-framing is nothing new and 1 says the visual turn accentuates it. 4 describes the new empowerment and 5 gives the closing contrast (\"what is unprecedented\"). Order: 32145."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 32,
+      "topic": "Odd sentence out",
+      "subtopic": "Off-topic sentence",
+      "qtype": "TITA",
+      "stem_md": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.\n\n1. People who study children's language spend a lot of time watching how babies react to the speech they hear around them.\n\n2. They make films of adults and babies interacting, and examine them very carefully to see whether the babies show any signs of understanding what the adults say.\n\n3. They believe that babies begin to react to language from the very moment they are born.\n\n4. Sometimes the signs are very subtle — slight movements of the baby's eyes or the head or the hands.\n\n5. You'd never notice them if you were just sitting with the child, but by watching a recording over and over, you can spot them.",
+      "correct_tita": "3",
+      "solution_md": "1, 2, 4 and 5 describe how researchers watch babies for signs of understanding. 3 is about when babies begin to react, a different point. Odd one: 3."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 33,
+      "topic": "Odd sentence out",
+      "subtopic": "Off-topic sentence",
+      "qtype": "TITA",
+      "stem_md": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.\n\n1. Neuroscientists have just begun studying exercise's impact within brain cells — on the genes themselves.\n\n2. Even there, in the roots of our biology, they've found signs of the body's influence on the mind.\n\n3. It turns out that moving our muscles produces proteins that travel through the bloodstream and into the brain, where they play pivotal roles in the mechanisms of our highest thought processes.\n\n4. In today's technology-driven, plasma-screened-in world, it's easy to forget that we are born movers-animals, in fact — because we've engineered movement right out of our lives.\n\n5. It's only in the past few years that neuroscientists have begun to describe these factors and how they work, and each new discovery adds awe-inspiring depth to the picture.",
+      "correct_tita": "4",
+      "solution_md": "1, 2, 3 and 5 concern what neuroscientists find about exercise and the brain. 4 is a general remark about modern life with no link to those studies. Odd one: 4."
+    },
+    {
+      "section": "VARC",
+      "order_in_section": 34,
+      "topic": "Odd sentence out",
+      "subtopic": "Off-topic sentence",
+      "qtype": "TITA",
+      "stem_md": "Five sentences related to a topic are given below. Four of them can be put together to form a meaningful and coherent short paragraph. Identify the odd one out.\n\n1. The water that made up ancient lakes and perhaps an ocean was lost.\n\n2. Particles from the Sun collided with molecules in the atmosphere, knocking them into space or giving them an electric charge that caused them to be swept away by the solar wind.\n\n3. Most of the planet's remaining water is now frozen or buried, but clues over the past decade suggested that some liquid water, a presumed necessity for life, might survive in underground aquifers.\n\n4. Data from NASA's MAVEN orbiter show that solar storms stripped away most of Mars's once-thick atmosphere.\n\n5. A recent study reveals how Mars lost much of its early water, while another indicates that some liquid water remains.",
+      "correct_tita": "1",
+      "solution_md": "5 introduces two findings on Mars's water. 4 and 2 explain how the atmosphere was stripped, and 3 gives the remaining water. 1 repeats the water loss without linking to this flow. Odd one: 1."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 1,
+      "stimulus_ref": "dilr-1",
+      "topic": "Scheduling",
+      "subtopic": "Parallel tasks",
+      "qtype": "MCQ",
+      "stem_md": "Assume that only one client's order can be processed at any given point of time. So, Anish or Bani cannot start preparing a new order while a previous order is being prepared. At what time is the order placed by Client 1 completely served?",
+      "options": [
+        "10:17",
+        "10:10",
+        "10:15",
+        "10:20"
+      ],
+      "correct_option": 1,
+      "solution_md": "Client 1: Anish makes the burger from 10:00 to 10:10, while the fryer (3 portions) runs from 10:00 to 10:05 and Bani makes the ice cream from 10:00 to 10:02. The order is complete at 10:10."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 2,
+      "stimulus_ref": "dilr-1",
+      "topic": "Scheduling",
+      "subtopic": "Sequential orders",
+      "qtype": "MCQ",
+      "stem_md": "Assume that only one client's order can be processed at any given point of time. So, Anish or Bani cannot start preparing a new order while a previous order is being prepared. At what time is the order placed by Client 3 completely served?",
+      "options": [
+        "10:35",
+        "10:22",
+        "10:25",
+        "10:17"
+      ],
+      "correct_option": 2,
+      "solution_md": "Order 1 finishes at 10:10. Order 2 then starts: fries from 10:10 to 10:15 (ice cream in parallel). Order 3 starts at 10:15: burger from 10:15 to 10:25, with fries done within that time. Order 3 is completed at 10:25."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 3,
+      "stimulus_ref": "dilr-1",
+      "topic": "Scheduling",
+      "subtopic": "Overlapping orders",
+      "qtype": "MCQ",
+      "stem_md": "Suppose the employees are allowed to process multiple orders at a time, but the preference would be to finish orders of clients who placed their orders earlier. At what time is the order placed by Client 2 completely served?",
+      "options": [
+        "10:10",
+        "10:12",
+        "10:15",
+        "10:17"
+      ],
+      "correct_option": 0,
+      "solution_md": "Client 1: fries from 10:00 to 10:05, so the fryer is free at 10:05. Client 2 (10:05) starts fries at once (until 10:10) and Bani makes the ice cream from 10:05 to 10:07. Order 2 is complete at 10:10."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 4,
+      "stimulus_ref": "dilr-1",
+      "topic": "Scheduling",
+      "subtopic": "Idle time",
+      "qtype": "MCQ",
+      "stem_md": "Suppose the employees are allowed to process multiple orders at a time, but the preference would be to finish orders of clients who placed their orders earlier. Also assume that the fourth client came in only at 10:35. Between 10:00 and 10:30, for how many minutes is exactly one of the employees idle?",
+      "options": [
+        "7",
+        "10",
+        "15",
+        "23"
+      ],
+      "correct_option": 1,
+      "solution_md": "Bani is free from 10:02 to 10:05 (3 min) while Anish is busy. Bani's burger for Client 3 runs from 10:07 to 10:17, and Anish is free from 10:10 to 10:17 (7 min). Exactly one is idle for 3 + 7 = 10 minutes."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 5,
+      "stimulus_ref": "dilr-2",
+      "topic": "Tables-Charts",
+      "subtopic": "Missing table cells",
+      "qtype": "MCQ",
+      "stem_md": "What percentage of kids from S were studying in P?",
+      "options": [
+        "37%",
+        "6%",
+        "79%",
+        "56%"
+      ],
+      "correct_option": 0,
+      "solution_md": "In S (10,000 kids): G = 6,000. All completed-primary kids are in school, so the 300 out-of-school S kids all have dropout mothers, so O = 300. P = 10,000 − 6,000 − 300 = 3,700 = 37%."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 6,
+      "stimulus_ref": "dilr-2",
+      "topic": "Tables-Charts",
+      "subtopic": "Missing table cells",
+      "qtype": "MCQ",
+      "stem_md": "Among the kids in W whose mothers had completed primary education, how many were not in school?",
+      "options": [
+        "300",
+        "1200",
+        "1050",
+        "1500"
+      ],
+      "correct_option": 0,
+      "solution_md": "Total G = 16,500; S has 6,000, and NE = W, so each is 5,250. Total O = 2,400; NE O = 300/0.5 = 600 and S O = 300, so W O = 1,500. Of these, 1,200 are dropout-mother kids, which leaves 300."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 7,
+      "stimulus_ref": "dilr-2",
+      "topic": "Tables-Charts",
+      "subtopic": "Follow-up scenario",
+      "qtype": "MCQ",
+      "stem_md": "In a follow up survey of the same kids two years later, it was found that all the kids were now in school. Of the kids who were not in school earlier, in one region, 25% were in G now, whereas the rest were enrolled in P; in the second region, all such kids were in G now; while in the third region, 50% of such kids had now joined G while the rest had joined P. As a result, in all three regions put together, 50% of the kids who were earlier out of school had joined G. It was also seen that no surveyed kid had changed schools. What number of the surveyed kids now were in G in W?",
+      "options": [
+        "6000",
+        "5250",
+        "6750",
+        "6300"
+      ],
+      "correct_option": 0,
+      "solution_md": "Out of school earlier: NE 600, W 1,500, S 300 (2,400). Half (1,200) joined G. Only W 50% (750), NE 25% (150), S 100% (300) gives 1,200. W in G now = 5,250 + 750 = 6,000."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 8,
+      "stimulus_ref": "dilr-2",
+      "topic": "Tables-Charts",
+      "subtopic": "Follow-up scenario",
+      "qtype": "MCQ",
+      "stem_md": "In a follow up survey of the same kids two years later, it was found that all the kids were now in school. Of the kids who were not in school earlier, in one region, 25% were in G now, whereas the rest were enrolled in P; in the second region, all such kids were in G now; while in the third region, 50% of such kids had now joined G while the rest had joined P. As a result, in all three regions put together, 50% of the kids who were earlier out of school had joined G. It was also seen that no surveyed kid had changed schools. What percentage of the surveyed kids in S, whose mothers had dropped out before completing primary education, were in G now?",
+      "options": [
+        "94.7%",
+        "89.5%",
+        "93.4%",
+        "Cannot be determined from the given information"
+      ],
+      "correct_option": 0,
+      "solution_md": "S kids with dropout mothers number 5,700, of whom 5,100 were in G. All 300 out-of-school S kids joined G, so now G = 5,400. 5,400/5,700 = 94.7%."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 9,
+      "stimulus_ref": "dilr-3",
+      "topic": "Venn",
+      "subtopic": "Three-set Venn",
+      "qtype": "MCQ",
+      "stem_md": "What best can be concluded about the number of candidates sitting for the separate test for BIE who were at or above the 90th percentile overall in CET?",
+      "options": [
+        "3 or 10",
+        "10",
+        "5",
+        "7 or 10"
+      ],
+      "correct_option": 0,
+      "solution_md": "Let x = those ≥80 in only P (also only C, only M) and t = all three. Then 3x + t = 50, and the below-80 counts give 6x + 150 = 7k. So x ≡ 3 (mod 7), x = 3 or 10. Only-P candidates cannot enter the AET, so 3 or 10 sit the separate test."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 10,
+      "stimulus_ref": "dilr-3",
+      "topic": "Venn",
+      "subtopic": "Three-set Venn",
+      "qtype": "TITA",
+      "stem_md": "If the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple of 5, what is the number of candidates who are at or above the 90th percentile overall and at or above the 80th percentile in both P and M in CET?",
+      "correct_tita": "60",
+      "solution_md": "t is a multiple of 5, so x = 10 and t = 20. With k = 30, those ≥80 in P and M only = 2k − 2x = 40. P and M both = 40 + 20 = 60."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 11,
+      "stimulus_ref": "dilr-3",
+      "topic": "Venn",
+      "subtopic": "Three-set Venn",
+      "qtype": "TITA",
+      "stem_md": "If the number of candidates who are at or above the 90th percentile overall and also at or above the 80th percentile in all three sections in CET is actually a multiple of 5, then how many candidates were shortlisted for the AET for AIE?",
+      "correct_tita": "170",
+      "solution_md": "AET shortlist = those ≥80 in at least two sections = 150 + t. With t = 20 (x = 10), that is 170."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 12,
+      "stimulus_ref": "dilr-3",
+      "topic": "Venn",
+      "subtopic": "Three-set Venn",
+      "qtype": "MCQ",
+      "stem_md": "If the number of candidates who are at or above the 90th percentile overall and also are at or above the 80th percentile in P in CET, is more than 100, how many candidates had to sit for the separate test for BIE?",
+      "options": [
+        "299",
+        "310",
+        "321",
+        "330"
+      ],
+      "correct_option": 0,
+      "solution_md": "≥80 in P among the 200 = 3k − 3x + t: for x = 3, k = 24, t = 41 that is 104 (>100); for x = 10 it is 80. So x = 3. AET entrants with P ≥80 = 18 + 42 + 41 = 101, so 400 − 101 = 299 sit the separate test."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 13,
+      "stimulus_ref": "dilr-4",
+      "topic": "Distribution-Matching",
+      "subtopic": "Frequency chart to countries",
+      "qtype": "TITA",
+      "stem_md": "What is Amda's score in F?",
+      "correct_tita": "1",
+      "solution_md": "Amda and Calla share one triple with total 7, and the only values repeated in the chart that give 7 are (S,F,C) = (3,1,3) or (4,1,2). So Amda's F = 1."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 14,
+      "stimulus_ref": "dilr-4",
+      "topic": "Distribution-Matching",
+      "subtopic": "Frequency chart to countries",
+      "qtype": "TITA",
+      "stem_md": "What is Zooma's score in S?",
+      "correct_tita": "6",
+      "solution_md": "The three happy countries each hold one of the unique maxima (S 7, F 7, C 6), and Zooma (17) is happy. The only triples that reach 17 are (6,7,4) and (6,5,6), so Zooma's S = 6."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 15,
+      "stimulus_ref": "dilr-4",
+      "topic": "Distribution-Matching",
+      "subtopic": "Frequency chart to countries",
+      "qtype": "MCQ",
+      "stem_md": "Benga and Delma, two countries categorized as happy, are tied with the same total score. What is the maximum score they can have?",
+      "options": [
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "correct_option": 1,
+      "solution_md": "With Zooma taking one maximum, Benga and Delma hold the other two. The best tie is 15, for example (7,5,3) and (5,4,6). Nothing higher is possible because the 4 in C is gone."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 16,
+      "stimulus_ref": "dilr-4",
+      "topic": "Distribution-Matching",
+      "subtopic": "Frequency chart to countries",
+      "qtype": "MCQ",
+      "stem_md": "If Benga scores 16 and Delma scores 15, then what is the maximum number of countries with a score of 13?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "correct_option": 1,
+      "solution_md": "All 10 countries' scores add up to 109. The three happy ones total 16 + 15 + 17 = 48 and Amda + Calla = 14, leaving 47 for five countries who each score 8–13. Two 13s would leave three countries with 21, which is below 24 (3 × 8), so at most one can score 13."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 17,
+      "stimulus_ref": "dilr-5",
+      "topic": "Quant-based LR",
+      "subtopic": "Step-by-step simulation",
+      "qtype": "MCQ",
+      "stem_md": "The number of times in which the composition of team T2 and the number of times in which composition of team T4 remained unchanged in two successive months are:",
+      "options": [
+        "(2,1)",
+        "(1,0)",
+        "(0,0)",
+        "(1,1)"
+      ],
+      "correct_option": 1,
+      "solution_md": "Following the transfer rules, T2 goes (3,1), (4,1), (1,3), (1,3), (0,4) in (SE, RE), so it is unchanged only between months 3 and 4. T4 goes (1,3), (2,2), (3,1), (5,0), (4,0), so never unchanged. Answer (1, 0)."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 18,
+      "stimulus_ref": "dilr-5",
+      "topic": "Quant-based LR",
+      "subtopic": "Step-by-step simulation",
+      "qtype": "MCQ",
+      "stem_md": "The number of SE in T1 and T5 for the projects in the third month are, respectively:",
+      "options": [
+        "(0,2)",
+        "(0,3)",
+        "(1,2)",
+        "(1,3)"
+      ],
+      "correct_option": 0,
+      "solution_md": "After the month-2 and month-3 transfers, T1 has no SE left, and T5 has 2 SE. Answer (0, 2)."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 19,
+      "stimulus_ref": "dilr-5",
+      "topic": "Quant-based LR",
+      "subtopic": "Credit points",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following CANNOT be the total credit points earned by any employee from the projects?",
+      "options": [
+        "140",
+        "150",
+        "170",
+        "200"
+      ],
+      "correct_option": 1,
+      "solution_md": "A standard month gives 100/4 = 25 and a challenging month gives 200/5 = 40, so the total is 125 + 15c, where c is the number of challenging months. 150 is not of this form."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 20,
+      "stimulus_ref": "dilr-5",
+      "topic": "Quant-based LR",
+      "subtopic": "Credit points",
+      "qtype": "MCQ",
+      "stem_md": "One of the employees named Aneek scored 185 points. Which of the following CANNOT be true?",
+      "options": [
+        "Aneek worked only in teams T1, T2, T3, and T4.",
+        "Aneek worked only in teams T1,T2, T4, and T5.",
+        "Aneek worked only in teams T2,T3, T4, and T5.",
+        "Aneek worked only in teams T1,T3, T4, and T5."
+      ],
+      "correct_option": 3,
+      "solution_md": "185 = 125 + 15 × 4, so Aneek was in a challenging team in 4 months. Tracing who can move between teams shows that such a path never uses only T1, T3, T4 and T5. D cannot be true."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 21,
+      "stimulus_ref": "dilr-6",
+      "topic": "Arrangements",
+      "subtopic": "Reach counts on a grid",
+      "qtype": "MCQ",
+      "stem_md": "How many individuals in this layout can be reached by just one individual?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "8"
+      ],
+      "correct_option": 2,
+      "solution_md": "Counting, for each cell, how many lower people in its row or column can see it past equal-or-lower blockers gives these counts: row 1 [3,0,1,3,0]; row 2 [4,2,2,0,5]; row 3 [1,4,1,6,1]; row 4 [1,4,3,0,1]; row 5 [0,2,2,1,6]. Seven cells have exactly one."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 22,
+      "stimulus_ref": "dilr-6",
+      "topic": "Arrangements",
+      "subtopic": "Reach counts on a grid",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following is true for any individual at a platform of height 1 m in this layout?",
+      "options": [
+        "They can be reached by all the individuals in their own row and column.",
+        "They can be reached by at least 4 individuals.",
+        "They can be reached by at least one individual.",
+        "They cannot be reached by anyone."
+      ],
+      "correct_option": 3,
+      "solution_md": "A person at height 1 m is the lowest, and a person can only be reached by someone lower, so nobody can reach them."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 23,
+      "stimulus_ref": "dilr-6",
+      "topic": "Arrangements",
+      "subtopic": "Reach counts on a grid",
+      "qtype": "MCQ",
+      "stem_md": "We can find two individuals who cannot be reached by anyone in",
+      "options": [
+        "the last row.",
+        "the fourth row.",
+        "the fourth column.",
+        "the middle column."
+      ],
+      "correct_option": 2,
+      "solution_md": "From the counts, the two unreachable cells in column 4 are the 2 (row 2) and the 1 (row 4). The other lines have only one such cell (last and fourth rows) or none (middle column)."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 24,
+      "stimulus_ref": "dilr-6",
+      "topic": "Arrangements",
+      "subtopic": "Reach counts on a grid",
+      "qtype": "MCQ",
+      "stem_md": "Which of the following statements is true about this layout?",
+      "options": [
+        "Each row has an individual who can be reached by 5 or more individuals.",
+        "Each row has an individual who cannot be reached by anyone.",
+        "Each row has at least two individuals who can be reached by an equal number of individuals.",
+        "All individuals at the height of 9 m can be reached by at least 5 individuals."
+      ],
+      "correct_option": 2,
+      "solution_md": "Every row's count list repeats a value at least twice (for example 3,3 in row 1 and 1,1,1 in row 3), so C is true. A fails in row 1 (maximum count 3), B fails in row 3 (no zero), and D fails since a 9 m person can be reached by only 4."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 25,
+      "stimulus_ref": "dilr-7",
+      "topic": "Routes-Networks",
+      "subtopic": "Counting flights",
+      "qtype": "MCQ",
+      "stem_md": "If the underlying principle is to be satisfied in such a way that the journey between any two cities can be performed using only direct (non-stop) flights, then the minimum number of direct flights to be scheduled is:",
+      "options": [
+        "45",
+        "90",
+        "180",
+        "135"
+      ],
+      "correct_option": 2,
+      "solution_md": "A round trip for each of the C(10,2) = 45 city pairs needs four flights (each way, morning and evening). 45 × 4 = 180."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 26,
+      "stimulus_ref": "dilr-7",
+      "topic": "Routes-Networks",
+      "subtopic": "Counting flights",
+      "qtype": "MCQ",
+      "stem_md": "Suppose three of the ten cities are to be developed as hubs. A hub is a city which is connected with every other city by direct flights each way, both in the morning as well as in the evening. The only direct flights which will be scheduled are originating and/or terminating in one of the hubs. Then the minimum number of direct flights that need to be scheduled so that the underlying principle of the airline to serve all the ten cities is met without visiting more than one hub during one trip is:",
+      "options": [
+        "54",
+        "120",
+        "96",
+        "60"
+      ],
+      "correct_option": 2,
+      "solution_md": "Pairs: hub–hub C(3,2) = 3, hub–other city 3 × 7 = 21. That is 24 pairs × 4 flights = 96."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 27,
+      "stimulus_ref": "dilr-7",
+      "topic": "Routes-Networks",
+      "subtopic": "Counting flights",
+      "qtype": "TITA",
+      "stem_md": "Suppose the 10 cities are divided into 4 distinct groups G1, G2, G3, G4 having 3, 3, 2 and 2 cities respectively and that G1 consists of cities named A, B and C. Further, suppose that direct flights are allowed only between two cities satisfying one of the following:\n\n1. Both cities are in G1\n\n2. Between A and any city in G2\n\n3. Between B and any city in G3\n\n4. Between C and any city in G4\n\nThen the minimum number of direct flights that satisfies the underlying principle of the airline is:",
+      "correct_tita": "40",
+      "solution_md": "The allowed pairs are C(3,2) = 3 inside G1, plus 3 (A–G2), 2 (B–G3) and 2 (C–G4), which is 10 pairs. At 4 flights per pair, 10 × 4 = 40."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 28,
+      "stimulus_ref": "dilr-7",
+      "topic": "Routes-Networks",
+      "subtopic": "Counting flights",
+      "qtype": "TITA",
+      "stem_md": "Suppose the 10 cities are divided into 4 distinct groups G1, G2, G3, G4 having 3, 3, 2 and 2 cities respectively and that G1 consists of cities named A, B and C. Further, suppose that direct flights are allowed only between two cities satisfying one of the following:\n\n1. Both cities are in G1\n\n2. Between A and any city in G2\n\n3. Between B and any city in G3\n\n4. Between C and any city in G4\n\nHowever, due to operational difficulties at A, it was later decided that the only flights that would operate at A would be those to and from B. Cities in G2 would have to be assigned to G3 or to G4. What would be the maximum reduction in the number of direct flights as compared to the situation before the operational difficulties arose?",
+      "correct_tita": "4",
+      "solution_md": "A now flies only to B, so the A–C link goes (a loss of 4 flights). The G2 cities move to G3 or G4 and keep one pair each, so there is no other change. Reduction = 4."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 29,
+      "stimulus_ref": "dilr-8",
+      "topic": "Routes-Networks",
+      "subtopic": "Equilibrium routing",
+      "qtype": "TITA",
+      "stem_md": "How many cars would be asked to take the route A-N-B, that is Akala-Nanur-Bakala route, by the police department?",
+      "correct_tita": "2",
+      "solution_md": "With a 2-2 split, A–M–B takes (6+3) + 20.9 = 29.9 and A–N–B takes 21 + 9 = 30. Any 3-1 split lets a car on the crowded route move and save time, so 2 cars go via Nanur."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 30,
+      "stimulus_ref": "dilr-8",
+      "topic": "Routes-Networks",
+      "subtopic": "Equilibrium routing",
+      "qtype": "MCQ",
+      "stem_md": "If all the cars follow the police order, what is the difference in travel time (in minutes) between a car which takes the route A-N-B and a car that takes the route A-M-B?",
+      "options": [
+        "1",
+        "0.1",
+        "0.2",
+        "0.9"
+      ],
+      "correct_option": 1,
+      "solution_md": "A–M–B = 9 + 20.9 = 29.9 and A–N–B = 21 + 9 = 30, so the difference is 0.1 minute."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 31,
+      "stimulus_ref": "dilr-8",
+      "topic": "Routes-Networks",
+      "subtopic": "Equilibrium routing",
+      "qtype": "TITA",
+      "stem_md": "A new one-way road is built from M to N. Each car now has three possible routes to travel from A to B: A-M-B, A-N-B and A-M-N-B. On the road from M to N, one car takes 7 minutes and each additional car increases the travel time per car by 1 minute. Assume that any car taking the A-M-N-B route travels the A-M portion at the same time as other cars taking the A-M-B route, and the N-B portion at the same time as other cars taking the A-N-B route. How many cars would the police department order to take the A-M-N-B route so that it is not possible for any car to reduce its travel time by not following the order while the other cars follow the order? (Assume that the police department would never order all the cars to take the same route.)",
+      "correct_tita": "2",
+      "solution_md": "Try 1 car on A–M–B, 1 on A–N–B and 2 on A–M–N–B. Then A–M carries 3 cars (12 min) and N–B carries 3 (12 min). A–M–B = 12 + 20 = 32, A–N–B = 20 + 12 = 32 and A–M–N–B = 12 + 8 + 12 = 32. Nobody gains by switching, so 2 cars."
+    },
+    {
+      "section": "DILR",
+      "order_in_section": 32,
+      "stimulus_ref": "dilr-8",
+      "topic": "Routes-Networks",
+      "subtopic": "Equilibrium routing",
+      "qtype": "MCQ",
+      "stem_md": "A new one-way road is built from M to N. Each car now has three possible routes to travel from A to B: A-M-B, A-N-B and A-M-N-B. On the road from M to N, one car takes 7 minutes and each additional car increases the travel time per car by 1 minute. Assume that any car taking the A-M-N-B route travels the A-M portion at the same time as other cars taking the A-M-B route, and the N-B portion at the same time as other cars taking the A-N-B route. If all the cars follow the police order, what is the minimum travel time (in minutes) from A to B? (Assume that the police department would never order all the cars to take the same route.)",
+      "options": [
+        "26",
+        "32",
+        "29.9",
+        "30"
+      ],
+      "correct_option": 1,
+      "solution_md": "In the equilibrium of Q65 every route takes 32 minutes, so the travel time is 32."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 1,
+      "topic": "Ratio-Proportion",
+      "subtopic": "Ages",
+      "qtype": "TITA",
+      "stem_md": "Arun's present age in years is 40% of Barun's. In another few years, Arun's age will be half of Barun's. By what percentage will Barun's age increase during this period?",
+      "correct_tita": "20",
+      "solution_md": "Let Barun = 5, Arun = 2. After x years: 2 + x = (5 + x)/2, so x = 1. Barun goes from 5 to 6, which is +20%."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 2,
+      "topic": "Time-Work",
+      "subtopic": "Increasing workforce",
+      "qtype": "TITA",
+      "stem_md": "A person can complete a job in 120 days. He works alone on Day 1. On Day 2, he is joined by another person who also can complete the job in exactly 120 days. On Day 3, they are joined by another person of equal efficiency. Like this, everyday a new person with the same efficiency joins the work. How many days are required to complete the job?",
+      "correct_tita": "15",
+      "solution_md": "Day n adds n person-days. n(n+1)/2 = 120 gives n² + n = 240, n = 15 days."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 3,
+      "topic": "Maxima-Minima",
+      "subtopic": "Bounds on a group size",
+      "qtype": "TITA",
+      "stem_md": "An elevator has a weight limit of 630 kg. It is carrying a group of people of whom the heaviest weighs 57 kg and the lightest weighs 53 kg. What is the maximum possible number of people in the group?",
+      "correct_tita": "11",
+      "solution_md": "Lightest is 53 kg, so the average is at least 53; 630/53 = 11.9 means at most 11 people. 10 × 53 + 57 = 587 ≤ 630, so 11 is possible."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 4,
+      "topic": "Time-Speed-Distance",
+      "subtopic": "Late and early arrival",
+      "qtype": "TITA",
+      "stem_md": "A man leaves his home and walks at a speed of 12 km per hour, reaching the railway station 10 minutes after the train had departed. If instead he had walked at a speed of 15 km per hour, he would have reached the station 10 minutes before the train's departure. The distance (in km) from his home to the railway station is",
+      "correct_tita": "20",
+      "solution_md": "The time difference is 20 min = 1/3 h. d/12 − d/15 = 1/3 gives d/60 = 1/3, d = 20 km."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 5,
+      "topic": "Percentages",
+      "subtopic": "Successive parts",
+      "qtype": "TITA",
+      "stem_md": "Ravi invests 50% of his monthly savings in fixed deposits. Thirty percent of the rest of his savings is invested in stocks and the rest goes into Ravi's savings bank account. If the total amount deposited by him in the bank (for savings account and fixed deposits) is Rs 59500, then Ravi's total monthly savings (in Rs) is",
+      "correct_tita": "70000",
+      "solution_md": "Savings S: FD = 0.5S, remaining 0.5S of which 30% goes to stocks, so the bank gets 0.35S. FD + bank = 0.85S = 59,500, so S = 70,000."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 6,
+      "topic": "Profit-Loss-Discount",
+      "subtopic": "Discount and markup",
+      "qtype": "MCQ",
+      "stem_md": "If a seller gives a discount of 15% on retail price, she still makes a profit of 2%. Which of the following ensures that she makes a profit of 20%?",
+      "options": [
+        "Give a discount of 5% on retail price.",
+        "Give a discount of 2% on retail price.",
+        "Increase the retail price by 2%.",
+        "Sell at retail price."
+      ],
+      "correct_option": 3,
+      "solution_md": "Cost 100 gives SP 102 = 0.85 × RP, so RP = 120. A 20% profit means SP = 120, i.e. sell at the retail price."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 7,
+      "topic": "Time-Speed-Distance",
+      "subtopic": "Boats and streams",
+      "qtype": "MCQ",
+      "stem_md": "A man travels by a motor boat down a river to his office and back. With the speed of the river unchanged, if he doubles the speed of his motor boat, then his total travel time gets reduced by 75%. The ratio of the original speed of the motor boat to the speed of the river is",
+      "options": [
+        "$\\sqrt{6} : \\sqrt{2}$",
+        "$\\sqrt{7} : 2$",
+        "$2\\sqrt{5} : 3$",
+        "3 : 2"
+      ],
+      "correct_option": 1,
+      "solution_md": "Let boat m, river r. Total time D·2m/(m²−r²) falls to a quarter at 2m: 4m·D/(4m²−r²) → 4m² − r² = 8m² − 8r², so 7r² = 4m², m:r = √7 : 2."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 8,
+      "topic": "Ratio-Proportion",
+      "subtopic": "Combining ratios",
+      "qtype": "MCQ",
+      "stem_md": "Suppose, C1, C2, C3, C4, and C5 are five companies. The profits made by Cl, C2, and C3 are in the ratio 9 : 10 : 8 while the profits made by C2, C4, and C5 are in the ratio 18 : 19 : 20. If C5 has made a profit of Rs 19 crore more than C1, then the total profit (in Rs) made by all five companies is",
+      "options": [
+        "438 crore",
+        "435 crore",
+        "348 crore",
+        "345 crore"
+      ],
+      "correct_option": 0,
+      "solution_md": "Make C2 = 90: C1 = 81, C3 = 72, C4 = 95, C5 = 100. C5 − C1 = 19 units = ₹19 crore, so 1 unit = 1 crore. Total = 81 + 90 + 72 + 95 + 100 = 438."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 9,
+      "topic": "Percentages",
+      "subtopic": "Weighted percentages",
+      "qtype": "MCQ",
+      "stem_md": "The number of girls appearing for an admission test is twice the number of boys. If 30% of the girls and 45% of the boys get admission, the percentage of candidates who do not get admission is",
+      "options": [
+        "35",
+        "50",
+        "60",
+        "65"
+      ],
+      "correct_option": 3,
+      "solution_md": "Girls : boys = 2 : 1. Admitted = 0.3 × 2 + 0.45 × 1 = 1.05 out of 3 = 35%. So 65% don't get admission."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 10,
+      "topic": "Ratio-Proportion",
+      "subtopic": "Equating totals",
+      "qtype": "MCQ",
+      "stem_md": "A stall sells popcorn and chips in packets of three sizes: large, super, and jumbo. The numbers of large, super, and jumbo packets in its stock are in the ratio 7 : 17 : 16 for popcorn and 6 : 15 : 14 for chips. If the total number of popcorn packets in its stock is the same as that of chips packets, then the numbers of jumbo popcorn packets and jumbo chips packets are in the ratio",
+      "options": [
+        "1:1",
+        "8:7",
+        "4:3",
+        "6:5"
+      ],
+      "correct_option": 0,
+      "solution_md": "Popcorn parts total 40, chips parts total 35. Scale both to 280: jumbo popcorn = 16 × 7 = 112 and jumbo chips = 14 × 8 = 112. Ratio 1 : 1."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 11,
+      "topic": "Profit-Loss-Discount",
+      "subtopic": "Overall profit",
+      "qtype": "MCQ",
+      "stem_md": "In a market, the price of medium quality mangoes is half that of good mangoes. A shopkeeper buys 80 kg good mangoes and 40 kg medium quality mangoes from the market and then sells all these at a common price which is 10% less than the price at which he bought the good ones. His overall profit is",
+      "options": [
+        "6%",
+        "8%",
+        "10%",
+        "12%"
+      ],
+      "correct_option": 1,
+      "solution_md": "Good = 2, medium = 1 per kg: cost = 80 × 2 + 40 × 1 = 200. Selling price per kg = 1.8, revenue = 120 × 1.8 = 216. Profit = 8%."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 12,
+      "topic": "Profit-Loss-Discount",
+      "subtopic": "Discount and markup",
+      "qtype": "MCQ",
+      "stem_md": "If Fatima sells 60 identical toys at a 40% discount on the printed price, then she makes 20% profit. Ten of these toys are destroyed in fire. While selling the rest, how much discount should be given on the printed price so that she can make the same amount of profit?",
+      "options": [
+        "30%",
+        "25%",
+        "24%",
+        "28%"
+      ],
+      "correct_option": 3,
+      "solution_md": "Printed price P. 60 toys sold at 0.6P give 36P, which is a 20% profit, so the total cost is 30P. With 10 toys burnt, the same profit (6P) needs revenue 36P from 50 toys, i.e. 0.72P each: a 28% discount."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 13,
+      "topic": "Linear-Quadratic Equations",
+      "subtopic": "Ratio of squares",
+      "qtype": "MCQ",
+      "stem_md": "If $a$ and $b$ are integers of opposite signs such that $(a+3)^2 : b^2 = 9 : 1$ and $(a-1)^2 : (b-1)^2 = 4 : 1$, then the ratio $a^2 : b^2$ is",
+      "options": [
+        "9:4",
+        "81:4",
+        "1:4",
+        "25:4"
+      ],
+      "correct_option": 3,
+      "solution_md": "(a+3)/b = ±3 and (a−1)/(b−1) = ±2 with opposite signs for a, b. Solving the sign cases gives a = 15, b = −6, so a² : b² = 225 : 36 = 25 : 4."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 14,
+      "topic": "Averages",
+      "subtopic": "Weighted averages",
+      "qtype": "MCQ",
+      "stem_md": "A class consists of 20 boys and 30 girls. In the mid-semester examination, the average score of the girls was 5 higher than that of the boys. In the final exam, however, the average score of the girls dropped by 3 while the average score of the entire class increased by 2. The increase in the average score of the boys is",
+      "options": [
+        "9.5",
+        "10",
+        "4.5",
+        "6"
+      ],
+      "correct_option": 0,
+      "solution_md": "Let boys' mean be b, girls' b + 5, so the class mean is b + 3. Finally the girls' mean is b + 2 and the class mean is b + 5: 20b' + 30(b + 2) = 50(b + 5), so b' = b + 9.5. Increase 9.5."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 15,
+      "topic": "Coordinate Geometry",
+      "subtopic": "Area of a region",
+      "qtype": "MCQ",
+      "stem_md": "The area of the closed region bounded by the equation $|x| + |y| = 2$ in the two-dimensional plane is",
+      "options": [
+        "$4\\pi$ sq. units",
+        "4 sq. units",
+        "8 sq. units",
+        "$2\\pi$ sq. units"
+      ],
+      "correct_option": 2,
+      "solution_md": "|x| + |y| = 2 is a square with vertices (±2, 0), (0, ±2); its diagonals are 4 each, so the area = 4 × 4/2 = 8."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 16,
+      "topic": "Geometry",
+      "subtopic": "Triangle and centroid",
+      "qtype": "MCQ",
+      "stem_md": "From a triangle ABC with sides of lengths 40 ft, 25 ft and 35 ft, a triangular portion GBC is cut off where G is the centroid of ABC. The area, in sq ft, of the remaining portion of triangle ABC is",
+      "options": [
+        "$225\\sqrt{3}$",
+        "$\\frac{500}{\\sqrt{3}}$",
+        "$\\frac{275}{\\sqrt{3}}$",
+        "$\\frac{250}{\\sqrt{3}}$"
+      ],
+      "correct_option": 1,
+      "solution_md": "Sides 40, 25, 35: s = 50, area = √(50·10·25·15) = 250√3. Triangle GBC is 1/3 of ABC, so the rest = 2/3 × 250√3 = 500/√3."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 17,
+      "topic": "Mensuration",
+      "subtopic": "Circles and segments",
+      "qtype": "MCQ",
+      "stem_md": "Let ABC be a right-angled isosceles triangle with hypotenuse BC. Let BQC be a semi-circle, away from A, with diameter BC. Let BPC be an arc of a circle centered at A and lying between BC and BQC. If AB has length 6 cm then the area, in sq cm, of the region enclosed by BPC and BQC is",
+      "options": [
+        "$9\\pi - 18$",
+        "18",
+        "$9\\pi$",
+        "9"
+      ],
+      "correct_option": 1,
+      "solution_md": "BC = 6√2. Semicircle = π(3√2)²/2 = 9π. Segment BPC = quarter circle − triangle = 9π − 18. Region = 9π − (9π − 18) = 18."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 18,
+      "topic": "Mensuration",
+      "subtopic": "Cubes",
+      "qtype": "MCQ",
+      "stem_md": "A solid metallic cube is melted to form five solid cubes whose volumes are in the ratio 1 : 1 : 8 : 27 : 27. The percentage by which the sum of the surface areas of these five cubes exceeds the surface area of the original cube is nearest to",
+      "options": [
+        "10",
+        "50",
+        "60",
+        "20"
+      ],
+      "correct_option": 1,
+      "solution_md": "Volume ratio 1:1:8:27:27 totals 64 so the original side is 4, and the small sides are 1, 1, 2, 3, 3. Surface areas: 6(1 + 1 + 4 + 9 + 9) = 144 vs 6 × 16 = 96. Excess = 48/96 = 50%."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 19,
+      "topic": "Mensuration",
+      "subtopic": "Cylinder and sphere",
+      "qtype": "TITA",
+      "stem_md": "A ball of diameter 4 cm is kept on top of a hollow cylinder standing vertically. The height of the cylinder is 3 cm, while its volume is 9π cubic centimeters. Then the vertical distance, in cm, of the topmost point of the ball from the base of the cylinder is",
+      "correct_tita": "6",
+      "solution_md": "Cylinder volume 9π with height 3 gives r² = 3. The ball (radius 2) rests on the rim, so its centre is √(4 − 3) = 1 above the rim. The topmost point is at 3 + 1 + 2 = 6 cm."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 20,
+      "topic": "Geometry",
+      "subtopic": "Altitude to hypotenuse",
+      "qtype": "TITA",
+      "stem_md": "Let ABC be a right-angled triangle with BC as the hypotenuse. Lengths of AB and AC are 15 km and 20 km, respectively. The minimum possible time, in minutes, required to reach the hypotenuse from A at a speed of 30 km per hour is",
+      "correct_tita": "24",
+      "solution_md": "Shortest distance from A to BC is the altitude = 15 × 20/25 = 12 km. At 30 km/h that takes 24 min."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 21,
+      "topic": "Logs-Surds-Indices",
+      "subtopic": "Change of base",
+      "qtype": "MCQ",
+      "stem_md": "Suppose, $\\log_3 x = \\log_{12} y = a$, where $x, y$ are positive numbers. If $G$ is the geometric mean of $x$ and $y$, and $\\log_6 G$ is equal to",
+      "options": [
+        "$\\sqrt{a}$",
+        "$2a$",
+        "$a/2$",
+        "$a$"
+      ],
+      "correct_option": 3,
+      "solution_md": "x = 3^a and y = 12^a, so G = √(xy) = (36)^(a/2) = 6^a. log₆G = a."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 22,
+      "topic": "Linear-Quadratic Equations",
+      "subtopic": "Reducing powers",
+      "qtype": "MCQ",
+      "stem_md": "If $x + 1 = x^2$ and $x > 0$, then $2x^4$ is",
+      "options": [
+        "$6 + 4\\sqrt{5}$",
+        "$3 + 3\\sqrt{5}$",
+        "$5 + 3\\sqrt{5}$",
+        "$7 + 3\\sqrt{5}$"
+      ],
+      "correct_option": 3,
+      "solution_md": "x² = x + 1 gives x⁴ = (x + 1)² = 3x + 2, so 2x⁴ = 6x + 4. With x = (1 + √5)/2 this is 7 + 3√5."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 23,
+      "topic": "Logs-Surds-Indices",
+      "subtopic": "Change of base",
+      "qtype": "MCQ",
+      "stem_md": "The value of $\\log_{0.008}\\sqrt{5} + \\log_{\\sqrt{3}} 81 - 7$ is equal to",
+      "options": [
+        "1/3",
+        "2/3",
+        "5/6",
+        "7/6"
+      ],
+      "correct_option": 2,
+      "solution_md": "log₀.₀₀₈ √5: 0.008 = 5⁻³ and √5 = 5^(1/2), so it equals −1/6. log_√3 81 = 8. Total: −1/6 + 8 − 7 = 5/6."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 24,
+      "topic": "Logs-Surds-Indices",
+      "subtopic": "Exponential equations",
+      "qtype": "MCQ",
+      "stem_md": "If $9^{2x-1} - 81^{x-1} = 1944$, then $x$ is",
+      "options": [
+        "3",
+        "9/4",
+        "4/9",
+        "1/3"
+      ],
+      "correct_option": 1,
+      "solution_md": "9^(2x−1) = 3^(4x−2) and 81^(x−1) = 3^(4x−4), so 3^(4x−4)(9 − 1) = 1944, 3^(4x−4) = 243 = 3⁵. 4x = 9, x = 9/4."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 25,
+      "topic": "P&C",
+      "subtopic": "Bounded integer solutions",
+      "qtype": "MCQ",
+      "stem_md": "The number of solutions $(x, y, z)$ to the equation $x - y - z = 25$, where $x$, $y$, and $z$ are positive integers such that $x \\le 40$, $y \\le 12$, and $z \\le 12$ is",
+      "options": [
+        "101",
+        "99",
+        "87",
+        "105"
+      ],
+      "correct_option": 1,
+      "solution_md": "x = 25 + y + z ≤ 40 needs y + z ≤ 15 with y, z in 1..12. Total 144 pairs less those with y + z ≥ 16 (9 + 8 + ... + 1 = 45) gives 99."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 26,
+      "topic": "Inequalities-Modulus",
+      "subtopic": "Quadratic inequality",
+      "qtype": "TITA",
+      "stem_md": "For how many integers $n$, will the inequality $(n-5)(n-10) - 3(n-2) \\le 0$ be satisfied?",
+      "correct_tita": "11",
+      "solution_md": "Expanding: n² − 18n + 56 ≤ 0, i.e. (n − 4)(n − 14) ≤ 0, so n = 4, 5, ..., 14, which is 11 integers."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 27,
+      "topic": "Linear-Quadratic Equations",
+      "subtopic": "Discriminant",
+      "qtype": "TITA",
+      "stem_md": "If $f_1(x) = x^2 + 11x + n$ and $f_2(x) = x$, then the largest positive integer $n$ for which the equation $f_1(x) = f_2(x)$ has two distinct real roots is",
+      "correct_tita": "24",
+      "solution_md": "x² + 11x + n = x gives x² + 10x + n = 0. Two distinct roots need 100 − 4n > 0, so n < 25 and the largest integer is 24."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 28,
+      "topic": "Maxima-Minima",
+      "subtopic": "Minimising sum of squares",
+      "qtype": "TITA",
+      "stem_md": "If $a, b, c$, and $d$ are integers such that $a + b + c + d = 30$ then the minimum possible value of $(a-b)^2 + (a-c)^2 + (a-d)^2$ is",
+      "correct_tita": "2",
+      "solution_md": "The sum of squares of differences is smallest when a, b, c, d are as equal as possible: 8, 7, 7, 8 (sum 30). With a = 8: (1)² + (1)² + 0 = 2."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 29,
+      "topic": "P&C",
+      "subtopic": "Triangles from points",
+      "qtype": "TITA",
+      "stem_md": "Let AB, CD, EF, GH, and JK be five diameters of a circle with center at 0. In how many ways can three points be chosen out of A, B, C, D, E, F, G, H, J, K, and O so as to form a triangle?",
+      "correct_tita": "160",
+      "solution_md": "Of 11 points (10 on the circle + O), choose 3: C(11,3) = 165. Subtract the 5 collinear triples (each diameter with O): 165 − 5 = 160."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 30,
+      "topic": "Functions-Graphs",
+      "subtopic": "Modulus graph",
+      "qtype": "MCQ",
+      "stem_md": "The shortest distance of the point $\\left(\\frac{1}{2}, 1\\right)$ from the curve $y = |x-1| + |x+1|$ is",
+      "options": [
+        "1",
+        "0",
+        "$\\sqrt{2}$",
+        "$\\sqrt{\\frac{3}{2}}$"
+      ],
+      "correct_option": 0,
+      "solution_md": "For −1 ≤ x ≤ 1, |x − 1| + |x + 1| = 2, so the curve contains the flat segment y = 2 over [−1, 1]. The point (1/2, 1) is directly below it at distance 1, which is the shortest."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 31,
+      "topic": "Progressions",
+      "subtopic": "AP terms",
+      "qtype": "MCQ",
+      "stem_md": "If the square of the 7th term of an arithmetic progression with positive common difference equals the product of the 3rd and 17th terms, then the ratio of the first term to the common difference is",
+      "options": [
+        "2:3",
+        "3:2",
+        "3:4",
+        "4:3"
+      ],
+      "correct_option": 0,
+      "solution_md": "(a + 6d)² = (a + 2d)(a + 16d) gives 36d² + 12ad = 32d² + 18ad, so 4d² = 6ad, a/d = 2/3."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 32,
+      "topic": "P&C",
+      "subtopic": "Bounded distribution",
+      "qtype": "MCQ",
+      "stem_md": "In how many ways can 7 identical erasers be distributed among 4 kids in such a way that each kid gets at least one eraser but nobody gets more than 3 erasers?",
+      "options": [
+        "16",
+        "20",
+        "14",
+        "15"
+      ],
+      "correct_option": 0,
+      "solution_md": "Give each kid 1 first, leaving 3 erasers to share with at most 2 more each. Unrestricted: C(6,3) = 20, less the 4 cases where one kid gets all 3: 16."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 33,
+      "topic": "Functions-Graphs",
+      "subtopic": "Composition",
+      "qtype": "MCQ",
+      "stem_md": "$f(x) = \\frac{5x+2}{3x-5}$ and $g(x) = x^2 - 2x - 1$, then the value of $g(f(f(3)))$ is",
+      "options": [
+        "2",
+        "$\\frac{1}{3}$",
+        "6",
+        "$\\frac{2}{3}$"
+      ],
+      "correct_option": 0,
+      "solution_md": "f(3) = 17/4, f(17/4) = (85/4 + 2)/(51/4 − 5) = 93/31 = 3. g(3) = 9 − 6 − 1 = 2."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 34,
+      "topic": "Progressions",
+      "subtopic": "AP sum",
+      "qtype": "MCQ",
+      "stem_md": "Let $a_1, a_2, \\ldots, a_{3n}$ be an arithmetic progression with $a_1 = 3$ and $a_2 = 7$. If $a_1 + a_2 + \\ldots + a_{3n} = 1830$, then what is the smallest positive integer $m$ such that $m(a_1 + a_2 + \\ldots + a_n) > 1830$?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11"
+      ],
+      "correct_option": 1,
+      "solution_md": "d = 4. Sum of 3n terms = 1830: with k = 3n, k(2·3 + 4(k − 1))/2 = 1830 gives 2k² + k − 1830 = 0, k = 30, n = 10. Sum of the first 10 terms = 5(6 + 36) = 210. 210m > 1830 so m > 8.7, m = 9."
+    }
+  ]
+}

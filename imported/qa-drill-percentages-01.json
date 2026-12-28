@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "paper": {
+    "title": "QA Drill – Percentages 01",
+    "source": "custom",
+    "section_time_seconds": 1200
+  },
+  "stimuli": [],
+  "questions": [
+    {
+      "section": "QA",
+      "order_in_section": 1,
+      "topic": "Percentages",
+      "subtopic": "Successive changes",
+      "qtype": "MCQ",
+      "stem_md": "A city bus operator raised all its fares by 25%, after which the number of passengers fell by 12%. If every passenger pays the same fare, by what percentage did the operator's fare revenue change?",
+      "options": [
+        "Increased by 13%",
+        "Increased by 10%",
+        "Increased by 16%",
+        "Decreased by 3%"
+      ],
+      "correct_option": 1,
+      "solution_md": "Revenue = fare × passengers, so multiply the factors.\n\n1.25 × 0.88 = 1.10, which is a 10% increase.\n\nTrap: 25 − 12 = 13 ignores the cross term of −3%."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 2,
+      "topic": "Percentages",
+      "subtopic": "Change of base",
+      "qtype": "MCQ",
+      "stem_md": "At a logistics firm, the number of contract workers is 60% more than the number of permanent workers. The firm wants the two groups to be equal in size, without hiring or removing anyone, by making some contract workers permanent. What percentage of the contract workers must be made permanent?",
+      "options": [
+        "37.5%",
+        "30%",
+        "23.08% (approximately)",
+        "18.75%"
+      ],
+      "correct_option": 3,
+      "solution_md": "Let permanent = 100 and contract = 160.\n\nThe total is 260, so each group must be 130. That means 30 workers move.\n\nRequired percentage = 30/160 = 18.75%.\n\nTraps: 30/100 = 30% uses the wrong base, and 60/160 = 37.5% moves the whole gap instead of half of it."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 3,
+      "topic": "Percentages",
+      "subtopic": "Elections and votes",
+      "qtype": "TITA",
+      "stem_md": "In a housing society election with two candidates, 20% of the registered members did not vote, and 5% of the votes cast were declared invalid. The winner received 55% of the valid votes and won by 114 votes. How many registered members does the society have?",
+      "correct_tita": "1500",
+      "tita_alternatives": [
+        "1500.0",
+        "1,500"
+      ],
+      "solution_md": "Valid votes = 0.80 × 0.95 = 0.76 of the members.\n\nThe winning margin is 55% − 45% = 10% of the valid votes, which is 0.076 of the members.\n\nMembers = 114/0.076 = 1500."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 4,
+      "topic": "Percentages",
+      "subtopic": "Income, expenditure and savings",
+      "qtype": "MCQ",
+      "stem_md": "Meera saves 25% of her monthly income. Rent makes up 40% of her monthly expenditure. This year her income rose by 20%, her rent rose by 10%, and her savings rose by 32%. By what percentage did her expenditure on items other than rent increase?",
+      "options": [
+        "20%",
+        "16%",
+        "22%",
+        "$26\\frac{2}{3}$%"
+      ],
+      "correct_option": 0,
+      "solution_md": "Let income = 100. Then savings = 25, expenditure = 75, rent = 30 and other items = 45.\n\nNew income = 120 and new savings = 25 × 1.32 = 33, so new expenditure = 87.\n\nNew rent = 33, so other items = 87 − 33 = 54.\n\nIncrease = 9/45 = 20%.\n\nTraps: 16% is the rise in total expenditure, and 22% assumes rent and other items carry equal weight."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 5,
+      "topic": "Percentages",
+      "subtopic": "Water content and drying",
+      "qtype": "MCQ",
+      "stem_md": "A trader buys fresh mushrooms containing 90% water by weight at ₹108 per kg. He dries them until water makes up 20% of their weight. He then loses 10% of the dried mushrooms in handling and sells the rest. At what price per kg must he sell the dried mushrooms to make an overall profit of 25%?",
+      "options": [
+        "₹1080",
+        "₹1188",
+        "₹1200",
+        "₹1500"
+      ],
+      "correct_option": 2,
+      "solution_md": "Track the solids. 1 kg of fresh mushrooms has 0.1 kg of solids, which is 80% of the dried weight, so the dried weight = 0.1/0.8 = 0.125 kg.\n\nAfter the 10% loss, 0.1125 kg is left to sell.\n\nRequired revenue = 108 × 1.25 = ₹135.\n\nPrice = 135/0.1125 = ₹1200 per kg.\n\nTraps: ₹1080 ignores the handling loss, and ₹1188 adds 10% to the price instead of dividing by 0.9."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 6,
+      "topic": "Percentages",
+      "subtopic": "Pass marks",
+      "qtype": "TITA",
+      "stem_md": "Anu scored 32% of the maximum marks in an exam and failed by 18 marks. Had her score been 50% higher than it was, she would have cleared the pass mark by 30 marks. What percentage of the maximum marks is the pass mark?",
+      "correct_tita": "38",
+      "tita_alternatives": [
+        "38.0",
+        "38.00"
+      ],
+      "solution_md": "A score 50% higher means 1.5 × 32% = 48% of the maximum, not 82%.\n\nThe gap 48% − 32% = 16% of the maximum equals 18 + 30 = 48 marks, so the maximum = 300.\n\nPass mark = 96 + 18 = 114, and 114/300 = 38%.\n\nShortcut: 18 marks is 18/48 of 16% = 6%, so the pass mark = 32% + 6% = 38%."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 7,
+      "topic": "Percentages",
+      "subtopic": "Percentage of a group",
+      "qtype": "MCQ",
+      "stem_md": "Women make up 40% of the employees of a company. Of the women, 30% are engineers; of the men, 55% are engineers. The company now hires only women engineers until women make up exactly 40% of all its engineers. By what percentage does the total number of employees increase?",
+      "options": [
+        "6%",
+        "$13\\frac{1}{3}$%",
+        "$22\\frac{2}{9}$%",
+        "10%"
+      ],
+      "correct_option": 3,
+      "solution_md": "Let there be 100 employees. Women engineers = 30% of 40 = 12 and men engineers = 55% of 60 = 33.\n\nThe 33 men stay fixed and must become 60% of the engineers, so total engineers = 33/0.6 = 55.\n\nHires = 55 − 45 = 10, which is 10% of the 100 employees.\n\nTraps: 10/45 = $22\\frac{2}{9}$% is the rise in engineers, and 6% forgets that hiring also raises the total."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 8,
+      "topic": "Percentages",
+      "subtopic": "Price and consumption",
+      "qtype": "MCQ",
+      "stem_md": "A canteen spends a fixed amount on cooking oil every month. When the price of oil rose by 20%, the canteen could buy 6 kg less per month than before. The price then fell by 25% from this higher level. How many kilograms of oil can the canteen now buy per month?",
+      "options": [
+        "$33\\frac{1}{3}$",
+        "40",
+        "37.5",
+        "37.8"
+      ],
+      "correct_option": 1,
+      "solution_md": "With fixed spending, quantity varies inversely with price.\n\nA price factor of 6/5 makes the quantity 5/6 of the original. The drop of 1/6 equals 6 kg, so the original quantity = 36 kg.\n\nNet price factor = 1.2 × 0.75 = 0.9, so the new quantity = 36/0.9 = 40 kg.\n\nTraps: 37.5 raises 30 kg by 25%, and $33\\frac{1}{3}$ takes the original quantity as 6/0.2 = 30 kg."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 9,
+      "topic": "Percentages",
+      "subtopic": "Elections and vote transfer",
+      "qtype": "MCQ",
+      "stem_md": "In the first round of an election, candidates A, B and C received 25%, 40% and 35% of the votes respectively, and A was eliminated. In the second round, 20% of A's first-round voters did not vote, and the rest of them voted for either B or C. Also, 10% of B's first-round voters switched to C. All other first-round voters of B and C voted as before, and nobody else voted. C won the second round by a margin equal to 12% of the votes cast in that round. Of A's first-round voters who voted in the second round, what percentage voted for B?",
+      "options": [
+        "29%",
+        "23.2%",
+        "27.5%",
+        "71%"
+      ],
+      "correct_option": 0,
+      "solution_md": "Let the first-round votes = 100. A's voters: 5 abstain and 20 vote, so the second round has 95 votes.\n\nBefore A's voters are added, B has 40 − 4 = 36 and C has 35 + 4 = 39.\n\nMargin = 12% of 95 = 11.4, so B's total = (95 − 11.4)/2 = 41.8.\n\nB gained 41.8 − 36 = 5.8 from A's 20 voters, which is 29%.\n\nTraps: 27.5% takes the margin as 12% of 100, 23.2% divides by all 25 of A's voters, and 71% is C's share."
+    },
+    {
+      "section": "QA",
+      "order_in_section": 10,
+      "topic": "Percentages",
+      "subtopic": "Percentages with integer constraints",
+      "qtype": "TITA",
+      "stem_md": "A club had fewer than 1000 members, of whom exactly 36% were women. Exactly 25% of these women were life members. Some more women then joined the club, no men joined and nobody left, and women became exactly 44% of the membership. How many women joined?",
+      "correct_tita": "100",
+      "tita_alternatives": [
+        "100.0",
+        "100.00"
+      ],
+      "solution_md": "The number of men is fixed: 64% of the old total N equals 56% of the new total, so new total = (8/7)N and women joined = N/7.\n\n36% = 9/25, so N is a multiple of 25. N/7 must also be an integer, so N = 175m and the original women = 63m.\n\n25% of 63m must be an integer, so m is a multiple of 4. Since 175m < 1000, m = 4 and N = 700.\n\nWomen joined = 700/7 = 100.\n\nCheck: women go from 252 of 700 to 352 of 800, which is 44%."
+    }
+  ]
+}
