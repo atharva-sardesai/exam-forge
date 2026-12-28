@@ -12,6 +12,7 @@ import CatMarkdown from './CatMarkdown.jsx'
 const CatCalculator = lazy(() => import('./CatCalculator.jsx'))
 const CatAnalytics = lazy(() => import('./CatResults.jsx'))
 const CatPractice = lazy(() => import('./CatPractice.jsx'))
+const CatDrill = lazy(() => import('./CatDrill.jsx'))
 const CatAdmin = lazy(() => import('./CatAdmin.jsx'))
 const CatDashboard = lazy(() => import('./CatDashboard.jsx'))
 const CatRevisit = lazy(() => import('./CatRevisit.jsx'))
@@ -50,7 +51,7 @@ export function CatLibraryPage() {
   useEffect(() => {
     let alive = true
     Promise.all([
-      supabase.from('cat_papers').select('id,title,year,slot,source,section_time_seconds,created_at').order('created_at', { ascending: false }),
+      supabase.from('cat_papers').select('id,title,year,slot,source,reserve_for_mocks,section_time_seconds,created_at').order('created_at', { ascending: false }),
       supabase.from('cat_attempts').select('id,paper_id,started_at,current_section').is('finished_at', null).order('started_at', { ascending: false }),
       supabase.from('cat_attempts').select('id,paper_id,finished_at,total_score').not('finished_at', 'is', null).order('finished_at', { ascending: false }).limit(5),
       supabase.from('cat_admins').select('user_id').eq('user_id', user.id).limit(1),
@@ -62,16 +63,16 @@ export function CatLibraryPage() {
   return <Frame>
     <header className="border-b border-white/10 bg-[#10131b] px-4 py-4"><div className="mx-auto flex max-w-6xl items-center gap-4"><Link to="/" className={action}><ArrowLeft size={16} /> Exams</Link><h1 className="text-xl font-bold">CAT Practice</h1></div></header>
     <main className="mx-auto max-w-6xl px-4 py-7">
-      <div className="flex flex-wrap items-center justify-between gap-3"><h2 className="text-lg font-semibold">CAT Papers</h2><div className="flex flex-wrap gap-2"><Link to="/cat/analytics" className={action}><BarChart3 size={16} /> Analytics</Link><Link to="/cat/slow-log" className={action}><ListFilter size={16} /> Slow Log</Link>{state.admin ? <Link to="/cat/manage" className={action}>Edit CAT Bank</Link> : null}</div></div>
+      <div className="flex flex-wrap items-center justify-between gap-3"><h2 className="text-lg font-semibold">CAT Papers</h2><div className="flex flex-wrap gap-2"><Link to="/cat/drills/new" className={primary}><Play size={16} /> Build a drill</Link><Link to="/cat/analytics" className={action}><BarChart3 size={16} /> Analytics</Link><Link to="/cat/slow-log" className={action}><ListFilter size={16} /> Slow Log</Link>{state.admin ? <Link to="/cat/manage" className={action}>Edit CAT Bank</Link> : null}</div></div>
       {state.loading ? <p className="mt-5 text-slate-400">Loading papers...</p> : null}
       {state.error ? <Problem message={state.error} /> : null}
       {state.attempts.length ? <section className="mt-5 border-b border-white/10 pb-6"><h3 className="mb-3 font-semibold">Continue practice</h3><div className="grid gap-2 md:grid-cols-2">{state.attempts.map((attempt) => <Link key={attempt.id} to={`/cat/attempts/${attempt.id}`} aria-label={`Continue ${state.papers.find((paper) => paper.id === attempt.paper_id)?.title || 'CAT mock'}, ${attempt.current_section || 'complete'}`} className={`${panel} flex items-center justify-between gap-3 p-4 hover:border-blue-500`}><span>{state.papers.find((paper) => paper.id === attempt.paper_id)?.title || 'CAT mock'}<span className="ml-2 text-sm text-slate-400">{attempt.current_section || 'Complete'}</span></span><Play size={16} className="shrink-0 text-blue-300" /></Link>)}</div></section> : null}
       {!state.loading && !state.error && !state.papers.length ? <div className="mt-5 border-t border-white/10 py-12 text-center text-slate-400">No CAT papers are published yet.</div> : null}
       <div className="mt-5 grid gap-3 md:grid-cols-2">
         {state.papers.map((paper) => <div key={paper.id} className={`${panel} p-5`}>
-          <div className="flex items-start justify-between gap-3"><div><h3 className="text-lg font-bold">{paper.title}</h3><p className="mt-1 text-sm text-slate-400">{paper.source === 'PYQ' ? 'Past paper' : 'Custom'}{paper.year ? ` · ${paper.year}` : ''}{paper.slot ? ` · Slot ${paper.slot}` : ''}</p></div><span className="text-xs text-blue-200">3 sections</span></div>
+          <div className="flex items-start justify-between gap-3"><div><h3 className="text-lg font-bold">{paper.title}</h3><p className="mt-1 text-sm text-slate-400">{paper.source === 'PYQ' ? 'Past paper' : 'Custom'}{paper.year ? ` · ${paper.year}` : ''}{paper.slot ? ` · Slot ${paper.slot}` : ''}{paper.reserve_for_mocks ? ' · Reserved for mocks' : ''}</p></div><span className="text-xs text-blue-200">3 sections</span></div>
           <p className="mt-3 text-sm text-slate-400">{sectionTimeLabel(paper.section_time_seconds)} per section</p>
-          <div className="mt-5 flex flex-wrap gap-2"><Link className={primary} to={`/cat/papers/${paper.id}/instructions`}><Play size={16} /> Configure Mock</Link><Link className={action} to={`/cat/papers/${paper.id}/practice`}>Practice Modes</Link></div>
+          <div className="mt-5 flex flex-wrap gap-2"><Link className={primary} to={`/cat/papers/${paper.id}/instructions`}><Play size={16} /> Configure Mock</Link>{!paper.reserve_for_mocks ? <Link className={action} to={`/cat/papers/${paper.id}/practice`}>Practice Modes</Link> : null}</div>
         </div>)}
       </div>
       {state.recent.length ? <section className="mt-8 border-t border-white/10 pt-5"><h2 className="mb-3 text-lg font-semibold">Recent Results</h2><div className="divide-y divide-white/10">{state.recent.map((attempt) => <Link key={attempt.id} to={`/cat/results/${attempt.id}`} className="flex items-center justify-between gap-3 py-3 text-sm hover:text-blue-200"><span className="min-w-0 truncate">{state.papers.find((paper) => paper.id === attempt.paper_id)?.title || 'CAT mock'} <span className="ml-2 text-slate-400">{new Intl.DateTimeFormat(undefined, { dateStyle: 'medium' }).format(new Date(attempt.finished_at))}</span></span><strong className="shrink-0">{attempt.total_score} marks</strong></Link>)}</div></section> : null}
@@ -363,6 +364,7 @@ export default function CatMode({ screen }) {
   if (screen === 'library') return <CatLibraryPage />
   if (screen === 'instructions') return <CatInstructionsPage />
   if (screen === 'practice') return <Suspense fallback={<Loading />}><CatPractice /></Suspense>
+  if (screen === 'drill') return <Suspense fallback={<Loading />}><CatDrill /></Suspense>
   if (screen === 'admin' || screen === 'admin-paper') return <Suspense fallback={<Loading />}><CatAdmin screen={screen === 'admin-paper' ? 'paper' : 'bank'} /></Suspense>
   if (screen === 'analytics') return <Suspense fallback={<Loading />}><CatDashboard /></Suspense>
   if (screen === 'revisit') return <Suspense fallback={<Loading />}><CatRevisit /></Suspense>

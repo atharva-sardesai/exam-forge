@@ -1,4 +1,4 @@
-const drillModes = new Set(['topic_speed', 'dilr_set', 'rc'])
+const drillModes = new Set(['topic_speed', 'dilr_set', 'rc', 'tag_drill'])
 const modes = new Set(['full_mock', 'sectional', ...drillModes])
 
 export function createCatAttemptSettings(mode, overrides = {}) {
@@ -20,8 +20,8 @@ export function createCatAttemptSettings(mode, overrides = {}) {
       (!Number.isInteger(overrides.hardQuestionCapMs) || overrides.hardQuestionCapMs <= 0 || mode !== 'topic_speed')) {
     throw new Error('Hard question cap is only available for Topic Speed')
   }
-  if (overrides.untimed && !['dilr_set', 'rc'].includes(mode)) {
-    throw new Error('Untimed practice is only available for sets and passages')
+  if (overrides.untimed && !['dilr_set', 'rc', 'tag_drill'].includes(mode)) {
+    throw new Error('Untimed practice is only available for drills and passages')
   }
   if (overrides.untimed && !allowEarlySectionSubmit) {
     throw new Error('Untimed practice must allow manual finish')

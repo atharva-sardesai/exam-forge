@@ -58,3 +58,21 @@ test('mock log CSV has exact columns and safely quotes lesson and source', () =>
   assert.equal(csv.trim().split('\r\n').length, 2)
   assert.ok(mockLogCsv([{ ...history[0], keyLesson: '=HYPERLINK("bad")' }]).includes("'=HYPERLINK"))
 })
+
+test('topic analytics separate PYQ and Generated accuracy and time', () => {
+  const pyq = { ...qa, id: 'pyq-q', paper_id: 'pyq' }
+  const generated = { ...qa, id: 'generated-q', paper_id: 'generated' }
+  const attempt = { id: 'cross', mode: 'tag_drill', paper_id: null, finished_at: '2026-12-28T10:00:00Z',
+    runtime_state: { questions: [pyq, generated] } }
+  const answers = [
+    { attempt_id: 'cross', question_id: 'pyq-q', question_snapshot: pyq, final_status: 'ANSWERED', answer_given: 1, time_spent_ms: 60_000 },
+    { attempt_id: 'cross', question_id: 'generated-q', question_snapshot: generated, final_status: 'ANSWERED', answer_given: 0, time_spent_ms: 120_000 },
+  ]
+  const result = buildCatAnalytics([attempt], answers, [{ id: 'pyq', source: 'PYQ' }, { id: 'generated', source: 'custom' }])
+  const topic = result.topics.find((item) => item.key === 'QA:Percentages')
+  assert.equal(topic.bySource.PYQ.accuracyPercent, 100)
+  assert.equal(topic.bySource.PYQ.averageTimeMs, 60_000)
+  assert.equal(topic.bySource.Generated.accuracyPercent, 0)
+  assert.equal(topic.bySource.Generated.averageTimeMs, 120_000)
+  assert.equal(result.history.length, 0)
+})

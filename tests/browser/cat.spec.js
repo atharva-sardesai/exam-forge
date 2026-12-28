@@ -34,7 +34,7 @@ async function mockCat(page, store, content = {}) {
     const method = route.request().method()
     if (url.pathname.includes('/rest/v1/profiles')) return route.fulfill({ json: { id: userId, display_name: 'CAT Tester', email: user.email } })
     if (url.pathname.includes('/auth/v1/user')) return route.fulfill({ json: user })
-    if (url.pathname.includes('/rest/v1/cat_papers')) return route.fulfill({ json: url.searchParams.has('id') ? content.paper || paper : [content.paper || paper] })
+    if (url.pathname.includes('/rest/v1/cat_papers')) return route.fulfill({ json: url.searchParams.has('id') ? content.paper || paper : content.papers || [content.paper || paper] })
     if (url.pathname.includes('/rest/v1/cat_questions')) return route.fulfill({ json: content.questions || questions })
     if (url.pathname.includes('/rest/v1/cat_stimuli')) return route.fulfill({ json: content.stimuli || stimuli })
     if (url.pathname.includes('/rest/v1/cat_attempts')) {
@@ -285,4 +285,40 @@ test('DILR set and RC passage drills use per-group clocks and manual finish', as
   await page.getByRole('button', { name: 'Finish now' }).click()
   await page.getByRole('button', { name: 'View Completion' }).click()
   await expect(page).toHaveURL(new RegExp(`/cat/results/${attemptId}$`))
+})
+
+test('tag drill draws across papers but excludes reserved and wrong questions', async ({ page }) => {
+  const store = { responses: [{ attempt_id: 'past', question_id: 'q2', is_correct: false }] }
+  const pyqId = 'dddddddd-dddd-4ddd-8ddd-dddddddddddd'
+  const reservedId = 'eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee'
+  await mockCat(page, store, {
+    papers: [
+      { ...paper, reserve_for_mocks: false },
+      { id: pyqId, title: 'CAT PYQ', source: 'PYQ', reserve_for_mocks: false },
+      { id: reservedId, title: 'Reserved mock', source: 'PYQ', reserve_for_mocks: true },
+    ],
+    questions: [practiceQuestions[3], practiceQuestions[4],
+      { ...practiceQuestions[4], id: 'q3', paper_id: pyqId },
+      { ...practiceQuestions[4], id: 'q-reserved', paper_id: reservedId }],
+    stimuli: [],
+  })
+  await page.goto('/cat/drills/new')
+  await expect(page.getByRole('heading', { name: 'Build a drill' })).toBeVisible()
+  await expect(page.getByText('2 questions match')).toBeVisible()
+  await page.getByRole('button', { name: 'Start drill' }).click()
+  await expect(page).toHaveURL(new RegExp(`/cat/attempts/${attemptId}$`))
+  expect(store.attempt.mode).toBe('tag_drill')
+  expect(store.attempt.paper_id).toBeNull()
+  expect(store.attempt.runtime_state.questions.map((item) => item.id)).toEqual(['q1', 'q3'])
+  await expect(page.getByText('Compute 42')).toBeVisible()
+})
+
+test('reserved papers stay available as mocks but not per-paper practice', async ({ page }) => {
+  await mockCat(page, {}, { paper: { ...paper, reserve_for_mocks: true } })
+  await page.goto('/cat')
+  await expect(page.getByRole('link', { name: 'Configure Mock' })).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Practice Modes' })).toHaveCount(0)
+  await page.goto(`/cat/papers/${paperId}/practice`)
+  await expect(page.getByRole('alert')).toContainText('reserved for mocks')
+  await expect(page.getByRole('button', { name: /Start Sectional/ })).toHaveCount(0)
 })

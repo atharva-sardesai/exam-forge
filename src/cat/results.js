@@ -29,6 +29,8 @@ export function buildCatResult(attempt, savedRows = []) {
       section: question.section,
       order: question.order_in_section,
       topic: displayQuestion.topic || 'Uncategorized',
+      paperId: displayQuestion.paper_id || question.paper_id || attempt.paper_id,
+      source: displayQuestion.source || question.source || null,
       stem_md: displayQuestion.stem_md || '',
       qtype: question.qtype,
       options: displayQuestion.options || null,

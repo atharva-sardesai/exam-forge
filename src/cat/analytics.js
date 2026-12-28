@@ -46,15 +46,21 @@ export function buildCatAnalytics(attempts = [], responses = [], papers = []) {
       if (!item.id || !CAT_SECTIONS.includes(item.section) || !byId.has(item.id)) continue
       const key = `${item.section}:${item.topic}`
       if (!topics.has(key)) topics.set(key, { key, section: item.section, topic: item.topic,
-        questions: 0, attempted: 0, correct: 0, timeMs: 0, trend: [] })
+        questions: 0, attempted: 0, correct: 0, timeMs: 0, trend: [],
+        bySource: { PYQ: { questions: 0, attempted: 0, correct: 0, timeMs: 0 }, Generated: { questions: 0, attempted: 0, correct: 0, timeMs: 0 } } })
       const group = topics.get(key)
+      const origin = item.source || paperNames.get(item.paperId || attempt.paper_id)?.source
+      const bucket = origin === 'PYQ' ? group.bySource.PYQ : origin === 'custom' ? group.bySource.Generated : null
       if (!daily.has(key)) daily.set(key, { attempted: 0, correct: 0 })
       const point = daily.get(key)
       group.questions += 1
       group.timeMs += item.timeSpentMs
+      if (bucket) { bucket.questions += 1; bucket.timeMs += item.timeSpentMs }
       if (item.attempted) {
         group.attempted += 1
         point.attempted += 1
+        if (bucket) bucket.attempted += 1
+        if (bucket && item.isCorrect) bucket.correct += 1
         if (item.isCorrect) { group.correct += 1; point.correct += 1 }
       }
     }
@@ -74,6 +80,10 @@ export function buildCatAnalytics(attempts = [], responses = [], papers = []) {
     }
   }
   const topicRows = [...topics.values()].map((row) => ({ ...row,
+    bySource: Object.fromEntries(Object.entries(row.bySource).map(([source, bucket]) => [source, { ...bucket,
+      accuracyPercent: bucket.attempted ? bucket.correct / bucket.attempted * 100 : 0,
+      averageTimeMs: bucket.questions ? bucket.timeMs / bucket.questions : 0,
+    }])),
     accuracyPercent: row.attempted ? row.correct / row.attempted * 100 : 0,
     attemptRatePercent: row.questions ? row.attempted / row.questions * 100 : 0,
     averageTimeMs: row.questions ? row.timeMs / row.questions : 0,

@@ -998,6 +998,7 @@ const router = createBrowserRouter([{
     { index: true, element: protectedPage(<Dashboard />) },
     { path: 'exams', element: protectedPage(<Dashboard />) },
     { path: 'cat', element: protectedPage(<CatPage screen="library" />) },
+    { path: 'cat/drills/new', element: protectedPage(<CatPage screen="drill" />) },
     { path: 'cat/papers/:paperId/instructions', element: protectedPage(<CatPage screen="instructions" />) },
     { path: 'cat/papers/:paperId/practice', element: protectedPage(<CatPage screen="practice" />) },
     { path: 'cat/manage', element: protectedPage(<CatPage screen="admin" />) },

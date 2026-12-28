@@ -6,6 +6,7 @@ export const PRACTICE_MODES = Object.freeze({
   topic_speed: 'Topic Speed',
   dilr_set: 'DILR Sets',
   rc: 'RC Passages',
+  tag_drill: 'Build a drill',
 })
 
 export function setTargetBand(elapsedMs) {
