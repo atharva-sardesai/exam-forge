@@ -4,10 +4,10 @@ import { buildCatResult, buildSlowLog, formatElapsedMs, timeBand } from '../src/
 
 const questions = [
   { id: 'v1', section: 'VARC', order_in_section: 1, qtype: 'MCQ', stem_md: 'Reading', options: ['A', 'B', 'C', 'D'], correct_option: 1, topic: 'RC' },
-  { id: 'd1', section: 'DILR', order_in_section: 1, qtype: 'MCQ', stem_md: 'Set', options: ['A', 'B', 'C', 'D'], correct_option: 0 },
-  { id: 'q1', section: 'QA', order_in_section: 1, qtype: 'TITA', stem_md: 'Compute', correct_tita: '12.5', topic: 'Averages' },
+  { id: 'd1', section: 'DILR', order_in_section: 1, qtype: 'MCQ', stem_md: 'Set', options: ['A', 'B', 'C', 'D'], correct_option: 0, stimulus_id: 'set-1', solution_md: 'Read the set table.' },
+  { id: 'q1', section: 'QA', order_in_section: 1, qtype: 'TITA', stem_md: 'Compute', correct_tita: '12.5', topic: 'Averages', solution_md: 'Divide 25 by 2.' },
 ]
-const attempt = { id: 'a1', finished_at: '2026-12-28T12:00:00.000Z', runtime_state: { paper: { title: 'Mock 1' }, questions } }
+const attempt = { id: 'a1', finished_at: '2026-12-28T12:00:00.000Z', runtime_state: { paper: { title: 'Mock 1' }, questions, stimuli: [{ id: 'set-1', title: 'Set table', body_md: 'Read the rows.' }] } }
 const rows = [
   { attempt_id: 'a1', question_id: 'v1', question_snapshot: questions[0], final_status: 'ANSWERED', answer_given: 1, is_correct: true, time_spent_ms: 89_999, visit_count: 2 },
   { attempt_id: 'a1', question_id: 'd1', question_snapshot: questions[1], final_status: 'ANSWERED_MARKED_FOR_REVIEW', answer_given: 2, is_correct: false, time_spent_ms: 95_000, visit_count: 1 },
@@ -35,6 +35,11 @@ test('scorecard derives score, accuracy, time, visits, and ordered question rows
   assert.deepEqual(result.items.map((item) => item.id), ['v1', 'd1', 'q1'])
   assert.deepEqual(result.items.map((item) => item.visitCount), [2, 1, 3])
   assert.deepEqual(result.items.map((item) => item.band), ['green', 'amber', 'red'])
+  assert.deepEqual(result.items.map((item) => item.correctAnswer), [1, 0, '12.5'])
+  assert.equal(result.items[0].solutionMd, '')
+  assert.equal(result.items[1].solutionMd, 'Read the set table.')
+  assert.equal(result.items[1].stimulus.title, 'Set table')
+  assert.equal(result.items[2].solutionMd, 'Divide 25 by 2.')
 })
 
 test('slow log includes over-two-minute questions and wrong time sinks only', () => {

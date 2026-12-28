@@ -17,6 +17,8 @@ export function buildCatResult(attempt, savedRows = []) {
   const questions = Array.isArray(attempt?.runtime_state?.questions)
     ? attempt.runtime_state.questions
     : savedRows.map((row) => row.question_snapshot).filter(Boolean)
+  const stimuli = new Map((Array.isArray(attempt?.runtime_state?.stimuli) ? attempt.runtime_state.stimuli : [])
+    .map((item) => [item.id, item]))
   const rows = new Map(savedRows.map((row) => [row.question_id, row]))
   const responses = Object.fromEntries(questions.map((question) => [question.id, rows.get(question.id) || {}]))
   const score = scoreCatAttempt(questions, responses)
@@ -34,6 +36,13 @@ export function buildCatResult(attempt, savedRows = []) {
       stem_md: displayQuestion.stem_md || '',
       qtype: question.qtype,
       options: displayQuestion.options || null,
+      correctAnswer: question.qtype === 'MCQ'
+        ? question.correct_option ?? displayQuestion.correct_option ?? null
+        : question.correct_tita ?? displayQuestion.correct_tita ?? null,
+      solutionMd: displayQuestion.solution_md || question.solution_md || '',
+      imageUrls: Array.isArray(displayQuestion.image_urls) ? displayQuestion.image_urls
+        : Array.isArray(question.image_urls) ? question.image_urls : [],
+      stimulus: stimuli.get(displayQuestion.stimulus_id || question.stimulus_id) || null,
       status: response.final_status || 'NOT_VISITED',
       answer: response.answer_given ?? null,
       isCorrect: scored.isCorrect,

@@ -56,12 +56,12 @@ function resultLabel(item) {
   return item.isCorrect ? 'Correct' : 'Wrong'
 }
 
-function answerLabel(item) {
-  if (item.answer === null) return 'None'
-  if (item.qtype === 'MCQ' && Number.isInteger(item.answer)) {
-    return `${String.fromCharCode(65 + item.answer)}. ${item.options?.[item.answer] || ''}`.trim()
+function AnswerDisplay({ item, answer }) {
+  if (answer == null || answer === '') return <span className="text-slate-400">None</span>
+  if (item.qtype === 'MCQ' && Number.isInteger(answer) && answer >= 0 && answer < 4) {
+    return <div className="flex min-w-0 items-start gap-2"><strong>{`${String.fromCharCode(65 + answer)}. `}</strong><CatMarkdown className="min-w-0 [&_p]:!my-0">{item.options?.[answer] || ''}</CatMarkdown></div>
   }
-  return String(item.answer)
+  return <span className="break-words font-mono">{String(answer)}</span>
 }
 
 function visitsLabel(count) {
@@ -127,7 +127,14 @@ export function CatResultsPage() {
       <section aria-label="Time per question"><div className="flex flex-wrap items-end justify-between gap-2"><div><h2 className="text-lg font-semibold">Time per question</h2><p className="text-sm text-slate-400">Cumulative time across visits; select a row to see the question.</p></div><div className="flex flex-wrap gap-2 text-xs"><TimeBadge band="green" ms={89_000} /><TimeBadge band="amber" ms={90_000} /><TimeBadge band="orange" ms={120_000} /><TimeBadge band="red" ms={181_000} /></div></div>
         <div className="mt-4 divide-y divide-white/10 border-y border-white/10">{result.items.map((item) => <details key={item.id} id={`question-${item.id}`} className="group scroll-mt-4 py-1"><summary className="grid cursor-pointer list-none grid-cols-[minmax(0,1fr)_auto] items-center gap-3 rounded px-2 py-3 hover:bg-white/5 sm:grid-cols-[70px_minmax(0,1fr)_95px_70px_60px]">
           <span className="hidden text-sm font-bold text-blue-200 sm:block">{item.section} {item.order}</span><span className="min-w-0"><span className="block truncate text-sm font-semibold sm:hidden">{item.section} {item.order} · {item.topic}</span><span className="hidden truncate text-sm font-semibold sm:block">{item.topic}</span><span className="block truncate text-xs text-slate-400">{item.stem_md}</span><span className="block text-xs text-slate-500 sm:hidden">{resultLabel(item)} · {visitsLabel(item.visitCount)} · {item.marks > 0 ? '+' : ''}{item.marks} marks</span></span><span className="hidden text-xs text-slate-300 sm:block">{resultLabel(item)}</span><span className="hidden text-xs text-slate-400 sm:block">{visitsLabel(item.visitCount)}</span><TimeBadge band={item.band} ms={item.timeSpentMs} />
-        </summary><div className="space-y-2 px-3 pb-5 pt-1"><CatMarkdown>{item.stem_md}</CatMarkdown><p className="text-sm text-slate-400">{resultLabel(item)} · {item.marks > 0 ? '+' : ''}{item.marks} marks · {visitsLabel(item.visitCount)} · Saved answer: {answerLabel(item)}</p></div></details>)}</div>
+        </summary><div className="max-w-4xl space-y-4 px-3 pb-5 pt-1">
+          {item.stimulus ? <details className="border-b border-white/10 pb-3"><summary className="cursor-pointer py-2 text-sm font-semibold text-blue-200">View passage / set{item.stimulus.title ? `: ${item.stimulus.title}` : ''}</summary><CatMarkdown>{item.stimulus.body_md}</CatMarkdown>{(item.stimulus.image_urls || []).map((url) => <img key={url} src={url} alt="Passage illustration" loading="lazy" className="my-3 max-h-[70vh] max-w-full rounded border border-white/10 object-contain" />)}</details> : null}
+          <CatMarkdown>{item.stem_md}</CatMarkdown>
+          {item.imageUrls.map((url) => <img key={url} src={url} alt="Question illustration" loading="lazy" className="my-3 max-h-[70vh] max-w-full rounded border border-white/10 object-contain" />)}
+          <p className="text-sm text-slate-400">{resultLabel(item)} · {item.marks > 0 ? '+' : ''}{item.marks} marks · {visitsLabel(item.visitCount)}</p>
+          <div className="grid gap-4 border-t border-white/10 pt-4 text-sm sm:grid-cols-2"><div role="group" aria-label="Your answer"><div className="mb-1 text-xs font-semibold text-slate-400">Your answer</div><div className={item.attempted ? item.isCorrect ? 'text-emerald-300' : 'text-red-300' : 'text-slate-300'}><AnswerDisplay item={item} answer={item.answer} /></div></div><div role="group" aria-label="Correct answer"><div className="mb-1 text-xs font-semibold text-slate-400">Correct answer</div><div className="text-emerald-300"><AnswerDisplay item={item} answer={item.correctAnswer} /></div></div></div>
+          <div className="border-t border-white/10 pt-4"><h3 className="text-sm font-semibold text-blue-200">Explanation</h3>{item.solutionMd.trim() ? <CatMarkdown>{item.solutionMd}</CatMarkdown> : <p className="mt-2 text-sm text-slate-400">No explanation was included with this question.</p>}</div>
+        </div></details>)}</div>
       </section>
     </> : null}
   </Frame>

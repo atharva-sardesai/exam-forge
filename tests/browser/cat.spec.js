@@ -158,21 +158,36 @@ test('CAT library lists available papers and unfinished attempts', async ({ page
 
 test('CAT results and slow log show stored timing, visits, and topic filtering', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
+  const reviewQuestions = questions.map((question) => question.id === 'q1' ? { ...question, solution_md: '6 × 7 = 42.' } : question)
   const store = {
-    attempt: { id: attemptId, paper_id: paperId, started_at: '2026-12-28T10:00:00Z', finished_at: '2026-12-28T12:00:00Z', total_score: 5, runtime_state: { paper: { title: paper.title }, questions } },
+    attempt: { id: attemptId, paper_id: paperId, started_at: '2026-12-28T10:00:00Z', finished_at: '2026-12-28T12:00:00Z', total_score: 5, runtime_state: { paper: { title: paper.title }, questions: reviewQuestions, stimuli } },
     responses: [
       { attempt_id: attemptId, question_id: 'v1', question_snapshot: { ...questions[0], topic: 'RC' }, final_status: 'ANSWERED', answer_given: 1, is_correct: true, marks: 3, time_spent_ms: 40_000, visit_count: 2 },
       { attempt_id: attemptId, question_id: 'v2', question_snapshot: { ...questions[1], topic: 'RC' }, final_status: 'ANSWERED', answer_given: 1, is_correct: false, marks: -1, time_spent_ms: 100_000, visit_count: 1 },
       { attempt_id: attemptId, question_id: 'd1', question_snapshot: { ...questions[2], topic: 'Tables-Charts' }, final_status: 'ANSWERED', answer_given: 2, is_correct: true, marks: 3, time_spent_ms: 135_000, visit_count: 3 },
-      { attempt_id: attemptId, question_id: 'q1', question_snapshot: { ...questions[3], topic: 'Averages' }, final_status: 'NOT_ANSWERED', answer_given: null, is_correct: null, marks: 0, time_spent_ms: 10_000, visit_count: 1 },
+      { attempt_id: attemptId, question_id: 'q1', question_snapshot: { ...reviewQuestions[3], topic: 'Averages' }, final_status: 'NOT_ANSWERED', answer_given: null, is_correct: null, marks: 0, time_spent_ms: 10_000, visit_count: 1 },
     ],
   }
   await mockCat(page, store)
   await page.goto(`/cat/results/${attemptId}`)
   await expect(page.getByRole('heading', { name: 'Scorecard' })).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Time per question' }).locator('details')).toHaveCount(4)
+  await expect(page.getByRole('region', { name: 'Time per question' }).locator('details[id^="question-"]')).toHaveCount(4)
   await expect(page.getByRole('region', { name: 'Time per question' }).getByText('02:15')).toBeVisible()
   await expect(page.getByRole('region', { name: 'Time per question' }).getByText('3 visits', { exact: false }).first()).toBeVisible()
+  const wrong = page.locator('#question-v2')
+  await wrong.locator('summary').click()
+  await expect(wrong.getByRole('group', { name: 'Your answer' })).toContainText('B. Beta')
+  await expect(wrong.getByRole('group', { name: 'Correct answer' })).toContainText('A. Alpha')
+  await expect(wrong).toContainText('No explanation was included with this question.')
+  const numeric = page.locator('#question-q1')
+  await numeric.locator('summary').click()
+  await expect(numeric.getByRole('group', { name: 'Your answer' })).toContainText('None')
+  await expect(numeric.getByRole('group', { name: 'Correct answer' })).toContainText('42')
+  await expect(numeric).toContainText('6 × 7 = 42.')
+  const setReview = page.locator('#question-d1')
+  await setReview.locator(':scope > summary').click()
+  await setReview.getByText('View passage / set: Data table').click()
+  await expect(setReview.getByRole('table')).toBeVisible()
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
   if (process.env.CAT_RESULTS_SCREENSHOT) await page.screenshot({ path: process.env.CAT_RESULTS_SCREENSHOT, fullPage: true })
   await page.getByRole('link', { name: 'Slow Log' }).click()
@@ -186,7 +201,7 @@ test('CAT results and slow log show stored timing, visits, and topic filtering',
   await page.getByRole('link', { name: /CAT Test Mock · VARC 2/ }).click()
   await expect(page).toHaveURL(new RegExp(`/cat/results/${attemptId}#question-v2$`))
   await expect(page.locator('#question-v2')).toHaveAttribute('open', '')
-  await expect(page.locator('#question-v2')).toContainText('Saved answer: B. Beta')
+  await expect(page.locator('#question-v2').getByRole('group', { name: 'Your answer' })).toContainText('B. Beta')
   await page.setViewportSize({ width: 1280, height: 800 })
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
   if (process.env.CAT_RESULTS_DESKTOP_SCREENSHOT) await page.screenshot({ path: process.env.CAT_RESULTS_DESKTOP_SCREENSHOT, fullPage: true })
