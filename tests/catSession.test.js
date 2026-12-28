@@ -25,6 +25,22 @@ test('invalid questions are skipped without losing valid sections', () => {
   assert.throws(() => createCatSession(paper, questions.filter((question) => question.section !== 'QA'), stimuli, settings, 1000), /QA/)
 })
 
+test('full mocks and sectionals inherit each paper\'s section duration', () => {
+  for (const seconds of [3600, 2400]) {
+    const timedPaper = { ...paper, section_time_seconds: seconds }
+    const mock = createCatSession(timedPaper, questions, stimuli, createCatAttemptSettings('full_mock'), 1000)
+    assert.equal(mock.settings.sectionTimeSeconds, seconds)
+    assert.equal(mock.sectionDeadlineAt, new Date(1000 + seconds * 1000).toISOString())
+    assert.deepEqual(mock.sectionOrder, ['VARC', 'DILR', 'QA'])
+
+    const sectional = createCatSession(timedPaper, questions.filter((question) => question.section === 'QA'), [],
+      createCatAttemptSettings('sectional', { mode: 'sectional', sectionOrder: ['QA'] }), 1000)
+    assert.equal(sectional.settings.sectionTimeSeconds, seconds)
+    assert.equal(sectional.sectionDeadlineAt, new Date(1000 + seconds * 1000).toISOString())
+    assert.deepEqual(sectional.sectionOrder, ['QA'])
+  }
+})
+
 test('palette navigation drops a draft and preserves cumulative visit time', () => {
   let state = start()
   assert.equal(responseFor(state, 'v1').final_status, CAT_STATUS.NOT_ANSWERED)

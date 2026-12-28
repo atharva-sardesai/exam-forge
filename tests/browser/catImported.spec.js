@@ -1,5 +1,6 @@
 import { expect, test } from '@playwright/test'
 import { createClient } from '@supabase/supabase-js'
+import { randomUUID } from 'node:crypto'
 import { readFileSync } from 'node:fs'
 
 test.skip(!process.env.CAT_LIVE_IMPORT_SMOKE, 'Run explicitly against imported CAT papers')
@@ -38,7 +39,7 @@ async function mockSession(page, fixture) {
     if (path.includes('/rest/v1/cat_stimuli')) return route.fulfill({ json: fixture.stimuli })
     if (path.includes('/rest/v1/cat_attempts')) {
       if (method === 'POST') {
-        store.attempt = { ...route.request().postDataJSON(), id: 'bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb' }
+        store.attempt = { ...route.request().postDataJSON(), id: randomUUID() }
         return route.fulfill({ json: { id: store.attempt.id } })
       }
       if (method === 'PATCH') {
@@ -61,15 +62,23 @@ async function mockSession(page, fixture) {
 
 test('imported S2 opens as a full mock and its DILR set displays the real figure', async ({ page }) => {
   const fixture = await importedPaper('PYQ 2017-S2')
-  await mockSession(page, fixture)
+  const store = await mockSession(page, fixture)
   await page.goto(`/cat/papers/${fixture.paper.id}/instructions`)
   await expect(page.getByRole('heading', { name: 'PYQ 2017-S2' })).toBeVisible()
   await expect(page.getByText('60 minutes', { exact: false })).toBeVisible()
   await page.getByRole('button', { name: /Begin Full Mock/ }).click()
   await expect(page.getByText('VARC', { exact: true }).first()).toBeVisible()
+  expect(store.attempt.mode).toBe('full_mock')
+  expect(store.attempt.settings.sectionTimeSeconds).toBe(3600)
+  expect(store.attempt.runtime_state.sectionOrder).toEqual(['VARC', 'DILR', 'QA'])
+  expect(store.attempt.runtime_state.questions).toHaveLength(100)
+  expect(store.attempt.runtime_state.questions.filter((question) => question.section === 'QA')).toHaveLength(34)
   await page.goto(`/cat/papers/${fixture.paper.id}/practice`)
   await page.getByRole('button', { name: /DILR 32/ }).click()
   await page.getByRole('button', { name: /Start Sectional/ }).click()
+  await expect.poll(() => store.attempt?.runtime_state?.sectionOrder).toEqual(['DILR'])
+  expect(store.attempt.settings.sectionTimeSeconds).toBe(3600)
+  expect(store.attempt.runtime_state.questions).toHaveLength(32)
   await page.getByRole('button', { name: 'Question 13: Not visited' }).click()
   const image = page.getByRole('img', { name: 'Passage illustration' })
   await expect(image).toBeVisible()
@@ -77,10 +86,36 @@ test('imported S2 opens as a full mock and its DILR set displays the real figure
   await expect(image).toHaveAttribute('src', /cat-figures/)
 })
 
+for (const [section, count] of [['VARC', 34], ['QA', 34]]) {
+  test(`imported S2 starts ${section} alone as a 60-minute sectional`, async ({ page }) => {
+    const fixture = await importedPaper('PYQ 2017-S2')
+    const store = await mockSession(page, fixture)
+    await page.goto(`/cat/papers/${fixture.paper.id}/practice`)
+    await page.getByRole('button', { name: new RegExp(`${section} ${count}`) }).click()
+    await page.getByRole('button', { name: /Start Sectional/ }).click()
+    await expect(page).toHaveURL(/\/cat\/attempts\//)
+    expect(store.attempt.mode).toBe('sectional')
+    expect(store.attempt.settings.sectionTimeSeconds).toBe(3600)
+    expect(store.attempt.runtime_state.sectionOrder).toEqual([section])
+    expect(store.attempt.runtime_state.questions).toHaveLength(count)
+    expect(store.attempt.runtime_state.questions.every((question) => question.section === section)).toBe(true)
+    if (section === 'QA') {
+      const first = store.attempt.runtime_state.questions[0]
+      expect(first.qtype).toBe('TITA')
+      await page.getByRole('button', { name: '3', exact: true }).click()
+      await page.getByRole('button', { name: 'Save & Next' }).click()
+      await expect.poll(() => store.attempt?.runtime_state?.responses?.[first.id]?.answer_given).toBe('3')
+    }
+  })
+}
+
 test('imported Percentages drill saves an answer and scores it correctly', async ({ page }) => {
   const fixture = await importedPaper('QA Drill – Percentages 01')
   const store = await mockSession(page, fixture)
-  await page.goto(`/cat/papers/${fixture.paper.id}/practice`)
+  await page.goto(`/cat/papers/${fixture.paper.id}/instructions`)
+  await expect(page.getByText('This paper can still be used for Sectional practice.', { exact: false })).toBeVisible()
+  await expect(page.getByRole('button', { name: /Begin Full Mock/ })).toBeDisabled()
+  await page.getByRole('link', { name: 'Open Practice Modes' }).click()
   await page.getByRole('checkbox', { name: 'Allow early finish' }).check()
   await page.getByRole('button', { name: /Start Sectional/ }).click()
   const first = fixture.questions.find((question) => question.section === 'QA' && question.order_in_section === 1)

@@ -70,7 +70,7 @@ export function CatLibraryPage() {
       {!state.loading && !state.error && !state.papers.length ? <div className="mt-5 border-t border-white/10 py-12 text-center text-slate-400">No CAT papers are published yet.</div> : null}
       <div className="mt-5 grid gap-3 md:grid-cols-2">
         {state.papers.map((paper) => <div key={paper.id} className={`${panel} p-5`}>
-          <div className="flex items-start justify-between gap-3"><div><h3 className="text-lg font-bold">{paper.title}</h3><p className="mt-1 text-sm text-slate-400">{paper.source === 'PYQ' ? 'Past paper' : 'Custom'}{paper.year ? ` · ${paper.year}` : ''}{paper.slot ? ` · Slot ${paper.slot}` : ''}{paper.reserve_for_mocks ? ' · Reserved for mocks' : ''}</p></div><span className="text-xs text-blue-200">3 sections</span></div>
+          <div className="flex items-start justify-between gap-3"><div><h3 className="text-lg font-bold">{paper.title}</h3><p className="mt-1 text-sm text-slate-400">{paper.source === 'PYQ' ? 'Past paper' : 'Custom'}{paper.year ? ` · ${paper.year}` : ''}{paper.slot ? ` · Slot ${paper.slot}` : ''}{paper.reserve_for_mocks ? ' · Reserved for mocks' : ''}</p></div></div>
           <p className="mt-3 text-sm text-slate-400">{sectionTimeLabel(paper.section_time_seconds)} per section</p>
           <div className="mt-5 flex flex-wrap gap-2"><Link className={primary} to={`/cat/papers/${paper.id}/instructions`}><Play size={16} /> Configure Mock</Link>{!paper.reserve_for_mocks ? <Link className={action} to={`/cat/papers/${paper.id}/practice`}>Practice Modes</Link> : null}</div>
         </div>)}
@@ -111,6 +111,7 @@ export function CatInstructionsPage() {
   const prepared = prepareCatQuestions(data?.questions, data?.stimuli)
   const counts = Object.fromEntries(CAT_SECTIONS.map((section) => [section, prepared.questions.filter((question) => question.section === section).length]))
   const ready = CAT_SECTIONS.every((section) => counts[section] > 0)
+  const practiceReady = CAT_SECTIONS.some((section) => counts[section] > 0) && !data?.paper.reserve_for_mocks
   const start = async () => {
     try {
       setStarting(true); setError('')
@@ -134,7 +135,7 @@ export function CatInstructionsPage() {
         <div><h2 className="text-2xl font-bold">{data.paper.title}</h2><p className="mt-2 text-slate-400">VARC → DILR → QA. Each section has {sectionTimeLabel(pwdTime ? Math.round(data.paper.section_time_seconds * 4 / 3) : data.paper.section_time_seconds)}; the paper ends when QA time expires.</p></div>
         <div className="grid gap-3 sm:grid-cols-3">{CAT_SECTIONS.map((section) => <div key={section} className={`${panel} p-4`}><div className="text-sm text-slate-400">{section}</div><div className="mt-1 text-2xl font-bold">{counts[section]} <span className="text-sm font-normal text-slate-400">questions</span></div></div>)}</div>
         {prepared.errors.length ? <div className="rounded border border-amber-500/30 bg-amber-950/20 p-4 text-sm text-amber-200">{prepared.errors.length} malformed question{prepared.errors.length === 1 ? '' : 's'} will be skipped.</div> : null}
-        {!ready ? <Problem message="This paper does not have a valid question in every section. It cannot be started yet." /> : null}
+        {!ready ? <div className="space-y-2"><Problem message={practiceReady ? 'A Full Mock needs valid questions in VARC, DILR, and QA. This paper can still be used for Sectional practice.' : 'A Full Mock needs valid questions in VARC, DILR, and QA.'} />{practiceReady ? <Link to={`/cat/papers/${paperId}/practice`} className={action}>Open Practice Modes</Link> : null}</div> : null}
         <div className={`${panel} space-y-4 p-5`}>
           <h3 className="font-semibold">Exam rules</h3>
           <p className="text-sm leading-6 text-slate-300">Sections advance automatically when their timers expire. You cannot jump to another section or submit early. Use Save & Next to record an answer; selecting an option alone does not save it. Palette navigation discards an unsaved draft.</p>

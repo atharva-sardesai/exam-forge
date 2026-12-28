@@ -11,6 +11,10 @@ The `version` is currently `1`. `paper.title` is required. `source` is `custom`
 or `PYQ`; optional `year` is 1990-2100, `slot` is 1-3, and
 `section_time_seconds` defaults to 2400. Each question needs a unique positive
 `order_in_section` within its section. `correct_option` is **zero-based** (0-3).
+For CAT past papers, set `section_time_seconds` to 3600 for 2017–2019 and
+2400 for 2020 onward. A three-section paper can start as a Full Mock or as a
+Sectional with only the chosen section; a single-section paper starts through
+Practice Modes.
 Use an allowed topic name from the CAT taxonomy for the matching section.
 Unknown topics are rejected with the closest valid name. Apply migration
 `006_cat_bulk_import.sql` before importing papers with DILR `Arrangements`.
