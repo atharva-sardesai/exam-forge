@@ -144,6 +144,11 @@ test('JSON import shows row errors and only sends a valid paper', async ({ page 
   await file.setInputFiles({ name: 'bad.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(bad)) })
   await expect(page.getByText('questions[0].options')).toBeVisible()
   expect(store.importPayload).toBeUndefined()
+  const badTopic = structuredClone(sample)
+  badTopic.questions[0].topic = 'Para jumble'
+  await file.setInputFiles({ name: 'bad-topic.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(badTopic)) })
+  await expect(page.getByText(/Unknown VARC topic "Para jumble"; closest valid topic: "Para-jumble"/)).toBeVisible()
+  expect(store.importPayload).toBeUndefined()
   await file.setInputFiles({ name: 'valid.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(sample)) })
   await expect(page.getByText('15 questions')).toBeVisible()
   await page.getByRole('button', { name: 'Import Paper' }).click()

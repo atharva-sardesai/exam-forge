@@ -71,6 +71,7 @@ npm run db:migrate -- 002_cat_schema_rls.sql
 npm run db:migrate -- 003_cat_editor_import.sql
 npm run db:migrate -- 004_cat_analytics_review.sql
 npm run db:migrate -- 005_tag_drills.sql
+npm run db:migrate -- 006_cat_bulk_import.sql
 ```
 
 The second migration adds an admin-only atomic JSON import function and the
@@ -80,6 +81,9 @@ The third CAT migration persists skipped-question review timing and answers.
 The fourth adds cross-paper tag drills and the paper reservation flag. It reserves
 the specified CAT 2024-2026 slots already in the bank and automatically reserves
 future imports of those same PYQ slots. Admins can change the flag in Paper Settings.
+The fifth adds the service-only bulk import transaction, DILR `Arrangements`, and
+the `cat-figures` bucket. See [docs/cat-import.md](docs/cat-import.md) for the
+dry-run-first command and figure naming rules.
 
 ## Seed Shared Content
 

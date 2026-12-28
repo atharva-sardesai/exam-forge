@@ -1,4 +1,5 @@
 import { CAT_SECTIONS, normalizeTitaAnswer } from './scoring.js'
+import { CAT_TOPICS, closestCatTopic } from './topics.js'
 
 const kinds = { VARC: ['RC_PASSAGE', 'VA_PASSAGE'], DILR: ['DILR_SET'] }
 const isRecord = (value) => value && typeof value === 'object' && !Array.isArray(value)
@@ -19,15 +20,21 @@ export function validateCatImport(raw, topicRows = [], makeId = () => crypto.ran
   if (paperRaw.slot != null && (!Number.isInteger(paperRaw.slot) || paperRaw.slot < 1 || paperRaw.slot > 3)) fail('paper.slot', 'Slot must be 1–3')
   const duration = paperRaw.section_time_seconds ?? 2400
   if (!Number.isInteger(duration) || duration < 1 || duration > 86400) fail('paper.section_time_seconds', 'Use 1–86400 seconds')
+  if (paperRaw.reserve_for_mocks != null && typeof paperRaw.reserve_for_mocks !== 'boolean') fail('paper.reserve_for_mocks', 'Use true or false')
 
   const rawStimuli = Array.isArray(raw.stimuli) ? raw.stimuli : []
   const rawQuestions = Array.isArray(raw.questions) ? raw.questions : []
   if (!Array.isArray(raw.stimuli)) fail('stimuli', 'Expected an array')
   if (!Array.isArray(raw.questions) || !raw.questions.length) fail('questions', 'Expected a nonempty array')
-  const knownTopics = new Set(topicRows.map((item) => `${item.section}:${item.name}`))
+  const installedTopics = new Set(topicRows.map((item) => `${item.section}:${item.name}`))
   const topic = (section, value, path) => {
     const name = trimmed(value)
-    if (name && knownTopics.size && !knownTopics.has(`${section}:${name}`)) fail(path, 'Unknown topic for this section')
+    if (name && !CAT_TOPICS[section]?.includes(name)) {
+      const closest = closestCatTopic(section, name)
+      fail(path, `Unknown ${section} topic "${name}"${closest ? `; closest valid topic: "${closest}"` : ''}`)
+    } else if (name && installedTopics.size && !installedTopics.has(`${section}:${name}`)) {
+      fail(path, `Topic "${name}" is valid but missing from the database taxonomy; apply the latest CAT migration`)
+    }
     return name || null
   }
   const url = (value, path) => {
@@ -126,7 +133,8 @@ export function validateCatImport(raw, topicRows = [], makeId = () => crypto.ran
 
   return {
     value: errors.length ? null : {
-      paper: { title, source, year: paperRaw.year ?? null, slot: paperRaw.slot ?? null, section_time_seconds: duration },
+      paper: { title, source, year: paperRaw.year ?? null, slot: paperRaw.slot ?? null,
+        section_time_seconds: duration, reserve_for_mocks: paperRaw.reserve_for_mocks ?? false },
       stimuli, questions,
     },
     errors,

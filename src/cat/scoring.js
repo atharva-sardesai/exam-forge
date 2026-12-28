@@ -15,8 +15,9 @@ export function normalizeTitaAnswer(value, section) {
   const text = String(value).trim()
   if (section === 'VARC') return text
 
-  const compact = text.replace(/\s+/g, '')
-  if (!/^-?(?:\d+(?:\.\d*)?|\.\d+)$/.test(compact)) return null
+  const grouped = text.replace(/\s+/g, '')
+  if (!/^-?(?:(?:\d{1,3}(?:,\d{3})+|\d+)(?:\.\d*)?|\.\d+)$/.test(grouped)) return null
+  const compact = grouped.replaceAll(',', '')
   const negative = compact.startsWith('-')
   const unsigned = negative ? compact.slice(1) : compact
   const [whole = '', fraction = ''] = unsigned.split('.')
