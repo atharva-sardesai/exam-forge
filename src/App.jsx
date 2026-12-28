@@ -29,6 +29,7 @@ import {
   useBlocker,
   useNavigate,
   useParams,
+  useRouteError,
   useSearchParams,
 } from 'react-router-dom'
 import ProtectedRoute from './components/ProtectedRoute'
@@ -949,6 +950,37 @@ function NotFound() {
   return <Shell><main className="grid min-h-[70vh] place-items-center p-6 text-center"><div><h2 className="text-3xl font-bold">404</h2><p className="mt-2 text-slate-400">That page does not exist.</p><Link className="mt-4 inline-block text-blue-300" to="/">Back to dashboard</Link></div></main></Shell>
 }
 
+function RouteErrorPage() {
+  const error = useRouteError()
+  const message = String(error?.message || error || '')
+  const staleModule = /module script|dynamically imported module|loading chunk|importing a module/i.test(message)
+  const [retrying, setRetrying] = useState(staleModule)
+
+  useEffect(() => {
+    if (!staleModule) return
+    const key = 'examforge:module-retry'
+    const signature = message.match(/\/assets\/[^'"\s]+\.(?:js|css)/)?.[0] || message.slice(0, 160)
+    let previous = null
+    try { previous = JSON.parse(sessionStorage.getItem(key)) } catch { /* retry once */ }
+    if (previous?.signature === signature && Date.now() - previous.at < 60_000) {
+      setRetrying(false)
+      return
+    }
+    try { sessionStorage.setItem(key, JSON.stringify({ signature, at: Date.now() })) }
+    catch { setRetrying(false); return }
+    window.location.reload()
+  }, [staleModule, message])
+
+  return <div className={`${ui.page} grid place-items-center px-4 py-12`}>
+    <main role="alert" className="w-full max-w-md space-y-4 rounded-lg border border-white/10 bg-[#1a1d27] p-6 text-center">
+      <AlertTriangle className="mx-auto h-8 w-8 text-amber-400" />
+      <h1 className="text-xl font-bold">{staleModule ? 'ExamForge was updated' : 'Something went wrong'}</h1>
+      <p className="text-sm text-slate-300">{retrying ? 'Loading the latest version...' : staleModule ? 'The latest version could not load. Try refreshing this page.' : 'This page could not be displayed. Try reloading it.'}</p>
+      {!retrying ? <div className="flex flex-wrap justify-center gap-2"><Button onClick={() => window.location.reload()} icon={RefreshCw}>Reload</Button><a href="/" className="inline-flex min-h-10 items-center rounded-lg border border-white/10 px-4 py-2 text-sm font-semibold text-slate-200 hover:bg-white/5">Dashboard</a></div> : null}
+    </main>
+  </div>
+}
+
 const protectedPage = (page) => <ProtectedRoute>{page}</ProtectedRoute>
 
 function CatPage({ screen }) {
@@ -958,6 +990,7 @@ function CatPage({ screen }) {
 const router = createBrowserRouter([{
   path: '/',
   element: <AuthProvider><Outlet /></AuthProvider>,
+  errorElement: <RouteErrorPage />,
   children: [
     { path: 'login', element: <AuthLayout mode="login" /> },
     { path: 'signup', element: <AuthLayout mode="signup" /> },

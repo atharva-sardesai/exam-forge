@@ -74,6 +74,24 @@ test('CAT bank stays read-only for nonadmins', async ({ page }) => {
   await expect(page.getByRole('link', { name: 'Edit CAT Bank' })).toHaveCount(0)
 })
 
+test('a stale editor chunk reloads once and opens the bank', async ({ page }) => {
+  const store = { papers: [], stimuli: [], questions: [], uploads: [] }
+  let requests = 0
+  await page.route('**/src/cat/CatAdmin.jsx*', (route) => {
+    requests += 1
+    if (requests === 1) return route.fulfill({ status: 200, contentType: 'text/html',
+      headers: { 'cache-control': 'no-store' }, body: '<!doctype html><html><body>Old chunk missing</body></html>' })
+    return route.continue()
+  })
+  await mockAdmin(page, store)
+  await page.goto('/cat')
+  await page.getByRole('link', { name: 'Edit CAT Bank' }).click()
+  await expect(page.getByRole('heading', { name: 'CAT Bank Editor' })).toBeVisible({ timeout: 15000 })
+  expect(requests).toBeGreaterThanOrEqual(2)
+  await expect(page).toHaveURL(/\/cat\/manage$/)
+  await expect(page.getByText('Unexpected Application Error!')).toHaveCount(0)
+})
+
 test('admin creates and edits a paper, passage, question, and image', async ({ page }) => {
   const store = { papers: [], stimuli: [], questions: [], uploads: [] }
   await mockAdmin(page, store)
