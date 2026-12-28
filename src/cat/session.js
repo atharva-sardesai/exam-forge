@@ -189,6 +189,16 @@ export function catSessionReducer(session, action) {
   if (!session) return session
   const now = action.now ?? Date.now()
   let next = expire(session, now)
+  if (action.type === 'LEAVE') {
+    return { ...flushActive(next, now), activeSince: null, updatedAt: now }
+  }
+  if (action.type === 'RESUME' && next.status === 'active' && !next.pendingSummaries.length &&
+    next.currentQuestionId && next.activeSince == null) {
+    const previous = responseFor(next, next.currentQuestionId)
+    return { ...next, activeSince: now, updatedAt: now, responses: {
+      ...next.responses, [next.currentQuestionId]: { ...previous, visit_count: previous.visit_count + 1 },
+    } }
+  }
   if (action.type === 'DISMISS_SUMMARY') {
     if (!next.pendingSummaries.length) return next
     next = { ...next, pendingSummaries: next.pendingSummaries.slice(1), updatedAt: now }

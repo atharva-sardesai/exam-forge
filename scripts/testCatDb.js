@@ -33,6 +33,7 @@ const result = spawnSync('psql', ['-X', '-q', '-t', '-A', '-v', 'ON_ERROR_STOP=1
 const checks = ['topics_visible=true', 'non_admin=true', 'image_bucket=true', 'image_admin_policy=true', 'non_admin_import=true',
   'non_admin_image=true', 'attempt_private=true', 'response_private=true', 'admin_member=true',
   'review_owner=true', 'lesson_owner=true', 'review_private=true',
+  'non_owner_cannot_discard=true', 'owner_can_discard=true', 'discard_cascades_responses=true',
   'admin_image=true', 'import_atomic=true', 'import_linked=true']
 const output = result.stdout || ''
 if (result.status !== 0 || checks.some((check) => !output.includes(check))) {

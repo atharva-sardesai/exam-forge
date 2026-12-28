@@ -39,7 +39,8 @@ async function mockCat(page, store, content = {}) {
     if (url.pathname.includes('/rest/v1/cat_stimuli')) return route.fulfill({ json: content.stimuli || stimuli })
     if (url.pathname.includes('/rest/v1/cat_attempts')) {
       if (method === 'POST') { store.attempt = { ...route.request().postDataJSON(), id: attemptId }; return route.fulfill({ json: { id: attemptId } }) }
-      if (method === 'PATCH') { store.attempt = { ...store.attempt, ...route.request().postDataJSON() }; return route.fulfill({ json: [] }) }
+      if (method === 'PATCH') { store.attempt = { ...store.attempt, ...route.request().postDataJSON() }; return route.fulfill({ json: url.searchParams.has('select') ? { id: attemptId } : [] }) }
+      if (method === 'DELETE') { store.attempt = null; store.responses = null; return route.fulfill({ json: { id: attemptId } }) }
       const attempts = store.attempts || (store.attempt ? [store.attempt] : [])
       const filter = url.searchParams.get('finished_at')
       if (filter === 'is.null') return route.fulfill({ json: attempts.filter((attempt) => !attempt.finished_at) })
@@ -120,6 +121,30 @@ test('CAT exam remains usable on a narrow viewport', async ({ page }) => {
   await expect(page.getByRole('dialog', { name: 'Calculator' })).toContainText('7')
   await expect.poll(() => page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true)
   if (process.env.CAT_MOBILE_SCREENSHOT) await page.screenshot({ path: process.env.CAT_MOBILE_SCREENSHOT, fullPage: true })
+})
+
+test('Exit can leave an attempt resumable or discard it without changing the paper', async ({ page }) => {
+  const store = {}
+  await mockCat(page, store, { paper: { ...paper, section_time_seconds: 2400 } })
+  await page.goto(`/cat/papers/${paperId}/instructions`)
+  await page.getByRole('button', { name: /Begin Full Mock/ }).click()
+  await expect(page.getByRole('button', { name: 'Exit' })).toBeVisible()
+  const deadline = store.attempt.section_deadline_at
+  await page.getByRole('button', { name: 'Exit' }).click()
+  await expect(page.getByRole('dialog', { name: 'Exit CAT attempt' })).toContainText('section countdown continues')
+  await page.getByRole('button', { name: 'Leave and resume later' }).click()
+  await expect(page).toHaveURL(/\/cat$/)
+  expect(store.attempt.runtime_state.activeSince).toBe(null)
+  expect(store.attempt.section_deadline_at).toBe(deadline)
+  await page.getByRole('link', { name: 'Continue CAT Test Mock, VARC' }).click()
+  await expect(page.getByText('Read this VARC question.')).toBeVisible()
+  await expect.poll(() => store.attempt.runtime_state.activeSince).not.toBe(null)
+  await page.getByRole('button', { name: 'Exit' }).click()
+  await page.getByRole('button', { name: 'Discard attempt' }).click()
+  await expect(page).toHaveURL(/\/cat$/)
+  expect(store.attempt).toBe(null)
+  await expect(page.getByRole('link', { name: /Continue CAT Test Mock/ })).toHaveCount(0)
+  await expect(page.getByRole('link', { name: /Configure Mock/ })).toBeVisible()
 })
 
 test('CAT library lists available papers and unfinished attempts', async ({ page }) => {

@@ -140,6 +140,13 @@ The browser tests use mocked Supabase responses and require a local `.env` with 
 - `/cat/analytics`
 - `/cat/results/:attemptId/review`
 
+During a CAT attempt, **Exit** offers **Leave and resume later** or
+**Discard attempt**. Leaving saves progress and stops time on the current
+question, but the section countdown continues. Discarding removes only that
+attempt and its responses. Full Mocks still advance sections automatically
+when time expires; to open a specific section immediately, use **Practice
+Modes -> Sectional** from the CAT paper library.
+
 ## Security Model
 
 Shared content:

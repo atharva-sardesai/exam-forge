@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
-import { ArrowLeft, BarChart3, Calculator, Check, ChevronLeft, Clock3, ListFilter, Play, RotateCcw } from 'lucide-react'
+import { ArrowLeft, BarChart3, Calculator, Check, ChevronLeft, Clock3, ListFilter, LogOut, Play, RotateCcw } from 'lucide-react'
 import { useAuth } from '../contexts/AuthContext'
 import { supabase } from '../lib/supabaseClient'
 import { CAT_SECTIONS, CAT_STATUS, scoreCatAttempt, scoreCatResponse } from './scoring.js'
@@ -175,7 +175,7 @@ function Keypad({ value, onChange }) {
   return <div className="max-w-[260px]"><input aria-label="Numeric answer" readOnly onKeyDown={(event) => event.preventDefault()} value={value ?? ''} placeholder="Use keypad below" className={`${input} w-full font-mono text-xl`} /><div className="mt-2 grid grid-cols-3 gap-1.5">{['7','8','9','4','5','6','1','2','3','-','0','.','⌫','Clear'].map((key) => <button type="button" key={key} onClick={() => press(key)} className={`${action} min-w-0 px-2 ${key === 'Clear' ? 'col-span-2' : ''}`}>{key}</button>)}</div></div>
 }
 
-function ExamBody({ session, dispatch, now, candidate }) {
+function ExamBody({ session, dispatch, now, candidate, onExit }) {
   const [calculatorOpen, setCalculatorOpen] = useState(false)
   const [confirmFinish, setConfirmFinish] = useState(false)
   const section = (session.sectionOrder || CAT_SECTIONS)[session.currentSectionIndex]
@@ -199,7 +199,7 @@ function ExamBody({ session, dispatch, now, candidate }) {
   return <Frame>
     <header className="border-b border-white/10 bg-[#10131b] px-4 py-3"><div className="mx-auto flex max-w-[1500px] flex-wrap items-center justify-between gap-3">
       <div><div className="text-lg font-bold">{session.paper.title}</div><div className="text-xs text-slate-400">{candidate || 'Candidate'} · {modeLabel}</div></div>
-      <div className="flex flex-wrap items-center gap-3"><span className="rounded border border-blue-500/40 px-3 py-2 font-semibold text-blue-200">{section}</span><span className="flex items-center gap-1 font-mono text-xl font-semibold tabular-nums text-white"><Clock3 size={17} /> {session.sectionDeadlineAt ? sectionClock(sectionRemainingSeconds(session, now)) : duration(overallElapsedMs(session, now) / 1000)}</span>{session.settings.practiceTimers ? <>{session.sectionDeadlineAt ? <span className="text-xs text-slate-400">Overall {duration(overallElapsedMs(session, now) / 1000)}</span> : null}<span className={`text-xs font-semibold ${tone}`}>Question {duration(questionSeconds)}</span></> : null}{capRemaining !== null ? <span className="text-xs font-semibold text-amber-300">Cap {sectionClock(capRemaining)}</span> : null}{activeGroup ? <span className={`text-xs font-semibold ${groupTone}`}>{mode === 'rc' ? 'Passage' : 'Set'} {groups.indexOf(activeGroup) + 1}: {duration(activeGroupMs / 1000)}</span> : null}<button type="button" className={action} onClick={() => setCalculatorOpen((value) => !value)}><Calculator size={16} /> Calculator</button></div>
+      <div className="flex flex-wrap items-center gap-3"><span className="rounded border border-blue-500/40 px-3 py-2 font-semibold text-blue-200">{section}</span><span className="flex items-center gap-1 font-mono text-xl font-semibold tabular-nums text-white"><Clock3 size={17} /> {session.sectionDeadlineAt ? sectionClock(sectionRemainingSeconds(session, now)) : duration(overallElapsedMs(session, now) / 1000)}</span>{session.settings.practiceTimers ? <>{session.sectionDeadlineAt ? <span className="text-xs text-slate-400">Overall {duration(overallElapsedMs(session, now) / 1000)}</span> : null}<span className={`text-xs font-semibold ${tone}`}>Question {duration(questionSeconds)}</span></> : null}{capRemaining !== null ? <span className="text-xs font-semibold text-amber-300">Cap {sectionClock(capRemaining)}</span> : null}{activeGroup ? <span className={`text-xs font-semibold ${groupTone}`}>{mode === 'rc' ? 'Passage' : 'Set'} {groups.indexOf(activeGroup) + 1}: {duration(activeGroupMs / 1000)}</span> : null}<button type="button" className={action} onClick={() => setCalculatorOpen((value) => !value)}><Calculator size={16} /> Calculator</button><button type="button" className={action} onClick={onExit}><LogOut size={16} /> Exit</button></div>
     </div></header>
     {session.skippedQuestions.length ? <div className="mx-auto max-w-[1500px] px-4 pt-3 text-xs text-amber-300">{session.skippedQuestions.length} malformed question{session.skippedQuestions.length === 1 ? '' : 's'} skipped.</div> : null}
     <main className="mx-auto grid max-w-[1500px] gap-4 px-4 py-4 xl:grid-cols-[minmax(0,1fr)_255px]">
@@ -219,7 +219,7 @@ function ExamBody({ session, dispatch, now, candidate }) {
         <p className="mt-5 border-t border-white/10 pt-4 text-xs leading-5 text-slate-400">{mode === 'full_mock' ? 'The next section begins automatically at 00:00. You cannot return to earlier sections.' : session.sectionDeadlineAt ? 'This practice ends when its timer reaches 00:00.' : 'Finish Practice when you are done.'}</p>
       </aside>
     </main>
-    {summary ? <div className="fixed inset-0 z-40 grid place-items-center bg-black/75 p-4"><div className={`${panel} w-full max-w-md p-6 shadow-2xl`}><h2 className="text-xl font-bold">{summary.section} complete</h2><p className="mt-2 text-sm text-slate-400">{session.sectionDeadlineAt && session.status !== 'completed' ? 'Time has expired. This section is locked.' : 'Practice complete.'}</p><div className="mt-4 grid grid-cols-2 gap-3 text-sm"><div>Answered: {summary.counts.ANSWERED + summary.counts.ANSWERED_MARKED_FOR_REVIEW}</div><div>Unanswered: {summary.counts.NOT_ANSWERED + summary.counts.NOT_VISITED + summary.counts.MARKED_FOR_REVIEW}</div></div><button type="button" className={`${primary} mt-6 w-full`} onClick={() => dispatch({ type: 'DISMISS_SUMMARY' })}>{session.status === 'completed' && session.pendingSummaries.length === 1 ? 'View Completion' : `Continue to ${(session.sectionOrder || CAT_SECTIONS)[session.currentSectionIndex]}`}</button></div></div> : null}
+    {summary ? <div className="fixed inset-0 z-40 grid place-items-center bg-black/75 p-4"><div className={`${panel} w-full max-w-md p-6 shadow-2xl`}><h2 className="text-xl font-bold">{summary.section} complete</h2><p className="mt-2 text-sm text-slate-400">{session.sectionDeadlineAt && session.status !== 'completed' ? 'Time has expired. This section is locked.' : 'Practice complete.'}</p><div className="mt-4 grid grid-cols-2 gap-3 text-sm"><div>Answered: {summary.counts.ANSWERED + summary.counts.ANSWERED_MARKED_FOR_REVIEW}</div><div>Unanswered: {summary.counts.NOT_ANSWERED + summary.counts.NOT_VISITED + summary.counts.MARKED_FOR_REVIEW}</div></div><button type="button" className={`${primary} mt-6 w-full`} onClick={() => dispatch({ type: 'DISMISS_SUMMARY' })}>{session.status === 'completed' && session.pendingSummaries.length === 1 ? 'View Completion' : `Continue to ${(session.sectionOrder || CAT_SECTIONS)[session.currentSectionIndex]}`}</button>{session.status !== 'completed' ? <button type="button" className={`${action} mt-2 w-full`} onClick={onExit}><LogOut size={16} /> Exit</button> : null}</div></div> : null}
     {confirmFinish ? <div className="fixed inset-0 z-50 grid place-items-center bg-black/75 p-4"><div role="dialog" aria-label="Finish practice" className={`${panel} w-full max-w-sm p-6`}><h2 className="text-lg font-bold">Finish practice now?</h2><p className="mt-2 text-sm text-slate-400">Your current unsaved draft will not count.</p><div className="mt-5 flex justify-end gap-2"><button type="button" className={action} onClick={() => setConfirmFinish(false)}>Keep practicing</button><button type="button" className={primary} onClick={() => { setConfirmFinish(false); dispatch({ type: 'FINISH' }) }}>Finish now</button></div></div></div> : null}
     {calculatorOpen ? <Suspense fallback={null}><CatCalculator onClose={() => setCalculatorOpen(false)} /></Suspense> : null}
   </Frame>
@@ -235,8 +235,11 @@ export function CatAttemptPage() {
   const [saving, setSaving] = useState(false)
   const [finished, setFinished] = useState(false)
   const [retryCompletion, setRetryCompletion] = useState(0)
+  const [exitOpen, setExitOpen] = useState(false)
+  const [exiting, setExiting] = useState(false)
   const loaded = useRef(false)
   const completionAttempted = useRef(false)
+  const exitInProgress = useRef(false)
   const queue = useRef(Promise.resolve())
   useEffect(() => {
     let alive = true
@@ -250,7 +253,8 @@ export function CatAttemptPage() {
       if (!restored?.questions || !restored?.settings) { setError('Attempt state is unavailable.'); return }
       loaded.current = true
       setFinished(Boolean(data.finished_at))
-      const resumed = catSessionReducer(restored, { type: 'EXPIRE', now: Date.now() })
+      const expired = catSessionReducer(restored, { type: 'EXPIRE', now: Date.now() })
+      const resumed = data.finished_at ? expired : catSessionReducer(expired, { type: 'RESUME', now: Date.now() })
       setSession(data.finished_at ? { ...resumed, pendingSummaries: [] } : resumed)
     }).catch((cause) => { if (alive) setError(cause.message) })
     return () => { alive = false }
@@ -263,12 +267,12 @@ export function CatAttemptPage() {
     const dueForSection = session?.sectionDeadlineAt && Date.now() >= Date.parse(session.sectionDeadlineAt)
     const dueForCap = session?.status === 'active' && session.currentQuestionId && session.settings.hardQuestionCapMs &&
       questionElapsedMs(session, Date.now()) >= session.settings.hardQuestionCapMs
-    if (session?.status === 'active' && (dueForSection || dueForCap)) {
+    if (!exitInProgress.current && session?.status === 'active' && (dueForSection || dueForCap)) {
       setSession((current) => catSessionReducer(current, { type: 'EXPIRE', now: Date.now() }))
     }
   }, [now, session])
   useEffect(() => {
-    if (!loaded.current || !session) return
+    if (!loaded.current || !session || exitInProgress.current) return
     sessionStorage.setItem(`cat-attempt-${attemptId}`, JSON.stringify(session))
     queue.current = queue.current.then(async () => {
       const { error: saveError } = await supabase.from('cat_attempts').update({
@@ -278,9 +282,44 @@ export function CatAttemptPage() {
       if (saveError) throw saveError
     }).catch((cause) => setError(`Progress could not sync: ${cause.message}`))
   }, [session, attemptId])
-  const dispatch = (action) => setSession((current) => catSessionReducer(current, { ...action, now: Date.now() }))
+  const dispatch = (action) => { if (!exitInProgress.current) setSession((current) => catSessionReducer(current, { ...action, now: Date.now() })) }
+  const exitAttempt = async (discard) => {
+    if (!session || exitInProgress.current) return
+    exitInProgress.current = true
+    setExiting(true); setError('')
+    let exited = false
+    try {
+      await queue.current
+      if (discard) {
+        const { error: deleteError } = await supabase.from('cat_attempts').delete().eq('id', attemptId).select('id').single()
+        if (deleteError) throw deleteError
+        sessionStorage.removeItem(`cat-attempt-${attemptId}`)
+      } else {
+        const paused = catSessionReducer(session, { type: 'LEAVE', now: Date.now() })
+        const { error: saveError } = await supabase.from('cat_attempts').update({
+          runtime_state: paused,
+          current_section: paused.status === 'active' ? (paused.sectionOrder || CAT_SECTIONS)[paused.currentSectionIndex] : null,
+          section_started_at: paused.sectionStartedAt,
+          section_deadline_at: paused.sectionDeadlineAt,
+        }).eq('id', attemptId).select('id').single()
+        if (saveError) throw saveError
+        sessionStorage.setItem(`cat-attempt-${attemptId}`, JSON.stringify(paused))
+      }
+      loaded.current = false
+      exited = true
+      navigate('/cat')
+    } catch (cause) {
+      setError(`Could not exit: ${cause.message}`)
+      setExitOpen(false)
+    } finally {
+      if (!exited) {
+        exitInProgress.current = false
+        setExiting(false)
+      }
+    }
+  }
   useEffect(() => {
-    if (!session || session.status !== 'completed' || finished || completionAttempted.current) return
+    if (!session || session.status !== 'completed' || finished || completionAttempted.current || exitInProgress.current) return
     completionAttempted.current = true
     const finalize = async () => {
       setSaving(true); setError('')
@@ -317,7 +356,7 @@ export function CatAttemptPage() {
     const score = scoreCatAttempt(session.questions, session.responses)
     return <Frame><main className="mx-auto max-w-3xl space-y-5 px-4 py-10"><h1 className="text-2xl font-bold">{session.settings.mode === 'full_mock' || !session.settings.mode ? 'Full Mock' : PRACTICE_MODES[session.settings.mode]} Complete</h1><p className="text-slate-400">Your practice has ended.</p>{error ? <Problem message={error} /> : null}<div className="grid gap-3 sm:grid-cols-3">{(session.sectionOrder || CAT_SECTIONS).map((item) => <div key={item} className={`${panel} p-4`}><div className="text-sm text-slate-400">{item}</div><div className="mt-1 text-2xl font-bold">{score.sections[item].netMarks}</div><div className="text-xs text-slate-400">{score.sections[item].attempted} attempted</div></div>)}</div><div className="text-lg font-semibold">Total: {score.total.netMarks} marks</div>{saving || finished ? <span className="text-sm text-slate-400">{saving ? 'Saving completed attempt...' : 'Opening results...'}</span> : <button type="button" className={primary} onClick={() => { completionAttempted.current = false; setRetryCompletion((value) => value + 1) }}>Retry saving</button>}</main></Frame>
   }
-  return <><ExamBody session={session} dispatch={dispatch} now={now} candidate={profile?.display_name} />{error ? <div className="fixed bottom-4 left-4 right-4 z-50 mx-auto max-w-xl"><Problem message={error} /></div> : null}</>
+  return <><ExamBody session={session} dispatch={dispatch} now={now} candidate={profile?.display_name} onExit={() => setExitOpen(true)} />{error ? <div className="fixed bottom-4 left-4 right-4 z-50 mx-auto max-w-xl"><Problem message={error} /></div> : null}{exitOpen ? <div className="fixed inset-0 z-50 grid place-items-center bg-black/75 p-4"><div role="dialog" aria-label="Exit CAT attempt" className={`${panel} w-full max-w-md p-6 shadow-2xl`}><h2 className="text-lg font-bold">Exit this attempt?</h2><p className="mt-2 text-sm text-slate-300">Leaving saves your progress. The section countdown continues, but time on the current question stops until you return.</p><p className="mt-2 text-sm text-slate-400">Full Mock sections advance only when their timers expire. To open DILR or QA directly, start a Sectional practice from CAT papers.</p><div className="mt-5 flex flex-wrap justify-end gap-2"><button type="button" className={action} disabled={exiting} onClick={() => setExitOpen(false)}>Keep testing</button><button type="button" className={action} disabled={exiting} onClick={() => exitAttempt(false)}>{exiting ? 'Exiting...' : 'Leave and resume later'}</button><button type="button" className={`${action} !border-red-500/40 !text-red-200 hover:!bg-red-950/30`} disabled={exiting} onClick={() => exitAttempt(true)}>Discard attempt</button></div></div></div> : null}</>
 }
 
 export default function CatMode({ screen }) {

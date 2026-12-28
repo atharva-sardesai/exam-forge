@@ -94,8 +94,12 @@ select 'attempt_private=' || ((select count(*) from public.cat_attempts where id
 select 'response_private=' || ((select count(*) from public.cat_responses where attempt_id = :'test_attempt_id') = 0);
 update public.cat_responses set revisit_solved = false where attempt_id = :'test_attempt_id';
 select 'review_private=' || ((select count(*) from public.cat_responses where attempt_id = :'test_attempt_id') = 0);
+delete from public.cat_attempts where id = :'test_attempt_id';
 
 reset role;
+select 'non_owner_cannot_discard=' || exists (
+  select 1 from public.cat_attempts where id = :'test_attempt_id'
+);
 select 'image_bucket=' || exists (select 1 from storage.buckets where id = 'cat-images' and public);
 select 'image_admin_policy=' || exists (
   select 1 from pg_policies
@@ -153,6 +157,14 @@ select 'import_linked=' || exists (
   select 1 from public.cat_questions q
   join public.cat_stimuli s on s.id = q.stimulus_id
   where q.paper_id = :'imported_paper_id' and s.paper_id = q.paper_id
+);
+
+delete from public.cat_attempts where id = :'test_attempt_id';
+select 'owner_can_discard=' || not exists (
+  select 1 from public.cat_attempts where id = :'test_attempt_id'
+);
+select 'discard_cascades_responses=' || not exists (
+  select 1 from public.cat_responses where attempt_id = :'test_attempt_id'
 );
 
 rollback;
